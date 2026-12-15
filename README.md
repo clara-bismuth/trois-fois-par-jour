@@ -57,7 +57,9 @@ Comptez cinq minutes.
 
 Les mots, les dates et les artistes se trouvent dans les fichiers `mots.json`, `dates.json` et `artistes.json`, les folles histoires dans `histoires.json`. Le script les télécharge depuis ce dépôt : chaque correction ou ajout arrive automatiquement chez tout le monde, sans réinstallation. Seule une nouvelle version du script demande de le recopier.
 
-Tous les utilisateurs voient le même contenu le même jour. Une fois toutes les entrées passées, la rotation recommence au début. Le contenu est enrichi progressivement, avec l'objectif de 365 entrées par catégorie.
+Tous les utilisateurs voient le même contenu le même jour. Aujourd'hui : <!--compteurs-->368 mots, 30 dates, 30 artistes et 50 folles histoires, soit 30 jours sans répétition.<!--/compteurs-->
+
+Une entrée peut porter un champ `jour` au format `MM-JJ`. Elle est alors réservée à cette date du calendrier : le 14 juillet pour la prise de la Bastille, le 20 juillet pour les premiers pas sur la Lune, l'anniversaire d'un artiste. Quand plusieurs entrées visent le même jour, elles alternent d'une année sur l'autre. Les entrées sans champ `jour` défilent librement, dans un ordre qui parcourt tout le fichier sans répétition et qui change à chaque tour.
 
 Les extraits et les images de la fiche viennent de Wikipédia en français, qui n'utilise que des images sous licence libre. Les épisodes à écouter sont indiqués dans le champ `ecouter` de chaque entrée, avec leur adresse sur radiofrance.fr. Quand aucun épisode pertinent n'existe, la fiche propose seulement l'article de référence.
 
@@ -66,6 +68,27 @@ Les folles histoires sont rédigées pour ce projet à partir d'articles de Wiki
 Le carnet, les favoris, les points, les résultats du quiz et vos histoires débloquées sont enregistrés uniquement sur votre téléphone.
 
 Les dates et les définitions sont relues, mais une erreur reste toujours possible. Si vous en repérez une, merci de la signaler.
+
+## Vérifier et publier
+
+`verifier.js` contrôle les fichiers de contenu : champs obligatoires, doublons, format du champ `jour`, couverture du calendrier, liens de recherche interdits. Avec `--liens`, il teste aussi chaque adresse.
+
+```
+node verifier.js
+node verifier.js --liens
+```
+
+`publier.sh` enchaîne la vérification de la syntaxe du script, celle du contenu, la mise à jour des compteurs du README, puis la publication sur GitHub après confirmation. Rien n'est envoyé si une vérification échoue.
+
+```
+./publier.sh
+./publier.sh --verifier
+./publier.sh --liens -m "Ajout de 338 mots"
+```
+
+## Le logo
+
+Le dossier `logo` contient l'identité du projet : icônes en 1024, 512, 256, 180 et 120 pixels, en version sombre, claire et transparente, bandeaux avec le nom sur fond clair, sombre et transparent, et l'aperçu social du dépôt. Les trois formes disent les trois moments de la journée : le soleil qui se lève, midi, le soleil qui se couche.
 
 ## Contribuer
 

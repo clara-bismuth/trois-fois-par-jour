@@ -1,494 +1,5876 @@
 [
-  {
-    "mot": "Acception",
-    "categorie": "n. f.",
-    "definition": "Sens particulier dans lequel un mot est employé. À ne pas confondre avec acceptation.",
-    "exemple": "Dans son acception juridique, ce terme est bien plus restrictif.",
-    "situations": [
-      "Ce mot a plusieurs acceptions : laquelle retenez-vous ?",
-      "Dans l'acception courante, « libéral » n'a pas le même sens qu'en économie."
-    ],
-    "synonymes": [
-      "sens",
-      "signification",
-      "emploi"
-    ],
-    "piege": "Ne pas confondre avec « acceptation », le fait d'accepter quelque chose."
-  },
-  {
-    "mot": "Incessamment",
-    "categorie": "adv.",
-    "definition": "Très prochainement, sans délai. Ne signifie pas « sans cesse ».",
-    "exemple": "La directrice doit arriver incessamment, patientez quelques minutes.",
-    "situations": [
-      "Le colis doit être livré incessamment.",
-      "Nous vous répondrons incessamment, dès réception du dossier."
-    ],
-    "synonymes": [
-      "bientôt",
-      "sous peu",
-      "sans délai",
-      "prochainement"
-    ],
-    "piege": "« Incessamment sous peu » est un pléonasme. Pour dire « sans arrêt », employez « sans cesse »."
-  },
-  {
-    "mot": "Compendieux",
-    "categorie": "adj.",
-    "definition": "Qui exprime beaucoup en peu de mots. Le contraire de long et verbeux.",
-    "exemple": "En deux pages compendieuses, elle avait tout dit.",
-    "situations": [
-      "Un résumé compendieux suffira pour le comité.",
-      "Sa lettre, compendieuse, allait droit à l'essentiel."
-    ],
-    "synonymes": [
-      "concis",
-      "bref",
-      "succinct",
-      "condensé"
-    ],
-    "piege": "Le mot sonne long, d'où un contresens fréquent : il signifie au contraire « bref »."
-  },
-  {
-    "mot": "Alacrité",
-    "categorie": "n. f.",
-    "definition": "Vivacité joyeuse, entrain plein d'enthousiasme.",
-    "exemple": "Il se mit au travail avec une alacrité qui surprit toute l'équipe.",
-    "situations": [
-      "Elle a accepté la mission avec alacrité.",
-      "Malgré l'heure tardive, il répondait aux questions avec alacrité."
-    ],
-    "synonymes": [
-      "entrain",
-      "allant",
-      "enjouement",
-      "vivacité"
-    ],
-    "piege": "Ne pas confondre avec l'âcreté ou l'acrimonie, qui évoquent au contraire l'aigreur."
-  },
-  {
-    "mot": "Achalandé",
-    "categorie": "adj.",
-    "definition": "Qui a une nombreuse clientèle. Au sens strict, ne veut pas dire « bien approvisionné ».",
-    "exemple": "Cette boulangerie très achalandée ne désemplit pas le dimanche matin.",
-    "situations": [
-      "Un marché achalandé attire encore plus de chalands.",
-      "Ce restaurant, autrefois achalandé, s'est vidé après le départ du chef."
-    ],
-    "synonymes": [
-      "fréquenté",
-      "couru",
-      "prospère"
-    ],
-    "piege": "Le mot vient de « chaland », le client. Le sens « bien fourni en marchandises » est très répandu mais critiqué par l'Académie française."
-  },
-  {
-    "mot": "Sérendipité",
-    "categorie": "n. f.",
-    "definition": "Fait de découvrir par hasard ce que l'on ne cherchait pas.",
-    "exemple": "La découverte de la pénicilline doit beaucoup à la sérendipité.",
-    "situations": [
-      "Une part de sérendipité entre dans bien des découvertes scientifiques.",
-      "Flâner en librairie, c'est s'offrir un peu de sérendipité."
-    ],
-    "synonymes": [
-      "heureux hasard",
-      "trouvaille",
-      "découverte fortuite"
-    ],
-    "piege": "Calque de l'anglais serendipity, mot forgé par l'écrivain Horace Walpole en 1754."
-  },
-  {
-    "mot": "Éponyme",
-    "categorie": "adj.",
-    "definition": "Qui donne son nom à quelque chose ou à quelqu'un, et non qui le reçoit.",
-    "exemple": "Athéna est la déesse éponyme de la ville d'Athènes.",
-    "situations": [
-      "Emma Bovary est l'héroïne éponyme du roman de Flaubert.",
-      "Le héros éponyme d'une pièce est celui qui lui donne son titre."
-    ],
-    "synonymes": [],
-    "piege": "« L'album éponyme du groupe » est un emploi courant mais discuté : au sens strict, c'est le groupe qui est éponyme de l'album."
-  },
-  {
-    "mot": "Péremptoire",
-    "categorie": "adj.",
-    "definition": "Qui tranche d'autorité et n'admet aucune contestation.",
-    "exemple": "Elle répondit d'un ton péremptoire que la discussion était close.",
-    "situations": [
-      "Évitez les affirmations péremptoires sur un sujet que vous connaissez mal.",
-      "Son « non » péremptoire a mis fin à la négociation."
-    ],
-    "synonymes": [
-      "tranchant",
-      "catégorique",
-      "impérieux",
-      "sans appel"
-    ],
-    "piege": "Un argument péremptoire est décisif ; un ton péremptoire est tranchant, voire autoritaire."
-  },
-  {
-    "mot": "Conséquent",
-    "categorie": "adj.",
-    "definition": "Qui agit avec logique, en accord avec ses principes. Ne veut pas dire « important ».",
-    "exemple": "Pour être conséquent, il a renoncé à l'avion après son discours sur le climat.",
-    "situations": [
-      "Soyez conséquent : si vous fixez une règle, appliquez-la.",
-      "Elle est restée conséquente avec ses engagements."
-    ],
-    "synonymes": [
-      "cohérent",
-      "logique"
-    ],
-    "piege": "« Une somme conséquente » est critiqué : préférez « importante » ou « considérable »."
-  },
-  {
-    "mot": "Velléité",
-    "categorie": "n. f.",
-    "definition": "Intention faible et passagère, qui ne se traduit pas en acte.",
-    "exemple": "Ses velléités de reprendre le piano n'ont jamais dépassé l'achat d'une partition.",
-    "situations": [
-      "Ses velléités de réforme ont vite été oubliées.",
-      "Il a eu une vague velléité de protester, puis s'est tu."
-    ],
-    "synonymes": [
-      "intention",
-      "désir passager",
-      "caprice"
-    ],
-    "piege": "La velléité n'est pas une ambition : c'est une volonté qui reste à l'état d'intention."
-  },
-  {
-    "mot": "Pléthore",
-    "categorie": "n. f.",
-    "definition": "Abondance excessive, surplus. Pas une simple grande quantité.",
-    "exemple": "Il y a pléthore de candidats pour trop peu de postes.",
-    "situations": [
-      "La pléthore de réunions finit par paralyser l'équipe.",
-      "Face à une pléthore d'offres, le consommateur ne sait plus choisir."
-    ],
-    "synonymes": [
-      "surabondance",
-      "excès",
-      "profusion",
-      "surplus"
-    ],
-    "piege": "Le mot implique un excès : il ne devrait pas servir à dire simplement « beaucoup »."
-  },
-  {
-    "mot": "Abscons",
-    "categorie": "adj.",
-    "definition": "Difficile à comprendre, obscur, réservé aux initiés.",
-    "exemple": "Le contrat était rédigé dans un jargon abscons.",
-    "situations": [
-      "Ce manuel abscons décourage les débutants.",
-      "Évitez le jargon abscons dans un message destiné au grand public."
-    ],
-    "synonymes": [
-      "obscur",
-      "hermétique",
-      "abstrus",
-      "sibyllin"
-    ],
-    "piege": "On rencontre aussi « abstrus », de sens très proche."
-  },
-  {
-    "mot": "Avatar",
-    "categorie": "n. m.",
-    "definition": "Transformation, métamorphose. Ne signifie pas « mésaventure ».",
-    "exemple": "Le projet a connu bien des avatars avant de trouver sa forme définitive.",
-    "situations": [
-      "La chenille, la chrysalide et le papillon sont les avatars d'un même insecte.",
-      "Dans l'hindouisme, Krishna est un avatar de Vishnou."
-    ],
-    "synonymes": [
-      "métamorphose",
-      "transformation",
-      "incarnation"
-    ],
-    "piege": "Le sens « ennui, mésaventure » est critiqué. Le sens numérique, le personnage qui vous représente en ligne, vient de l'anglais."
-  },
-  {
-    "mot": "Thuriféraire",
-    "categorie": "n. m.",
-    "definition": "Flatteur zélé. À l'origine, celui qui porte l'encensoir à l'église.",
-    "exemple": "Entouré de thuriféraires, le ministre n'entendait plus aucune critique.",
-    "situations": [
-      "Le dirigeant ne s'entoure que de thuriféraires.",
-      "Ses thuriféraires ont salué un discours pourtant creux."
-    ],
-    "synonymes": [
-      "flatteur",
-      "laudateur",
-      "courtisan",
-      "encenseur"
-    ],
-    "piege": "Au sens figuré, le mot est toujours péjoratif."
-  },
-  {
-    "mot": "Prolixe",
-    "categorie": "adj.",
-    "definition": "Qui s'exprime trop longuement, avec trop de détails.",
-    "exemple": "L'orateur, prolixe, dépassa largement son temps de parole.",
-    "situations": [
-      "Un écrivain peut être prolifique sans être prolixe.",
-      "Ce rapport prolixe aurait pu tenir en dix pages."
-    ],
-    "synonymes": [
-      "verbeux",
-      "bavard",
-      "diffus",
-      "redondant"
-    ],
-    "piege": "Ne pas confondre avec « prolifique », qui produit beaucoup d'œuvres."
-  },
-  {
-    "mot": "Palinodie",
-    "categorie": "n. f.",
-    "definition": "Revirement complet d'opinion. S'emploie souvent au pluriel.",
-    "exemple": "Les palinodies du gouvernement ont fini par lasser les électeurs.",
-    "situations": [
-      "Ses palinodies successives ont ruiné sa crédibilité.",
-      "Après tant de palinodies, plus personne ne croyait à ses promesses."
-    ],
-    "synonymes": [
-      "revirement",
-      "volte-face",
-      "rétractation",
-      "retournement de veste"
-    ],
-    "piege": "À l'origine, une palinodie est un poème dans lequel l'auteur rétracte ce qu'il avait dit dans un précédent."
-  },
-  {
-    "mot": "Chafouin",
-    "categorie": "adj.",
-    "definition": "Qui a une mine sournoise et rusée. Ne signifie pas « boudeur ».",
-    "exemple": "Avec son air chafouin, il semblait toujours préparer un mauvais tour.",
-    "situations": [
-      "Il jeta un regard chafouin vers le tiroir-caisse.",
-      "Ce personnage chafouin se révèle être le traître de l'histoire."
-    ],
-    "synonymes": [
-      "sournois",
-      "rusé",
-      "finaud",
-      "matois"
-    ],
-    "piege": "Le sens « contrarié, de mauvaise humeur » se répand, mais il reste critiqué."
-  },
-  {
-    "mot": "Ineffable",
-    "categorie": "adj.",
-    "definition": "Qui ne peut être exprimé par des paroles, tant c'est intense.",
-    "exemple": "Devant ce paysage, elle éprouva une joie ineffable.",
-    "situations": [
-      "Un bonheur ineffable illuminait son visage.",
-      "La musique exprime parfois l'ineffable."
-    ],
-    "synonymes": [
-      "indicible",
-      "inexprimable",
-      "indescriptible"
-    ],
-    "piege": "Synonyme d'« indicible ». Ne pas confondre avec « ineffaçable »."
-  },
-  {
-    "mot": "Atermoiement",
-    "categorie": "n. m.",
-    "definition": "Fait de remettre une décision à plus tard. Surtout au pluriel.",
-    "exemple": "Après des mois d'atermoiements, la mairie a enfin tranché.",
-    "situations": [
-      "Les atermoiements du conseil ont fait échouer le projet.",
-      "Assez d'atermoiements : il faut décider aujourd'hui."
-    ],
-    "synonymes": [
-      "tergiversation",
-      "hésitation",
-      "faux-fuyant",
-      "report"
-    ],
-    "piege": "À l'origine, terme de droit : délai accordé à un débiteur pour payer."
-  },
-  {
-    "mot": "Démythifier",
-    "categorie": "v.",
-    "definition": "Ôter à quelque chose son caractère de mythe. Distinct de démystifier.",
-    "exemple": "Cette biographie démythifie l'artiste sans rien retirer à son génie.",
-    "situations": [
-      "Le documentaire démythifie la conquête de l'Ouest.",
-      "Il faut démythifier le génie solitaire : la science est collective."
-    ],
-    "synonymes": [
-      "désacraliser",
-      "démythologiser"
-    ],
-    "piege": "Démystifier : détromper quelqu'un d'une illusion. Démythifier : ôter à quelque chose son aura de mythe."
-  },
-  {
-    "mot": "Captieux",
-    "categorie": "adj.",
-    "definition": "Qui cherche à tromper par une apparence de vérité.",
-    "exemple": "Méfiez-vous de cet argument captieux : il repose sur une fausse évidence.",
-    "situations": [
-      "L'avocate a démonté une question captieuse.",
-      "Ce slogan repose sur un raccourci captieux."
-    ],
-    "synonymes": [
-      "fallacieux",
-      "spécieux",
-      "insidieux",
-      "trompeur"
-    ],
-    "piege": "Un raisonnement captieux paraît juste : c'est précisément ce qui le rend dangereux."
-  },
-  {
-    "mot": "Inénarrable",
-    "categorie": "adj.",
-    "definition": "D'un comique extraordinaire, qu'on ne peut raconter sans rire.",
-    "exemple": "Son entrée en scène, déguisé en homard, fut inénarrable.",
-    "situations": [
-      "Les répliques inénarrables de ce film sont devenues cultes.",
-      "Il nous a fait le récit inénarrable de son déménagement."
-    ],
-    "synonymes": [
-      "désopilant",
-      "impayable",
-      "cocasse",
-      "hilarant"
-    ],
-    "piege": "Littéralement « qu'on ne peut raconter », le mot s'emploie presque toujours pour le comique."
-  },
-  {
-    "mot": "Vindicte",
-    "categorie": "n. f.",
-    "definition": "Poursuite d'un crime au nom de la société, dans « vindicte publique ».",
-    "exemple": "Le procureur requiert au nom de la vindicte publique.",
-    "situations": [
-      "Le parquet représente la vindicte publique devant le tribunal.",
-      "En droit, la vindicte publique appartient à l'État, non à la victime."
-    ],
-    "synonymes": [
-      "poursuite",
-      "répression"
-    ],
-    "piege": "« Vindicte populaire », pour désigner la colère de la foule, est un emploi critiqué."
-  },
-  {
-    "mot": "Pusillanime",
-    "categorie": "adj.",
-    "definition": "Qui manque d'audace et de fermeté, qui craint de prendre des risques.",
-    "exemple": "Une direction pusillanime a laissé passer l'occasion.",
-    "situations": [
-      "Ce compromis pusillanime ne règle rien.",
-      "Ne soyez pas pusillanime : défendez votre idée en réunion."
-    ],
-    "synonymes": [
-      "timoré",
-      "craintif",
-      "frileux",
-      "pleutre"
-    ],
-    "piege": "Du latin pusillanimis, « qui a l'âme petite »."
-  },
-  {
-    "mot": "Truchement",
-    "categorie": "n. m.",
-    "definition": "Intermédiaire. « Par le truchement de » : par l'entremise de.",
-    "exemple": "Les deux parties ont négocié par le truchement d'un avocat.",
-    "situations": [
-      "Elle a obtenu le poste par le truchement d'un ancien collègue.",
-      "Le message est passé par le truchement de la presse."
-    ],
-    "synonymes": [
-      "intermédiaire",
-      "entremise",
-      "canal",
-      "biais"
-    ],
-    "piege": "À l'origine, le truchement désignait un interprète."
-  },
-  {
-    "mot": "Affres",
-    "categorie": "n. f. pl.",
-    "definition": "Tourments, angoisses extrêmes. Ne s'emploie qu'au pluriel.",
-    "exemple": "Il connut les affres de la page blanche pendant tout l'hiver.",
-    "situations": [
-      "Les affres de l'attente ont duré tout le week-end.",
-      "Le roman décrit les affres de la jalousie."
-    ],
-    "synonymes": [
-      "tourments",
-      "angoisses",
-      "transes",
-      "supplices"
-    ],
-    "piege": "Le singulier « une affre » est sorti de l'usage."
-  },
-  {
-    "mot": "Obvier",
-    "categorie": "v.",
-    "definition": "Prévenir un mal, y parer. Se construit avec « à ».",
-    "exemple": "Ces mesures visent à obvier aux pénuries de l'été.",
-    "situations": [
-      "Pour obvier à tout malentendu, précisons les délais par écrit.",
-      "Ce dispositif obvie aux risques d'incendie."
-    ],
-    "synonymes": [
-      "parer à",
-      "prévenir",
-      "remédier à"
-    ],
-    "piege": "On obvie à un risque, alors qu'on pallie un manque, sans « à »."
-  },
-  {
-    "mot": "Perclus",
-    "categorie": "adj.",
-    "definition": "Privé, en tout ou partie, de la capacité de bouger.",
-    "exemple": "Perclus de rhumatismes, il ne quittait plus son fauteuil.",
-    "situations": [
-      "Après dix heures de route, il était perclus de courbatures.",
-      "Percluse de douleurs, elle a dû annuler son voyage."
-    ],
-    "synonymes": [
-      "paralysé",
-      "impotent",
-      "ankylosé"
-    ],
-    "piege": "Le féminin est « percluse »."
-  },
-  {
-    "mot": "Dithyrambique",
-    "categorie": "adj.",
-    "definition": "Qui fait un éloge enthousiaste, souvent excessif.",
-    "exemple": "La critique, dithyrambique, parlait déjà de chef-d'œuvre.",
-    "situations": [
-      "Les avis dithyrambiques ont rempli la salle.",
-      "Méfiez-vous des recommandations trop dithyrambiques."
-    ],
-    "synonymes": [
-      "élogieux",
-      "enthousiaste",
-      "louangeur",
-      "panégyrique"
-    ],
-    "piege": "Dans la Grèce antique, le dithyrambe était un chant en l'honneur de Dionysos."
-  },
-  {
-    "mot": "Se gausser",
-    "categorie": "v. pron.",
-    "lemme": "gausser",
-    "definition": "Se moquer ouvertement de quelqu'un ou de quelque chose.",
-    "exemple": "Ses collègues se gaussaient de ses prédictions, qui se sont pourtant réalisées.",
-    "situations": [
-      "Ils se gaussaient de son accent, avant de l'adopter.",
-      "La presse satirique se gausse volontiers des puissants."
-    ],
-    "synonymes": [
-      "se moquer",
-      "railler",
-      "brocarder",
-      "persifler"
-    ],
-    "piege": "Verbe pronominal : on se gausse de quelqu'un, on ne « gausse » pas quelqu'un."
-  }
+ {
+  "mot": "Acception",
+  "categorie": "n. f.",
+  "definition": "Sens particulier dans lequel un mot est employé. À ne pas confondre avec acceptation.",
+  "exemple": "Dans son acception juridique, ce terme est bien plus restrictif.",
+  "situations": [
+   "Ce mot a plusieurs acceptions : laquelle retenez-vous ?",
+   "Dans l'acception courante, « libéral » n'a pas le même sens qu'en économie."
+  ],
+  "synonymes": [
+   "sens",
+   "signification",
+   "emploi"
+  ],
+  "piege": "Ne pas confondre avec « acceptation », le fait d'accepter quelque chose."
+ },
+ {
+  "mot": "Incessamment",
+  "categorie": "adv.",
+  "definition": "Très prochainement, sans délai. Ne signifie pas « sans cesse ».",
+  "exemple": "La directrice doit arriver incessamment, patientez quelques minutes.",
+  "situations": [
+   "Le colis doit être livré incessamment.",
+   "Nous vous répondrons incessamment, dès réception du dossier."
+  ],
+  "synonymes": [
+   "bientôt",
+   "sous peu",
+   "sans délai",
+   "prochainement"
+  ],
+  "piege": "« Incessamment sous peu » est un pléonasme. Pour dire « sans arrêt », employez « sans cesse »."
+ },
+ {
+  "mot": "Compendieux",
+  "categorie": "adj.",
+  "definition": "Qui exprime beaucoup en peu de mots. Le contraire de long et verbeux.",
+  "exemple": "En deux pages compendieuses, elle avait tout dit.",
+  "situations": [
+   "Un résumé compendieux suffira pour le comité.",
+   "Sa lettre, compendieuse, allait droit à l'essentiel."
+  ],
+  "synonymes": [
+   "concis",
+   "bref",
+   "succinct",
+   "condensé"
+  ],
+  "piege": "Le mot sonne long, d'où un contresens fréquent : il signifie au contraire « bref »."
+ },
+ {
+  "mot": "Alacrité",
+  "categorie": "n. f.",
+  "definition": "Vivacité joyeuse, entrain plein d'enthousiasme.",
+  "exemple": "Il se mit au travail avec une alacrité qui surprit toute l'équipe.",
+  "situations": [
+   "Elle a accepté la mission avec alacrité.",
+   "Malgré l'heure tardive, il répondait aux questions avec alacrité."
+  ],
+  "synonymes": [
+   "entrain",
+   "allant",
+   "enjouement",
+   "vivacité"
+  ],
+  "piege": "Ne pas confondre avec l'âcreté ou l'acrimonie, qui évoquent au contraire l'aigreur."
+ },
+ {
+  "mot": "Achalandé",
+  "categorie": "adj.",
+  "definition": "Qui a une nombreuse clientèle. Au sens strict, ne veut pas dire « bien approvisionné ».",
+  "exemple": "Cette boulangerie très achalandée ne désemplit pas le dimanche matin.",
+  "situations": [
+   "Un marché achalandé attire encore plus de chalands.",
+   "Ce restaurant, autrefois achalandé, s'est vidé après le départ du chef."
+  ],
+  "synonymes": [
+   "fréquenté",
+   "couru",
+   "prospère"
+  ],
+  "piege": "Le mot vient de « chaland », le client. Le sens « bien fourni en marchandises » est très répandu mais critiqué par l'Académie française."
+ },
+ {
+  "mot": "Sérendipité",
+  "categorie": "n. f.",
+  "definition": "Fait de découvrir par hasard ce que l'on ne cherchait pas.",
+  "exemple": "La découverte de la pénicilline doit beaucoup à la sérendipité.",
+  "situations": [
+   "Une part de sérendipité entre dans bien des découvertes scientifiques.",
+   "Flâner en librairie, c'est s'offrir un peu de sérendipité."
+  ],
+  "synonymes": [
+   "heureux hasard",
+   "trouvaille",
+   "découverte fortuite"
+  ],
+  "piege": "Calque de l'anglais serendipity, mot forgé par l'écrivain Horace Walpole en 1754."
+ },
+ {
+  "mot": "Éponyme",
+  "categorie": "adj.",
+  "definition": "Qui donne son nom à quelque chose ou à quelqu'un, et non qui le reçoit.",
+  "exemple": "Athéna est la déesse éponyme de la ville d'Athènes.",
+  "situations": [
+   "Emma Bovary est l'héroïne éponyme du roman de Flaubert.",
+   "Le héros éponyme d'une pièce est celui qui lui donne son titre."
+  ],
+  "synonymes": [],
+  "piege": "« L'album éponyme du groupe » est un emploi courant mais discuté : au sens strict, c'est le groupe qui est éponyme de l'album."
+ },
+ {
+  "mot": "Péremptoire",
+  "categorie": "adj.",
+  "definition": "Qui tranche d'autorité et n'admet aucune contestation.",
+  "exemple": "Elle répondit d'un ton péremptoire que la discussion était close.",
+  "situations": [
+   "Évitez les affirmations péremptoires sur un sujet que vous connaissez mal.",
+   "Son « non » péremptoire a mis fin à la négociation."
+  ],
+  "synonymes": [
+   "tranchant",
+   "catégorique",
+   "impérieux",
+   "sans appel"
+  ],
+  "piege": "Un argument péremptoire est décisif ; un ton péremptoire est tranchant, voire autoritaire."
+ },
+ {
+  "mot": "Conséquent",
+  "categorie": "adj.",
+  "definition": "Qui agit avec logique, en accord avec ses principes. Ne veut pas dire « important ».",
+  "exemple": "Pour être conséquent, il a renoncé à l'avion après son discours sur le climat.",
+  "situations": [
+   "Soyez conséquent : si vous fixez une règle, appliquez-la.",
+   "Elle est restée conséquente avec ses engagements."
+  ],
+  "synonymes": [
+   "cohérent",
+   "logique"
+  ],
+  "piege": "« Une somme conséquente » est critiqué : préférez « importante » ou « considérable »."
+ },
+ {
+  "mot": "Velléité",
+  "categorie": "n. f.",
+  "definition": "Intention faible et passagère, qui ne se traduit pas en acte.",
+  "exemple": "Ses velléités de reprendre le piano n'ont jamais dépassé l'achat d'une partition.",
+  "situations": [
+   "Ses velléités de réforme ont vite été oubliées.",
+   "Il a eu une vague velléité de protester, puis s'est tu."
+  ],
+  "synonymes": [
+   "intention",
+   "désir passager",
+   "caprice"
+  ],
+  "piege": "La velléité n'est pas une ambition : c'est une volonté qui reste à l'état d'intention."
+ },
+ {
+  "mot": "Pléthore",
+  "categorie": "n. f.",
+  "definition": "Abondance excessive, surplus. Pas une simple grande quantité.",
+  "exemple": "Il y a pléthore de candidats pour trop peu de postes.",
+  "situations": [
+   "La pléthore de réunions finit par paralyser l'équipe.",
+   "Face à une pléthore d'offres, le consommateur ne sait plus choisir."
+  ],
+  "synonymes": [
+   "surabondance",
+   "excès",
+   "profusion",
+   "surplus"
+  ],
+  "piege": "Le mot implique un excès : il ne devrait pas servir à dire simplement « beaucoup »."
+ },
+ {
+  "mot": "Abscons",
+  "categorie": "adj.",
+  "definition": "Difficile à comprendre, obscur, réservé aux initiés.",
+  "exemple": "Le contrat était rédigé dans un jargon abscons.",
+  "situations": [
+   "Ce manuel abscons décourage les débutants.",
+   "Évitez le jargon abscons dans un message destiné au grand public."
+  ],
+  "synonymes": [
+   "obscur",
+   "hermétique",
+   "abstrus",
+   "sibyllin"
+  ],
+  "piege": "On rencontre aussi « abstrus », de sens très proche."
+ },
+ {
+  "mot": "Avatar",
+  "categorie": "n. m.",
+  "definition": "Transformation, métamorphose. Ne signifie pas « mésaventure ».",
+  "exemple": "Le projet a connu bien des avatars avant de trouver sa forme définitive.",
+  "situations": [
+   "La chenille, la chrysalide et le papillon sont les avatars d'un même insecte.",
+   "Dans l'hindouisme, Krishna est un avatar de Vishnou."
+  ],
+  "synonymes": [
+   "métamorphose",
+   "transformation",
+   "incarnation"
+  ],
+  "piege": "Le sens « ennui, mésaventure » est critiqué. Le sens numérique, le personnage qui vous représente en ligne, vient de l'anglais."
+ },
+ {
+  "mot": "Thuriféraire",
+  "categorie": "n. m.",
+  "definition": "Flatteur zélé. À l'origine, celui qui porte l'encensoir à l'église.",
+  "exemple": "Entouré de thuriféraires, le ministre n'entendait plus aucune critique.",
+  "situations": [
+   "Le dirigeant ne s'entoure que de thuriféraires.",
+   "Ses thuriféraires ont salué un discours pourtant creux."
+  ],
+  "synonymes": [
+   "flatteur",
+   "laudateur",
+   "courtisan",
+   "encenseur"
+  ],
+  "piege": "Au sens figuré, le mot est toujours péjoratif."
+ },
+ {
+  "mot": "Prolixe",
+  "categorie": "adj.",
+  "definition": "Qui s'exprime trop longuement, avec trop de détails.",
+  "exemple": "L'orateur, prolixe, dépassa largement son temps de parole.",
+  "situations": [
+   "Un écrivain peut être prolifique sans être prolixe.",
+   "Ce rapport prolixe aurait pu tenir en dix pages."
+  ],
+  "synonymes": [
+   "verbeux",
+   "bavard",
+   "diffus",
+   "redondant"
+  ],
+  "piege": "Ne pas confondre avec « prolifique », qui produit beaucoup d'œuvres."
+ },
+ {
+  "mot": "Palinodie",
+  "categorie": "n. f.",
+  "definition": "Revirement complet d'opinion. S'emploie souvent au pluriel.",
+  "exemple": "Les palinodies du gouvernement ont fini par lasser les électeurs.",
+  "situations": [
+   "Ses palinodies successives ont ruiné sa crédibilité.",
+   "Après tant de palinodies, plus personne ne croyait à ses promesses."
+  ],
+  "synonymes": [
+   "revirement",
+   "volte-face",
+   "rétractation",
+   "retournement de veste"
+  ],
+  "piege": "À l'origine, une palinodie est un poème dans lequel l'auteur rétracte ce qu'il avait dit dans un précédent."
+ },
+ {
+  "mot": "Chafouin",
+  "categorie": "adj.",
+  "definition": "Qui a une mine sournoise et rusée. Ne signifie pas « boudeur ».",
+  "exemple": "Avec son air chafouin, il semblait toujours préparer un mauvais tour.",
+  "situations": [
+   "Il jeta un regard chafouin vers le tiroir-caisse.",
+   "Ce personnage chafouin se révèle être le traître de l'histoire."
+  ],
+  "synonymes": [
+   "sournois",
+   "rusé",
+   "finaud",
+   "matois"
+  ],
+  "piege": "Le sens « contrarié, de mauvaise humeur » se répand, mais il reste critiqué."
+ },
+ {
+  "mot": "Ineffable",
+  "categorie": "adj.",
+  "definition": "Qui ne peut être exprimé par des paroles, tant c'est intense.",
+  "exemple": "Devant ce paysage, elle éprouva une joie ineffable.",
+  "situations": [
+   "Un bonheur ineffable illuminait son visage.",
+   "La musique exprime parfois l'ineffable."
+  ],
+  "synonymes": [
+   "indicible",
+   "inexprimable",
+   "indescriptible"
+  ],
+  "piege": "Synonyme d'« indicible ». Ne pas confondre avec « ineffaçable »."
+ },
+ {
+  "mot": "Atermoiement",
+  "categorie": "n. m.",
+  "definition": "Fait de remettre une décision à plus tard. Surtout au pluriel.",
+  "exemple": "Après des mois d'atermoiements, la mairie a enfin tranché.",
+  "situations": [
+   "Les atermoiements du conseil ont fait échouer le projet.",
+   "Assez d'atermoiements : il faut décider aujourd'hui."
+  ],
+  "synonymes": [
+   "tergiversation",
+   "hésitation",
+   "faux-fuyant",
+   "report"
+  ],
+  "piege": "À l'origine, terme de droit : délai accordé à un débiteur pour payer."
+ },
+ {
+  "mot": "Démythifier",
+  "categorie": "v.",
+  "definition": "Ôter à quelque chose son caractère de mythe. Distinct de démystifier.",
+  "exemple": "Cette biographie démythifie l'artiste sans rien retirer à son génie.",
+  "situations": [
+   "Le documentaire démythifie la conquête de l'Ouest.",
+   "Il faut démythifier le génie solitaire : la science est collective."
+  ],
+  "synonymes": [
+   "désacraliser",
+   "démythologiser"
+  ],
+  "piege": "Démystifier : détromper quelqu'un d'une illusion. Démythifier : ôter à quelque chose son aura de mythe."
+ },
+ {
+  "mot": "Captieux",
+  "categorie": "adj.",
+  "definition": "Qui cherche à tromper par une apparence de vérité.",
+  "exemple": "Méfiez-vous de cet argument captieux : il repose sur une fausse évidence.",
+  "situations": [
+   "L'avocate a démonté une question captieuse.",
+   "Ce slogan repose sur un raccourci captieux."
+  ],
+  "synonymes": [
+   "fallacieux",
+   "spécieux",
+   "insidieux",
+   "trompeur"
+  ],
+  "piege": "Un raisonnement captieux paraît juste : c'est précisément ce qui le rend dangereux."
+ },
+ {
+  "mot": "Inénarrable",
+  "categorie": "adj.",
+  "definition": "D'un comique extraordinaire, qu'on ne peut raconter sans rire.",
+  "exemple": "Son entrée en scène, déguisé en homard, fut inénarrable.",
+  "situations": [
+   "Les répliques inénarrables de ce film sont devenues cultes.",
+   "Il nous a fait le récit inénarrable de son déménagement."
+  ],
+  "synonymes": [
+   "désopilant",
+   "impayable",
+   "cocasse",
+   "hilarant"
+  ],
+  "piege": "Littéralement « qu'on ne peut raconter », le mot s'emploie presque toujours pour le comique."
+ },
+ {
+  "mot": "Vindicte",
+  "categorie": "n. f.",
+  "definition": "Poursuite d'un crime au nom de la société, dans « vindicte publique ».",
+  "exemple": "Le procureur requiert au nom de la vindicte publique.",
+  "situations": [
+   "Le parquet représente la vindicte publique devant le tribunal.",
+   "En droit, la vindicte publique appartient à l'État, non à la victime."
+  ],
+  "synonymes": [
+   "poursuite",
+   "répression"
+  ],
+  "piege": "« Vindicte populaire », pour désigner la colère de la foule, est un emploi critiqué."
+ },
+ {
+  "mot": "Pusillanime",
+  "categorie": "adj.",
+  "definition": "Qui manque d'audace et de fermeté, qui craint de prendre des risques.",
+  "exemple": "Une direction pusillanime a laissé passer l'occasion.",
+  "situations": [
+   "Ce compromis pusillanime ne règle rien.",
+   "Ne soyez pas pusillanime : défendez votre idée en réunion."
+  ],
+  "synonymes": [
+   "timoré",
+   "craintif",
+   "frileux",
+   "pleutre"
+  ],
+  "piege": "Du latin pusillanimis, « qui a l'âme petite »."
+ },
+ {
+  "mot": "Truchement",
+  "categorie": "n. m.",
+  "definition": "Intermédiaire. « Par le truchement de » : par l'entremise de.",
+  "exemple": "Les deux parties ont négocié par le truchement d'un avocat.",
+  "situations": [
+   "Elle a obtenu le poste par le truchement d'un ancien collègue.",
+   "Le message est passé par le truchement de la presse."
+  ],
+  "synonymes": [
+   "intermédiaire",
+   "entremise",
+   "canal",
+   "biais"
+  ],
+  "piege": "À l'origine, le truchement désignait un interprète."
+ },
+ {
+  "mot": "Affres",
+  "categorie": "n. f. pl.",
+  "definition": "Tourments, angoisses extrêmes. Ne s'emploie qu'au pluriel.",
+  "exemple": "Il connut les affres de la page blanche pendant tout l'hiver.",
+  "situations": [
+   "Les affres de l'attente ont duré tout le week-end.",
+   "Le roman décrit les affres de la jalousie."
+  ],
+  "synonymes": [
+   "tourments",
+   "angoisses",
+   "transes",
+   "supplices"
+  ],
+  "piege": "Le singulier « une affre » est sorti de l'usage."
+ },
+ {
+  "mot": "Obvier",
+  "categorie": "v.",
+  "definition": "Prévenir un mal, y parer. Se construit avec « à ».",
+  "exemple": "Ces mesures visent à obvier aux pénuries de l'été.",
+  "situations": [
+   "Pour obvier à tout malentendu, précisons les délais par écrit.",
+   "Ce dispositif obvie aux risques d'incendie."
+  ],
+  "synonymes": [
+   "parer à",
+   "prévenir",
+   "remédier à"
+  ],
+  "piege": "On obvie à un risque, alors qu'on pallie un manque, sans « à »."
+ },
+ {
+  "mot": "Perclus",
+  "categorie": "adj.",
+  "definition": "Privé, en tout ou partie, de la capacité de bouger.",
+  "exemple": "Perclus de rhumatismes, il ne quittait plus son fauteuil.",
+  "situations": [
+   "Après dix heures de route, il était perclus de courbatures.",
+   "Percluse de douleurs, elle a dû annuler son voyage."
+  ],
+  "synonymes": [
+   "paralysé",
+   "impotent",
+   "ankylosé"
+  ],
+  "piege": "Le féminin est « percluse »."
+ },
+ {
+  "mot": "Dithyrambique",
+  "categorie": "adj.",
+  "definition": "Qui fait un éloge enthousiaste, souvent excessif.",
+  "exemple": "La critique, dithyrambique, parlait déjà de chef-d'œuvre.",
+  "situations": [
+   "Les avis dithyrambiques ont rempli la salle.",
+   "Méfiez-vous des recommandations trop dithyrambiques."
+  ],
+  "synonymes": [
+   "élogieux",
+   "enthousiaste",
+   "louangeur",
+   "panégyrique"
+  ],
+  "piege": "Dans la Grèce antique, le dithyrambe était un chant en l'honneur de Dionysos."
+ },
+ {
+  "mot": "Se gausser",
+  "categorie": "v. pron.",
+  "lemme": "gausser",
+  "definition": "Se moquer ouvertement de quelqu'un ou de quelque chose.",
+  "exemple": "Ses collègues se gaussaient de ses prédictions, qui se sont pourtant réalisées.",
+  "situations": [
+   "Ils se gaussaient de son accent, avant de l'adopter.",
+   "La presse satirique se gausse volontiers des puissants."
+  ],
+  "synonymes": [
+   "se moquer",
+   "railler",
+   "brocarder",
+   "persifler"
+  ],
+  "piege": "Verbe pronominal : on se gausse de quelqu'un, on ne « gausse » pas quelqu'un."
+ },
+ {
+  "mot": "Amphigourique",
+  "categorie": "adj.",
+  "definition": "Volontairement obscur, embrouillé au point d'en devenir incompréhensible.",
+  "exemple": "Son rapport amphigourique n'a éclairé personne.",
+  "situations": [
+   "Une note de service amphigourique, que chacun a interprétée à sa façon.",
+   "Il cultive un style amphigourique pour masquer le vide du propos."
+  ],
+  "synonymes": [
+   "abscons",
+   "nébuleux",
+   "filandreux"
+  ],
+  "piege": "S'emploie surtout pour un discours ou un texte, rarement pour une personne."
+ },
+ {
+  "mot": "Anathème",
+  "categorie": "n. m.",
+  "definition": "Condamnation publique et solennelle, à l'origine une excommunication.",
+  "exemple": "Le comité a jeté l'anathème sur cette méthode.",
+  "situations": [
+   "Prononcer l'anathème contre une pratique du secteur.",
+   "Son refus lui a valu un anathème durable."
+  ],
+  "synonymes": [
+   "malédiction",
+   "condamnation",
+   "réprobation"
+  ],
+  "piege": "On jette ou on prononce l'anathème. « Faire anathème » n'existe pas."
+ },
+ {
+  "mot": "Antienne",
+  "categorie": "n. f.",
+  "definition": "Refrain que l'on répète sans fin, propos ressassé.",
+  "exemple": "C'est toujours la même antienne : le budget, puis le calendrier.",
+  "situations": [
+   "On connaît l'antienne du manque de moyens.",
+   "Il entonne son antienne sur la fin du métier."
+  ],
+  "synonymes": [
+   "rengaine",
+   "leitmotiv",
+   "litanie"
+  ],
+  "piege": "Se prononce « an-tiène ». Le mot vient du chant liturgique, d'où l'idée de reprise."
+ },
+ {
+  "mot": "Apocryphe",
+  "categorie": "adj.",
+  "definition": "Dont l'authenticité est douteuse, qu'on attribue à tort à quelqu'un.",
+  "exemple": "Cette citation de Churchill est apocryphe.",
+  "situations": [
+   "Un témoignage apocryphe circule depuis des années.",
+   "La lettre est apocryphe : l'écriture ne correspond pas."
+  ],
+  "synonymes": [
+   "douteux",
+   "inauthentique",
+   "controuvé"
+  ],
+  "piege": "Apocryphe ne veut pas dire faux au sens de mensonger : il dit que l'attribution n'est pas établie."
+ },
+ {
+  "mot": "Atermoyer",
+  "categorie": "v.",
+  "definition": "Remettre à plus tard, gagner du temps par des délais successifs.",
+  "exemple": "La direction atermoie depuis trois mois sur ce recrutement.",
+  "situations": [
+   "Cesser d'atermoyer et trancher.",
+   "Il atermoie pour éviter d'annoncer la nouvelle."
+  ],
+  "synonymes": [
+   "temporiser",
+   "tergiverser",
+   "différer"
+  ],
+  "piege": "Atermoyer, c'est retarder ; tergiverser, c'est hésiter en biaisant. Les deux se recoupent sans se confondre."
+ },
+ {
+  "mot": "Badiner",
+  "categorie": "v.",
+  "definition": "Plaisanter légèrement, ne pas prendre au sérieux.",
+  "exemple": "On ne badine pas avec les délais de ce client.",
+  "situations": [
+   "Elle badine volontiers en réunion pour détendre l'atmosphère.",
+   "Ce n'est pas un sujet avec lequel on badine."
+  ],
+  "synonymes": [
+   "plaisanter",
+   "folâtrer",
+   "batifoler"
+  ],
+  "piege": "S'emploie presque toujours à la forme négative : on ne badine pas avec quelque chose."
+ },
+ {
+  "mot": "Byzantin",
+  "categorie": "adj.",
+  "definition": "Se dit d'une discussion d'une subtilité excessive et stérile.",
+  "exemple": "Un débat byzantin sur la couleur du bouton.",
+  "situations": [
+   "La réunion a viré aux querelles byzantines.",
+   "Évitons les distinctions byzantines, décidons."
+  ],
+  "synonymes": [
+   "oiseux",
+   "spécieux",
+   "futile"
+  ],
+  "piege": "L'allusion vient des querelles théologiques de Byzance. Le mot garde par ailleurs son sens géographique, neutre."
+ },
+ {
+  "mot": "Circonlocution",
+  "categorie": "n. f.",
+  "definition": "Détour de langage pour éviter de dire les choses directement.",
+  "exemple": "Après dix minutes de circonlocutions, il a fini par annoncer le report.",
+  "situations": [
+   "Épargnez-moi les circonlocutions.",
+   "Ses circonlocutions trahissaient son embarras."
+  ],
+  "synonymes": [
+   "périphrase",
+   "détour",
+   "ambages"
+  ],
+  "piege": "Ne pas confondre avec « circonvolution », qui désigne un enroulement, notamment celui du cerveau."
+ },
+ {
+  "mot": "Coercition",
+  "categorie": "n. f.",
+  "definition": "Contrainte exercée sur quelqu'un pour l'obliger à agir.",
+  "exemple": "Obtenir l'adhésion sans coercition demande plus de temps.",
+  "situations": [
+   "Un pouvoir de coercition inscrit dans le contrat.",
+   "La coercition produit de l'obéissance, pas de l'engagement."
+  ],
+  "synonymes": [
+   "contrainte",
+   "pression",
+   "force"
+  ],
+  "piege": "Se prononce « co-èr-si-sion ». L'adjectif est « coercitif »."
+ },
+ {
+  "mot": "Commensal",
+  "categorie": "n. m.",
+  "definition": "Personne qui mange habituellement à la même table qu'une autre.",
+  "exemple": "Ses commensaux du mardi midi forment un petit club.",
+  "situations": [
+   "Nous avons été commensaux pendant toute cette année de formation.",
+   "Le déjeuner réunit les mêmes commensaux depuis dix ans."
+  ],
+  "synonymes": [
+   "convive",
+   "compagnon de table"
+  ],
+  "piege": "En biologie, le commensalisme désigne une relation où l'un profite sans nuire à l'autre : même racine, sens différent."
+ },
+ {
+  "mot": "Consécutif",
+  "categorie": "adj.",
+  "definition": "Qui suit immédiatement, ou qui résulte de quelque chose.",
+  "exemple": "Trois refus consécutifs, consécutifs à un dossier mal présenté.",
+  "situations": [
+   "Deux trimestres consécutifs de baisse.",
+   "Une fatigue consécutive à des semaines de surcharge."
+  ],
+  "synonymes": [
+   "successif",
+   "subséquent",
+   "résultant"
+  ],
+  "piege": "« Consécutif à » veut dire causé par ; employé seul, il veut dire qui se suit. Deux sens, une seule forme."
+ },
+ {
+  "mot": "Contrit",
+  "categorie": "adj.",
+  "definition": "Qui exprime un regret sincère de sa faute.",
+  "exemple": "Il est revenu contrit, le dossier sous le bras.",
+  "situations": [
+   "Un message contrit après l'erreur d'envoi.",
+   "Elle affichait une mine contrite peu convaincante."
+  ],
+  "synonymes": [
+   "repentant",
+   "penaud",
+   "marri"
+  ],
+  "piege": "La contrition suppose le regret moral, pas la simple gêne."
+ },
+ {
+  "mot": "Croître",
+  "categorie": "v.",
+  "definition": "Devenir plus grand, augmenter.",
+  "exemple": "Le trafic du site croît de dix pour cent chaque mois.",
+  "situations": [
+   "Les coûts croissent plus vite que les recettes.",
+   "Faire croître une audience demande de la régularité."
+  ],
+  "synonymes": [
+   "augmenter",
+   "progresser",
+   "grandir"
+  ],
+  "piege": "L'accent circonflexe distingue de « croire » : il croît (augmente), il croit (pense). Il disparaît quand la confusion n'est pas possible."
+ },
+ {
+  "mot": "Décade",
+  "categorie": "n. f.",
+  "definition": "Période de dix jours.",
+  "exemple": "La première décade de janvier a été calme.",
+  "situations": [
+   "Le bilan est fait à chaque décade.",
+   "La campagne couvre les deux dernières décades du mois."
+  ],
+  "synonymes": [
+   "dizaine de jours"
+  ],
+  "piege": "Pour dix ans, dites décennie. L'anglais decade signifie bien dix ans, d'où la confusion fréquente."
+ },
+ {
+  "mot": "Déceptif",
+  "categorie": "adj.",
+  "definition": "Qui trompe l'attente, qui induit en erreur.",
+  "exemple": "Une page d'accueil déceptive, qui promet plus qu'elle ne donne.",
+  "situations": [
+   "Un titre déceptif fait grimper les clics et chuter la confiance.",
+   "Le design déceptif finit par coûter cher en réputation."
+  ],
+  "synonymes": [
+   "trompeur",
+   "fallacieux"
+  ],
+  "piege": "Ne veut pas dire décevant au sens de « qui déçoit par sa médiocrité », même si l'usage glisse dans ce sens."
+ },
+ {
+  "mot": "Dirimant",
+  "categorie": "adj.",
+  "definition": "Qui empêche absolument, qui rend nul.",
+  "exemple": "Ce point de droit est dirimant pour la suite du projet.",
+  "situations": [
+   "Aucun obstacle dirimant n'a été relevé.",
+   "Le défaut de signature est dirimant."
+  ],
+  "synonymes": [
+   "rédhibitoire",
+   "bloquant",
+   "absolu"
+  ],
+  "piege": "Terme juridique passé dans la langue des réunions. Un empêchement dirimant n'admet aucune suite."
+ },
+ {
+  "mot": "Dispendieux",
+  "categorie": "adj.",
+  "definition": "Qui occasionne beaucoup de dépense.",
+  "exemple": "Un dispositif efficace mais dispendieux.",
+  "situations": [
+   "Des habitudes dispendieuses en fin d'exercice.",
+   "Le prototype s'est révélé plus dispendieux que prévu."
+  ],
+  "synonymes": [
+   "coûteux",
+   "onéreux",
+   "ruineux"
+  ],
+  "piege": "Qualifie la dépense engagée, pas le prix affiché : on dit un produit cher, un projet dispendieux."
+ },
+ {
+  "mot": "Échoir",
+  "categorie": "v.",
+  "definition": "Arriver à échéance ; revenir à quelqu'un par le sort.",
+  "exemple": "La facture échoit le 31 du mois.",
+  "situations": [
+   "Cette tâche m'est échue sans que je l'aie demandée.",
+   "Le loyer échoit le premier de chaque mois."
+  ],
+  "synonymes": [
+   "expirer",
+   "revenir",
+   "incomber"
+  ],
+  "piege": "Verbe défectif : il échoit, ils échoient, il échut, échu. Ne pas confondre avec « échouer »."
+ },
+ {
+  "mot": "Émérite",
+  "categorie": "adj.",
+  "definition": "Qui a cessé ses fonctions tout en gardant son titre ; par extension, d'une habileté éprouvée.",
+  "exemple": "Une professeure émérite a ouvert le colloque.",
+  "situations": [
+   "Un négociateur émérite, respecté de toute la filière.",
+   "Il est devenu directeur émérite après vingt ans de maison."
+  ],
+  "synonymes": [
+   "chevronné",
+   "expérimenté",
+   "honoraire"
+  ],
+  "piege": "Le sens premier est statutaire. L'employer comme simple superlatif de « excellent » affaiblit le mot."
+ },
+ {
+  "mot": "Fallacieux",
+  "categorie": "adj.",
+  "definition": "Qui induit en erreur sous une apparence de vérité.",
+  "exemple": "Un argument fallacieux sur la rentabilité.",
+  "situations": [
+   "Des chiffres présentés de façon fallacieuse.",
+   "Une promesse fallacieuse de résultat immédiat."
+  ],
+  "synonymes": [
+   "trompeur",
+   "captieux",
+   "spécieux"
+  ],
+  "piege": "Fallacieux suppose une intention de tromper, à la différence d'« erroné », qui est seulement faux."
+ },
+ {
+  "mot": "Fustiger",
+  "categorie": "v.",
+  "definition": "Critiquer très vivement, publiquement.",
+  "exemple": "La tribune fustige l'inaction des pouvoirs publics.",
+  "situations": [
+   "Elle a fustigé le manque de préparation.",
+   "Un éditorial qui fustige la filière entière."
+  ],
+  "synonymes": [
+   "vilipender",
+   "stigmatiser",
+   "pourfendre"
+  ],
+  "piege": "À l'origine, fustiger c'est battre à coups de bâton. Le sens figuré reste violent : à réserver aux critiques fortes."
+ },
+ {
+  "mot": "Gageure",
+  "categorie": "n. f.",
+  "definition": "Projet si difficile qu'il paraît impossible à tenir.",
+  "exemple": "Tenir ce délai est une gageure.",
+  "situations": [
+   "Réunir tout le monde un vendredi relève de la gageure.",
+   "C'est une gageure que de faire tenir cela en une page."
+  ],
+  "synonymes": [
+   "défi",
+   "pari",
+   "tour de force"
+  ],
+  "piege": "Se prononce « ga-jure » et non « ga-jeure ». Le e sert seulement à adoucir le g."
+ },
+ {
+  "mot": "Hagiographie",
+  "categorie": "n. f.",
+  "definition": "Récit de vie exagérément élogieux.",
+  "exemple": "Ce portrait tourne à l'hagiographie.",
+  "situations": [
+   "Une biographie d'entreprise qui vire à l'hagiographie.",
+   "Il voulait un portrait, on lui a rendu une hagiographie."
+  ],
+  "synonymes": [
+   "panégyrique",
+   "apologie",
+   "éloge"
+  ],
+  "piege": "À l'origine, la vie d'un saint. Le mot est devenu critique : l'employer, c'est reprocher le manque de recul."
+ },
+ {
+  "mot": "Idoine",
+  "categorie": "adj.",
+  "definition": "Qui convient parfaitement à un usage.",
+  "exemple": "Choisir le canal idoine pour cette annonce.",
+  "situations": [
+   "Le format idoine pour un public pressé.",
+   "Trouver la personne idoine prendra deux semaines."
+  ],
+  "synonymes": [
+   "approprié",
+   "adéquat",
+   "ad hoc"
+  ],
+  "piege": "Se place presque toujours après le nom et appartient à un registre soutenu."
+ },
+ {
+  "mot": "Impavide",
+  "categorie": "adj.",
+  "definition": "Qui ne manifeste aucune peur.",
+  "exemple": "Impavide, elle a présenté les chiffres au comité.",
+  "situations": [
+   "Il est resté impavide sous les critiques.",
+   "Une façade impavide, qui cachait beaucoup de doutes."
+  ],
+  "synonymes": [
+   "imperturbable",
+   "stoïque",
+   "inébranlable"
+  ],
+  "piege": "Décrit l'absence de peur visible, pas l'indifférence : ne pas confondre avec « impassible », plus large."
+ },
+ {
+  "mot": "Impéritie",
+  "categorie": "n. f.",
+  "definition": "Incapacité manifeste dans l'exercice d'une fonction.",
+  "exemple": "Le rapport pointe l'impéritie de la direction.",
+  "situations": [
+   "Une impéritie coûteuse au moment du lancement.",
+   "On a mis sur le compte de l'impéritie ce qui relevait du manque de moyens."
+  ],
+  "synonymes": [
+   "incompétence",
+   "inaptitude",
+   "maladresse"
+  ],
+  "piege": "Se prononce « in-pé-ri-cie ». Le mot est très accusateur, à manier avec précaution."
+ },
+ {
+  "mot": "Incommensurable",
+  "categorie": "adj.",
+  "definition": "Qu'on ne peut mesurer, d'une grandeur sans commune mesure.",
+  "exemple": "Un écart incommensurable entre la promesse et le résultat.",
+  "situations": [
+   "Une patience incommensurable.",
+   "Les deux situations sont incommensurables : les comparer n'a pas de sens."
+  ],
+  "synonymes": [
+   "démesuré",
+   "incalculable",
+   "immense"
+  ],
+  "piege": "Le sens exact est « sans commune mesure », donc non comparable, plus que simplement très grand."
+ },
+ {
+  "mot": "Inchoatif",
+  "categorie": "adj.",
+  "definition": "Qui exprime le commencement d'une action.",
+  "exemple": "« S'endormir » est un verbe inchoatif.",
+  "situations": [
+   "La valeur inchoative de « se mettre à ».",
+   "Les verbes inchoatifs marquent l'entrée dans un état."
+  ],
+  "synonymes": [
+   "initial",
+   "commençant"
+  ],
+  "piege": "Se prononce « in-ko-a-tif ». Terme de grammaire, utile pour parler précisément d'un début."
+ },
+ {
+  "mot": "Infondé",
+  "categorie": "adj.",
+  "definition": "Qui ne repose sur aucun fondement.",
+  "exemple": "Une crainte infondée, mais tenace.",
+  "situations": [
+   "Des reproches infondés, qu'aucun chiffre ne soutient.",
+   "La rumeur est infondée."
+  ],
+  "synonymes": [
+   "injustifié",
+   "gratuit",
+   "sans fondement"
+  ],
+  "piege": "S'écrit en un seul mot. « Non fondé » existe aussi et reste correct."
+ },
+ {
+  "mot": "Inopiné",
+  "categorie": "adj.",
+  "definition": "Qui arrive sans qu'on s'y attende.",
+  "exemple": "Une visite inopinée du client.",
+  "situations": [
+   "Un contrôle inopiné des stocks.",
+   "Son départ inopiné a désorganisé l'équipe."
+  ],
+  "synonymes": [
+   "imprévu",
+   "soudain",
+   "impromptu"
+  ],
+  "piege": "L'inopiné surprend sans être nécessairement brutal : il s'oppose à ce qui était annoncé."
+ },
+ {
+  "mot": "Insigne",
+  "categorie": "adj.",
+  "definition": "Remarquable, qui se distingue nettement.",
+  "exemple": "Une maladresse insigne.",
+  "situations": [
+   "Un honneur insigne pour une si jeune maison.",
+   "Il a fait preuve d'une insigne mauvaise foi."
+  ],
+  "synonymes": [
+   "notable",
+   "éclatant",
+   "signalé"
+  ],
+  "piege": "L'adjectif n'a rien à voir avec le nom « insigne », le badge. Il s'emploie en bien comme en mal."
+ },
+ {
+  "mot": "Itératif",
+  "categorie": "adj.",
+  "definition": "Qui se répète, fait à plusieurs reprises.",
+  "exemple": "Un travail itératif, repris à chaque retour client.",
+  "situations": [
+   "Des relances itératives et sans effet.",
+   "Une conception itérative plutôt qu'un plan figé."
+  ],
+  "synonymes": [
+   "répété",
+   "réitéré",
+   "cyclique"
+  ],
+  "piege": "Ne pas confondre avec « itinérant », qui se déplace."
+ },
+ {
+  "mot": "Jactance",
+  "categorie": "n. f.",
+  "definition": "Vantardise bruyante.",
+  "exemple": "Sa jactance a fini par lasser le jury.",
+  "situations": [
+   "Beaucoup de jactance, peu de preuves.",
+   "Il présente ses résultats sans jactance."
+  ],
+  "synonymes": [
+   "forfanterie",
+   "vantardise",
+   "hâblerie"
+  ],
+  "piege": "En argot, la jactance désigne aussi le fait de parler. Le sens soutenu reste péjoratif."
+ },
+ {
+  "mot": "Laconique",
+  "categorie": "adj.",
+  "definition": "Qui s'exprime en très peu de mots.",
+  "exemple": "Une réponse laconique : « Non. »",
+  "situations": [
+   "Un message laconique, qu'on a relu trois fois.",
+   "Elle est laconique en réunion et précise par écrit."
+  ],
+  "synonymes": [
+   "bref",
+   "concis",
+   "lapidaire"
+  ],
+  "piege": "Le mot vient de la Laconie, région de Sparte, réputée pour ses réponses brèves."
+ },
+ {
+  "mot": "Liminaire",
+  "categorie": "adj.",
+  "definition": "Qui se trouve au début d'un texte ou d'un discours.",
+  "exemple": "Une remarque liminaire avant d'entrer dans le détail.",
+  "situations": [
+   "Le propos liminaire a duré plus que la présentation.",
+   "Une note liminaire précise la méthode."
+  ],
+  "synonymes": [
+   "introductif",
+   "préliminaire",
+   "initial"
+  ],
+  "piege": "Vient de « limen », le seuil. S'emploie pour un texte, pas pour une étape de projet."
+ },
+ {
+  "mot": "Lénifiant",
+  "categorie": "adj.",
+  "definition": "Qui apaise à l'excès, au point d'endormir la vigilance.",
+  "exemple": "Un discours lénifiant sur la situation financière.",
+  "situations": [
+   "Des éléments de langage lénifiants.",
+   "Un rapport lénifiant que personne n'a cru."
+  ],
+  "synonymes": [
+   "apaisant",
+   "anesthésiant",
+   "rassurant"
+  ],
+  "piege": "Le mot est devenu critique : il reproche un apaisement de façade."
+ },
+ {
+  "mot": "Mansuétude",
+  "categorie": "n. f.",
+  "definition": "Douceur indulgente envers une faute.",
+  "exemple": "Le jury a fait preuve de mansuétude.",
+  "situations": [
+   "Compter sur la mansuétude du client après ce retard.",
+   "Une mansuétude qui ne doit pas devenir de la complaisance."
+  ],
+  "synonymes": [
+   "indulgence",
+   "clémence",
+   "mesure"
+  ],
+  "piege": "La mansuétude vient de celui qui pourrait punir : elle suppose un rapport d'autorité."
+ },
+ {
+  "mot": "Nonobstant",
+  "categorie": "adv.",
+  "definition": "Malgré cela, sans tenir compte de.",
+  "exemple": "Nonobstant ces réserves, le projet est validé.",
+  "situations": [
+   "Nonobstant le retard, le budget est tenu.",
+   "Il a signé nonobstant l'avis du service juridique."
+  ],
+  "synonymes": [
+   "malgré",
+   "néanmoins",
+   "cependant"
+  ],
+  "piege": "S'emploie comme préposition devant un nom, sans « de » : nonobstant les réserves."
+ },
+ {
+  "mot": "Obérer",
+  "categorie": "v.",
+  "definition": "Charger de dettes ; par extension, compromettre gravement.",
+  "exemple": "Ce choix obère nos marges pour trois ans.",
+  "situations": [
+   "Un investissement qui obère la trésorerie.",
+   "Le retard obère les chances de livrer à temps."
+  ],
+  "synonymes": [
+   "grever",
+   "compromettre",
+   "alourdir"
+  ],
+  "piege": "Le sens premier est financier. L'extension est admise, mais garde l'idée d'un poids durable."
+ },
+ {
+  "mot": "Opiniâtre",
+  "categorie": "adj.",
+  "definition": "Qui tient bon avec une ténacité que rien ne décourage.",
+  "exemple": "Un travail opiniâtre de deux ans.",
+  "situations": [
+   "Une toux opiniâtre.",
+   "Elle est opiniâtre, et c'est ce qui a sauvé le dossier."
+  ],
+  "synonymes": [
+   "tenace",
+   "persévérant",
+   "obstiné"
+  ],
+  "piege": "Se prononce « o-pi-nia-tre ». Plutôt mélioratif, là où « obstiné » penche vers le reproche."
+ },
+ {
+  "mot": "Paradigme",
+  "categorie": "n. m.",
+  "definition": "Modèle de référence qui organise une façon de penser.",
+  "exemple": "Changer de paradigme, c'est changer les questions, pas seulement les réponses.",
+  "situations": [
+   "Le paradigme dominant du secteur depuis vingt ans.",
+   "Un changement de paradigme dans la relation client."
+  ],
+  "synonymes": [
+   "modèle",
+   "cadre",
+   "référence"
+  ],
+  "piege": "Le mot est usé par le jargon. En grammaire, il désigne aussi un tableau de formes, comme une conjugaison."
+ },
+ {
+  "mot": "Pérenne",
+  "categorie": "adj.",
+  "definition": "Qui dure longtemps, qui se maintient.",
+  "exemple": "Chercher un modèle pérenne plutôt qu'un coup d'éclat.",
+  "situations": [
+   "Un financement pérenne, reconduit chaque année.",
+   "Une plante pérenne traverse l'hiver."
+  ],
+  "synonymes": [
+   "durable",
+   "permanent",
+   "stable"
+  ],
+  "piege": "Deux n et deux e : pérenne. Le verbe est « pérenniser », avec deux n."
+ },
+ {
+  "mot": "Prébende",
+  "categorie": "n. f.",
+  "definition": "Revenu attaché à une fonction, souvent obtenu sans grand travail.",
+  "exemple": "Un poste qui tient plus de la prébende que de la mission.",
+  "situations": [
+   "Distribuer des prébendes pour s'assurer des soutiens.",
+   "Il vit d'une prébende confortable."
+  ],
+  "synonymes": [
+   "sinécure",
+   "rente",
+   "avantage"
+  ],
+  "piege": "À l'origine, un revenu ecclésiastique. Le mot est aujourd'hui nettement critique."
+ },
+ {
+  "mot": "Prégnant",
+  "categorie": "adj.",
+  "definition": "Qui s'impose fortement à l'esprit ou au regard.",
+  "exemple": "Une image prégnante, qu'on n'oublie pas.",
+  "situations": [
+   "Un enjeu prégnant pour toute la filière.",
+   "Le silence était prégnant."
+  ],
+  "synonymes": [
+   "marquant",
+   "frappant",
+   "insistant"
+  ],
+  "piege": "Vient de la psychologie de la forme. Rien à voir avec la grossesse, malgré l'anglais pregnant."
+ },
+ {
+  "mot": "Prolégomènes",
+  "categorie": "n. m. pl.",
+  "definition": "Ensemble des notions préliminaires à l'étude d'une question.",
+  "exemple": "Après vingt minutes de prolégomènes, nous avons abordé le sujet.",
+  "situations": [
+   "Les prolégomènes occupent le tiers du document.",
+   "Passons les prolégomènes, le temps presse."
+  ],
+  "synonymes": [
+   "préliminaires",
+   "introduction",
+   "préambule"
+  ],
+  "piege": "Toujours au pluriel. Le mot est volontiers ironique quand l'introduction s'éternise."
+ },
+ {
+  "mot": "Promptitude",
+  "categorie": "n. f.",
+  "definition": "Rapidité à agir ou à répondre.",
+  "exemple": "La promptitude de sa réponse a débloqué la situation.",
+  "situations": [
+   "Une promptitude qui tranche avec les habitudes maison.",
+   "Agir avec promptitude sans précipitation."
+  ],
+  "synonymes": [
+   "célérité",
+   "rapidité",
+   "diligence"
+  ],
+  "piege": "Le p de prompt ne se prononce pas. La promptitude est une qualité ; la précipitation, un défaut."
+ },
+ {
+  "mot": "Quérulent",
+  "categorie": "adj.",
+  "definition": "Qui réclame sans cesse, procédurier.",
+  "exemple": "Un correspondant quérulent, qui conteste chaque facture.",
+  "situations": [
+   "Des courriers quérulents toutes les semaines.",
+   "Une attitude quérulente qui épuise le service."
+  ],
+  "synonymes": [
+   "procédurier",
+   "revendicatif",
+   "chicanier"
+  ],
+  "piege": "Terme d'origine psychiatrique, passé dans le langage courant. À employer avec prudence sur des personnes."
+ },
+ {
+  "mot": "Rémanent",
+  "categorie": "adj.",
+  "definition": "Qui subsiste après la disparition de sa cause.",
+  "exemple": "Un effet rémanent de la campagne, six mois après.",
+  "situations": [
+   "Une image rémanente sur un vieil écran.",
+   "Un doute rémanent dans l'équipe."
+  ],
+  "synonymes": [
+   "persistant",
+   "résiduel",
+   "durable"
+  ],
+  "piege": "Ne pas confondre avec « récurrent », qui revient par intervalles."
+ },
+ {
+  "mot": "Résilier",
+  "categorie": "v.",
+  "definition": "Mettre fin à un contrat selon les formes prévues.",
+  "exemple": "Résilier l'abonnement avant la date anniversaire.",
+  "situations": [
+   "La clause permet de résilier sans frais.",
+   "Nous avons résilié le bail en novembre."
+  ],
+  "synonymes": [
+   "dénoncer",
+   "rompre",
+   "annuler"
+  ],
+  "piege": "On résilie un contrat, on annule une commande, on rompt un engagement. Les trois ne sont pas interchangeables."
+ },
+ {
+  "mot": "Sempiternel",
+  "categorie": "adj.",
+  "definition": "Qui revient sans cesse, au point de lasser.",
+  "exemple": "La sempiternelle question du reporting.",
+  "situations": [
+   "Ses sempiternelles remarques sur la ponctualité.",
+   "Le sempiternel débat sur l'outil à choisir."
+  ],
+  "synonymes": [
+   "perpétuel",
+   "éternel",
+   "continuel"
+  ],
+  "piege": "Se prononce « sin-pi-ter-nel ». Le mot porte toujours une pointe d'agacement."
+ },
+ {
+  "mot": "Spécieux",
+  "categorie": "adj.",
+  "definition": "Qui n'a que l'apparence de la vérité.",
+  "exemple": "Un raisonnement spécieux, séduisant au premier abord.",
+  "situations": [
+   "Un argument spécieux pour justifier le retard.",
+   "La démonstration est spécieuse : la prémisse est fausse."
+  ],
+  "synonymes": [
+   "captieux",
+   "fallacieux",
+   "trompeur"
+  ],
+  "piege": "Vient de « species », l'apparence. Rien à voir avec « spécial » ni avec « spécifique »."
+ },
+ {
+  "mot": "Subsumer",
+  "categorie": "v.",
+  "definition": "Ranger un cas particulier sous une notion plus générale.",
+  "exemple": "Ces trois incidents se subsument sous un même problème de process.",
+  "situations": [
+   "Subsumer les retours clients sous quatre grandes catégories.",
+   "Le concept subsume des réalités très différentes."
+  ],
+  "synonymes": [
+   "englober",
+   "ranger",
+   "classer"
+  ],
+  "piege": "Terme de logique. Il ne signifie pas résumer, malgré la ressemblance."
+ },
+ {
+  "mot": "Tautologie",
+  "categorie": "n. f.",
+  "definition": "Énoncé qui répète la même idée sous une autre forme, sans rien apprendre.",
+  "exemple": "« Le client veut un bon produit » est une tautologie.",
+  "situations": [
+   "Le rapport enchaîne les tautologies.",
+   "Attention à la tautologie dans la définition."
+  ],
+  "synonymes": [
+   "truisme",
+   "lapalissade",
+   "pléonasme"
+  ],
+  "piege": "En logique, une tautologie est toujours vraie, ce qui n'est pas un défaut. Dans la langue courante, c'est un reproche."
+ },
+ {
+  "mot": "Topique",
+  "categorie": "adj.",
+  "definition": "Qui concerne exactement le sujet traité.",
+  "exemple": "Une remarque topique, qui va au cœur du problème.",
+  "situations": [
+   "L'exemple est topique de la difficulté rencontrée.",
+   "Ce cas n'est pas topique, il est marginal."
+  ],
+  "synonymes": [
+   "pertinent",
+   "caractéristique",
+   "significatif"
+  ],
+  "piege": "En médecine, un topique s'applique localement sur la peau. Même racine, le lieu, sens différent."
+ },
+ {
+  "mot": "Vénal",
+  "categorie": "adj.",
+  "definition": "Qui se laisse acheter ; qui se rapporte à la vente.",
+  "exemple": "La valeur vénale du bien a été réévaluée.",
+  "situations": [
+   "Une charge vénale, transmissible contre paiement.",
+   "Il refuse toute approche vénale du métier."
+  ],
+  "synonymes": [
+   "corruptible",
+   "marchand",
+   "monnayable"
+  ],
+  "piege": "Deux sens très différents : l'un moral et péjoratif, l'autre technique et neutre, surtout en droit."
+ },
+ {
+  "mot": "Véniel",
+  "categorie": "adj.",
+  "definition": "Sans gravité, pardonnable.",
+  "exemple": "Une erreur vénielle au regard de l'ensemble.",
+  "situations": [
+   "Des manquements véniels, corrigés sur-le-champ.",
+   "Rien de véniel dans cet oubli, il nous coûte le marché."
+  ],
+  "synonymes": [
+   "léger",
+   "bénin",
+   "pardonnable"
+  ],
+  "piege": "S'oppose à « mortel » dans le vocabulaire religieux des péchés. Ne pas confondre avec « vénal »."
+ },
+ {
+  "mot": "Vindicatif",
+  "categorie": "adj.",
+  "definition": "Qui cherche à se venger.",
+  "exemple": "Un courrier vindicatif, écrit trop vite.",
+  "situations": [
+   "Une sortie vindicative en fin de réunion.",
+   "Il n'est pas vindicatif, seulement exigeant."
+  ],
+  "synonymes": [
+   "rancunier",
+   "revanchard",
+   "hargneux"
+  ],
+  "piege": "Ne signifie pas « revendicatif », qui réclame un droit. Les deux mots se confondent souvent à l'oral."
+ },
+ {
+  "mot": "Volubile",
+  "categorie": "adj.",
+  "definition": "Qui parle beaucoup et avec aisance.",
+  "exemple": "Volubile au téléphone, silencieux par écrit.",
+  "situations": [
+   "Un interlocuteur volubile, difficile à interrompre.",
+   "Elle devient volubile dès qu'on aborde son sujet."
+  ],
+  "synonymes": [
+   "loquace",
+   "bavard",
+   "prolixe"
+  ],
+  "piege": "En botanique, une plante volubile s'enroule autour d'un support. Le mot dit l'aisance, pas forcément l'excès."
+ },
+ {
+  "mot": "Acrimonie",
+  "categorie": "n. f.",
+  "definition": "Aigreur qui perce dans le ton ou les propos.",
+  "exemple": "Il a répondu sans acrimonie, ce qui a désamorcé la réunion.",
+  "situations": [
+   "Une discussion menée avec acrimonie.",
+   "On sentait l'acrimonie derrière la politesse."
+  ],
+  "synonymes": [
+   "aigreur",
+   "âpreté",
+   "hargne"
+  ],
+  "piege": "L'acrimonie est dans le ton. Pour le sentiment durable, on parle plutôt de rancune."
+ },
+ {
+  "mot": "Adjuvant",
+  "categorie": "n. m.",
+  "definition": "Ce qui aide, renforce l'action principale.",
+  "exemple": "La recommandation d'un confrère a servi d'adjuvant au dossier.",
+  "situations": [
+   "Un adjuvant utile, mais pas suffisant.",
+   "En récit, l'adjuvant est le personnage qui aide le héros."
+  ],
+  "synonymes": [
+   "auxiliaire",
+   "soutien",
+   "appui"
+  ],
+  "piege": "Le mot est à la fois médical, chimique et narratif : le contexte décide du sens."
+ },
+ {
+  "mot": "Affable",
+  "categorie": "adj.",
+  "definition": "D'un abord aimable et accessible.",
+  "exemple": "Un directeur affable, qui prend le temps de dire bonjour.",
+  "situations": [
+   "Elle est affable sans être familière.",
+   "Un accueil affable change la première impression."
+  ],
+  "synonymes": [
+   "avenant",
+   "courtois",
+   "accueillant"
+  ],
+  "piege": "L'affabilité est une manière d'être avec autrui, pas une qualité de caractère profonde."
+ },
+ {
+  "mot": "Afférent",
+  "categorie": "adj.",
+  "definition": "Qui se rapporte à quelque chose.",
+  "exemple": "Les documents afférents au contrat.",
+  "situations": [
+   "Les charges afférentes à ce poste.",
+   "Transmettre les pièces afférentes au dossier."
+  ],
+  "synonymes": [
+   "relatif",
+   "correspondant",
+   "attaché"
+  ],
+  "piege": "Se construit avec « à ». En anatomie, un nerf afférent conduit vers le centre."
+ },
+ {
+  "mot": "Agrément",
+  "categorie": "n. m.",
+  "definition": "Autorisation officielle ; ou charme qui rend agréable.",
+  "exemple": "L'agrément de l'organisme a été renouvelé pour cinq ans.",
+  "situations": [
+   "Un jardin d'agrément.",
+   "Obtenir l'agrément de la commission avant d'ouvrir."
+  ],
+  "synonymes": [
+   "autorisation",
+   "approbation",
+   "charme"
+  ],
+  "piege": "Deux sens éloignés. En contexte administratif, c'est toujours l'autorisation."
+ },
+ {
+  "mot": "Allégorie",
+  "categorie": "n. f.",
+  "definition": "Représentation d'une idée abstraite sous une forme concrète.",
+  "exemple": "La balance est une allégorie de la justice.",
+  "situations": [
+   "Le tableau est une allégorie du temps qui passe.",
+   "Une allégorie filée sur toute la campagne."
+  ],
+  "synonymes": [
+   "symbole",
+   "personnification",
+   "image"
+  ],
+  "piege": "L'allégorie développe l'image sur la durée, là où la métaphore peut tenir en un mot."
+ },
+ {
+  "mot": "Amphibologie",
+  "categorie": "n. f.",
+  "definition": "Phrase à double sens, qu'on peut comprendre de deux façons.",
+  "exemple": "« Il a rencontré le client de la nouvelle agence » est une amphibologie.",
+  "situations": [
+   "Relire le contrat pour en chasser les amphibologies.",
+   "Une amphibologie malheureuse dans le titre."
+  ],
+  "synonymes": [
+   "ambiguïté",
+   "équivoque"
+  ],
+  "piege": "L'amphibologie vient de la construction de la phrase, pas du sens d'un mot isolé."
+ },
+ {
+  "mot": "Anachorète",
+  "categorie": "n. m.",
+  "definition": "Personne qui vit retirée du monde.",
+  "exemple": "Il travaille en anachorète depuis son installation à la campagne.",
+  "situations": [
+   "Une vie d'anachorète, trois semaines sans parler à personne.",
+   "L'anachorète du bureau, celui qui ne vient jamais déjeuner."
+  ],
+  "synonymes": [
+   "ermite",
+   "solitaire",
+   "reclus"
+  ],
+  "piege": "L'anachorète se retire seul ; le cénobite vit en communauté. Les deux mots viennent du monachisme."
+ },
+ {
+  "mot": "Anodin",
+  "categorie": "adj.",
+  "definition": "Sans gravité, sans portée.",
+  "exemple": "Une question anodine qui a déclenché une heure de débat.",
+  "situations": [
+   "Un détail anodin en apparence.",
+   "Rien d'anodin dans ce changement de formulation."
+  ],
+  "synonymes": [
+   "bénin",
+   "insignifiant",
+   "inoffensif"
+  ],
+  "piege": "À l'origine, un remède qui calme la douleur. Le mot a glissé vers l'idée de sans effet."
+ },
+ {
+  "mot": "Apanage",
+  "categorie": "n. m.",
+  "definition": "Ce qui appartient en propre à quelqu'un ou à un groupe.",
+  "exemple": "La rigueur n'est pas l'apanage des grandes maisons.",
+  "situations": [
+   "Ce savoir-faire était l'apanage de quelques ateliers.",
+   "La créativité n'est l'apanage de personne."
+  ],
+  "synonymes": [
+   "privilège",
+   "propre",
+   "monopole"
+  ],
+  "piege": "S'emploie surtout en tournure négative. À l'origine, la part de domaine donnée aux cadets royaux."
+ },
+ {
+  "mot": "Aporie",
+  "categorie": "n. f.",
+  "definition": "Difficulté logique sans issue apparente.",
+  "exemple": "Le débat bute sur une aporie : plus de liberté et plus de contrôle.",
+  "situations": [
+   "Nous sommes devant une aporie, il faut changer de question.",
+   "Une aporie classique du droit du travail."
+  ],
+  "synonymes": [
+   "impasse",
+   "contradiction",
+   "dilemme"
+  ],
+  "piege": "L'aporie est théorique. Pour une impasse pratique, dites impasse ou blocage."
+ },
+ {
+  "mot": "Apostille",
+  "categorie": "n. f.",
+  "definition": "Note ajoutée en marge ou au bas d'un texte ; certification officielle d'un acte.",
+  "exemple": "Le document doit être revêtu d'une apostille pour être valable à l'étranger.",
+  "situations": [
+   "Une apostille manuscrite dans la marge du contrat.",
+   "Obtenir l'apostille auprès de la cour d'appel."
+  ],
+  "synonymes": [
+   "annotation",
+   "mention",
+   "certification"
+  ],
+  "piege": "Le sens administratif a pris le dessus. Le verbe « apostiller » existe et s'emploie encore."
+ },
+ {
+  "mot": "Arcane",
+  "categorie": "n. m.",
+  "definition": "Secret réservé aux initiés.",
+  "exemple": "Les arcanes du financement public.",
+  "situations": [
+   "Il connaît les arcanes de l'administration.",
+   "Les arcanes de l'algorithme restent opaques."
+  ],
+  "synonymes": [
+   "mystère",
+   "secret",
+   "dédale"
+  ],
+  "piege": "Masculin et presque toujours au pluriel : les arcanes. Vient de l'alchimie."
+ },
+ {
+  "mot": "Argutie",
+  "categorie": "n. f.",
+  "definition": "Raisonnement d'une subtilité vaine.",
+  "exemple": "Des arguties pour éviter de répondre à la question.",
+  "situations": [
+   "Le débat s'est perdu en arguties.",
+   "Il oppose des arguties juridiques à un problème humain."
+  ],
+  "synonymes": [
+   "chicane",
+   "subtilité",
+   "ergotage"
+  ],
+  "piege": "Se prononce « ar-gu-cie ». Toujours péjoratif, souvent au pluriel."
+ },
+ {
+  "mot": "Assertion",
+  "categorie": "n. f.",
+  "definition": "Affirmation présentée comme vraie, sans démonstration.",
+  "exemple": "Cette assertion mérite d'être étayée.",
+  "situations": [
+   "Une assertion répétée ne devient pas une preuve.",
+   "Vérifier chaque assertion du communiqué."
+  ],
+  "synonymes": [
+   "affirmation",
+   "allégation",
+   "thèse"
+  ],
+  "piege": "L'assertion n'est ni vraie ni fausse par nature : elle attend d'être vérifiée."
+ },
+ {
+  "mot": "Atavisme",
+  "categorie": "n. m.",
+  "definition": "Réapparition d'un trait venu des générations antérieures.",
+  "exemple": "Un atavisme familial pour les métiers du bois.",
+  "situations": [
+   "Par atavisme, elle a repris l'exploitation.",
+   "On parle d'atavisme là où il n'y a souvent que de l'habitude."
+  ],
+  "synonymes": [
+   "hérédité",
+   "transmission",
+   "héritage"
+  ],
+  "piege": "Le terme est biologique à l'origine. Appliqué aux comportements, il est très discutable."
+ },
+ {
+  "mot": "Augure",
+  "categorie": "n. m.",
+  "definition": "Signe annonciateur ; dans l'Antiquité, prêtre qui interprétait le vol des oiseaux.",
+  "exemple": "Ce premier retour est de bon augure.",
+  "situations": [
+   "Un silence de mauvais augure.",
+   "Les oiseaux de mauvais augure n'ont pas manqué."
+  ],
+  "synonymes": [
+   "présage",
+   "signe",
+   "pronostic"
+  ],
+  "piege": "On dit « de bon augure », sans article. L'adjectif « inaugural » vient de la même racine."
+ },
+ {
+  "mot": "Austère",
+  "categorie": "adj.",
+  "definition": "Dépouillé, sans ornement ; sévère dans ses mœurs.",
+  "exemple": "Une mise en page austère, mais parfaitement lisible.",
+  "situations": [
+   "Un budget austère pour l'exercice à venir.",
+   "Il mène une vie austère et le revendique."
+  ],
+  "synonymes": [
+   "dépouillé",
+   "sobre",
+   "rigoureux"
+  ],
+  "piege": "Austère décrit un dépouillement voulu ; « triste » ajoute un jugement que le mot ne porte pas."
+ },
+ {
+  "mot": "Avérer",
+  "categorie": "v. pron.",
+  "definition": "Se révéler être, après vérification.",
+  "exemple": "L'hypothèse s'est avérée exacte.",
+  "situations": [
+   "La piste s'est avérée coûteuse.",
+   "Ce raccourci s'avère dangereux à l'usage."
+  ],
+  "synonymes": [
+   "se révéler",
+   "se confirmer",
+   "apparaître"
+  ],
+  "piege": "« S'avérer vrai » est un pléonasme et « s'avérer faux » une contradiction : le verbe contient déjà l'idée de vérité."
+ },
+ {
+  "mot": "Béotien",
+  "categorie": "n. m.",
+  "definition": "Personne ignorante dans un domaine.",
+  "exemple": "Expliquer la méthode à des béotiens sans les perdre.",
+  "situations": [
+   "Je suis béotienne en comptabilité.",
+   "Un guide écrit pour les béotiens."
+  ],
+  "synonymes": [
+   "novice",
+   "profane",
+   "néophyte"
+  ],
+  "piege": "Vient de la Béotie, que les Athéniens disaient inculte. S'emploie sans méchanceté, souvent pour soi-même."
+ },
+ {
+  "mot": "Caduc",
+  "categorie": "adj.",
+  "definition": "Qui n'a plus cours, devenu sans effet.",
+  "exemple": "L'offre est caduque depuis le 30 juin.",
+  "situations": [
+   "Une clause rendue caduque par la nouvelle loi.",
+   "Un argument caduc depuis les derniers chiffres."
+  ],
+  "synonymes": [
+   "périmé",
+   "obsolète",
+   "nul"
+  ],
+  "piege": "Le féminin est « caduque ». Un arbre à feuilles caduques les perd chaque année."
+ },
+ {
+  "mot": "Candeur",
+  "categorie": "n. f.",
+  "definition": "Innocence confiante, absence de calcul.",
+  "exemple": "Il a posé la question avec une candeur désarmante.",
+  "situations": [
+   "Une candeur qui force la sympathie.",
+   "Un peu de candeur dans un milieu très calculateur."
+  ],
+  "synonymes": [
+   "ingénuité",
+   "naïveté",
+   "innocence"
+  ],
+  "piege": "La candeur est plus noble que la naïveté : elle dit la pureté d'intention plus que le manque de jugement."
+ },
+ {
+  "mot": "Capiteux",
+  "categorie": "adj.",
+  "definition": "Qui monte à la tête, enivrant.",
+  "exemple": "Un parfum capiteux, qu'on sent avant de voir la personne.",
+  "situations": [
+   "Un vin capiteux, à servir en petite quantité.",
+   "Le succès capiteux des débuts."
+  ],
+  "synonymes": [
+   "enivrant",
+   "entêtant",
+   "grisant"
+  ],
+  "piege": "Ne pas confondre avec « captieux », qui trompe. Un seul son de différence, deux sens opposés."
+ },
+ {
+  "mot": "Chantre",
+  "categorie": "n. m.",
+  "definition": "Celui qui célèbre, qui fait l'éloge de quelque chose.",
+  "exemple": "Le chantre de la sobriété numérique.",
+  "situations": [
+   "Les chantres de la méthode agile.",
+   "Elle est devenue la chantre de ce territoire."
+  ],
+  "synonymes": [
+   "défenseur",
+   "héraut",
+   "apôtre"
+  ],
+  "piege": "À l'origine, celui qui chante à l'église. Le mot s'emploie au masculin pour les deux genres."
+ },
+ {
+  "mot": "Chimère",
+  "categorie": "n. f.",
+  "definition": "Projet imaginaire, sans chance de se réaliser.",
+  "exemple": "Viser dix pour cent de marge la première année est une chimère.",
+  "situations": [
+   "Nourrir des chimères n'aide pas l'équipe.",
+   "Entre l'ambition et la chimère, la frontière est l'exécution."
+  ],
+  "synonymes": [
+   "illusion",
+   "utopie",
+   "mirage"
+  ],
+  "piege": "La chimère est un monstre composite de la mythologie, d'où l'idée d'un assemblage impossible."
+ },
+ {
+  "mot": "Clairvoyance",
+  "categorie": "n. f.",
+  "definition": "Lucidité qui permet de voir juste et tôt.",
+  "exemple": "Sa clairvoyance sur ce marché a fait gagner deux ans.",
+  "situations": [
+   "Analyser la situation avec clairvoyance.",
+   "Il a manqué de clairvoyance sur le recrutement."
+  ],
+  "synonymes": [
+   "lucidité",
+   "perspicacité",
+   "discernement"
+  ],
+  "piege": "Rien d'occulte ici, malgré l'usage ésotérique du mot. La clairvoyance est une qualité de jugement."
+ },
+ {
+  "mot": "Collusion",
+  "categorie": "n. f.",
+  "definition": "Entente secrète au détriment d'un tiers.",
+  "exemple": "Une collusion entre deux fournisseurs sur les prix.",
+  "situations": [
+   "Le rapport évoque une possible collusion.",
+   "Aucune collusion n'a été établie."
+  ],
+  "synonymes": [
+   "connivence",
+   "complicité",
+   "entente"
+  ],
+  "piege": "Ne pas confondre avec « collision », le choc. La collusion est toujours secrète et défavorable à quelqu'un."
+ },
+ {
+  "mot": "Componction",
+  "categorie": "n. f.",
+  "definition": "Gravité affectée, air de recueillement un peu trop appuyé.",
+  "exemple": "Il a annoncé la nouvelle avec componction.",
+  "situations": [
+   "Une componction de circonstance.",
+   "Beaucoup de componction, peu d'émotion réelle."
+  ],
+  "synonymes": [
+   "gravité",
+   "solennité",
+   "affectation"
+  ],
+  "piege": "Le sens religieux, le regret du péché, a cédé la place à une nuance ironique."
+ },
+ {
+  "mot": "Concupiscence",
+  "categorie": "n. f.",
+  "definition": "Désir vif des biens matériels ou des plaisirs.",
+  "exemple": "Une concupiscence à peine dissimulée devant le budget du concurrent.",
+  "situations": [
+   "La concupiscence des parts de marché.",
+   "Il regarde ce poste avec concupiscence."
+  ],
+  "synonymes": [
+   "convoitise",
+   "avidité",
+   "appétit"
+  ],
+  "piege": "Le mot vient de la théologie morale. Dans un usage courant, il est presque toujours ironique."
+ },
+ {
+  "mot": "Consensuel",
+  "categorie": "adj.",
+  "definition": "Qui recueille l'accord de tous.",
+  "exemple": "Une formulation consensuelle, donc un peu molle.",
+  "situations": [
+   "Un choix consensuel après deux heures de débat.",
+   "Chercher le consensuel évite le conflit et parfois la décision."
+  ],
+  "synonymes": [
+   "unanime",
+   "accepté",
+   "partagé"
+  ],
+  "piege": "En droit, un contrat consensuel se forme par le seul accord des volontés : sens technique, sans jugement."
+ },
+ {
+  "mot": "Contingent",
+  "categorie": "adj.",
+  "definition": "Qui peut être ou ne pas être, qui dépend des circonstances.",
+  "exemple": "Un succès contingent, lié à un concours de circonstances.",
+  "situations": [
+   "Des facteurs contingents que nul ne maîtrise.",
+   "Distinguer le nécessaire du contingent."
+  ],
+  "synonymes": [
+   "fortuit",
+   "accidentel",
+   "aléatoire"
+  ],
+  "piege": "Le nom « contingent » désigne une quantité attribuée : un contingent d'heures. Même mot, sens différent."
+ },
+ {
+  "mot": "Corollaire",
+  "categorie": "n. m.",
+  "definition": "Conséquence qui découle directement d'une proposition.",
+  "exemple": "Le corollaire de cette décision est une refonte du planning.",
+  "situations": [
+   "Le corollaire logique de votre hypothèse.",
+   "Chaque promesse a son corollaire budgétaire."
+  ],
+  "synonymes": [
+   "conséquence",
+   "suite",
+   "implication"
+  ],
+  "piege": "Deux l et un r : corollaire. Le mot vient de la géométrie."
+ },
+ {
+  "mot": "Cursif",
+  "categorie": "adj.",
+  "definition": "Rapide, fait en courant ; se dit aussi d'une écriture liée.",
+  "exemple": "Une lecture cursive du rapport avant la réunion.",
+  "situations": [
+   "Un examen cursif des comptes.",
+   "L'écriture cursive s'apprend à l'école élémentaire."
+  ],
+  "synonymes": [
+   "rapide",
+   "sommaire",
+   "superficiel"
+  ],
+  "piege": "Vient de « currere », courir. La lecture cursive ne dit pas la négligence, seulement la vitesse."
+ },
+ {
+  "mot": "Dédale",
+  "categorie": "n. m.",
+  "definition": "Ensemble de chemins si enchevêtrés qu'on s'y perd.",
+  "exemple": "Le dédale des aides publiques.",
+  "situations": [
+   "Un dédale de procédures pour une demande simple.",
+   "Elle s'est perdue dans le dédale des sous-traitants."
+  ],
+  "synonymes": [
+   "labyrinthe",
+   "enchevêtrement",
+   "maquis"
+  ],
+  "piege": "Dédale est le nom de l'architecte du labyrinthe de Crète, devenu nom commun."
+ },
+ {
+  "mot": "Déférence",
+  "categorie": "n. f.",
+  "definition": "Respect marqué envers quelqu'un.",
+  "exemple": "Il s'adresse au comité avec une déférence un peu datée.",
+  "situations": [
+   "Par déférence pour son ancienneté.",
+   "La déférence n'empêche pas le désaccord."
+  ],
+  "synonymes": [
+   "égard",
+   "respect",
+   "considération"
+  ],
+  "piege": "Ne pas confondre avec « différence ». Le verbe « déférer » a un autre sens, judiciaire."
+ },
+ {
+  "mot": "Délétère",
+  "categorie": "adj.",
+  "definition": "Nuisible, qui corrompt.",
+  "exemple": "Un climat délétère s'est installé dans l'équipe.",
+  "situations": [
+   "Des rumeurs délétères pour la confiance.",
+   "Un gaz délétère, au sens premier du terme."
+  ],
+  "synonymes": [
+   "nocif",
+   "toxique",
+   "malsain"
+  ],
+  "piege": "Le sens premier est toxique au sens chimique. L'emploi figuré, très courant, garde cette idée d'empoisonnement lent."
+ },
+ {
+  "mot": "Démiurge",
+  "categorie": "n. m.",
+  "definition": "Créateur tout-puissant d'un monde.",
+  "exemple": "Il se prend pour le démiurge du produit.",
+  "situations": [
+   "Un fondateur démiurge, qui décide de tout.",
+   "Le romancier est le démiurge de son univers."
+  ],
+  "synonymes": [
+   "créateur",
+   "artisan",
+   "bâtisseur"
+  ],
+  "piege": "Vient de Platon. Employé pour une personne, le mot est presque toujours critique."
+ },
+ {
+  "mot": "Dénouement",
+  "categorie": "n. m.",
+  "definition": "Moment où une situation complexe se résout.",
+  "exemple": "Le dénouement a tenu en un coup de téléphone.",
+  "situations": [
+   "Un dénouement rapide après six mois de blocage.",
+   "Le dénouement du récit déçoit un peu."
+  ],
+  "synonymes": [
+   "issue",
+   "résolution",
+   "épilogue"
+  ],
+  "piege": "S'écrit sans accent circonflexe, contrairement au verbe « dénouer » qui n'en prend pas non plus."
+ },
+ {
+  "mot": "Désuet",
+  "categorie": "adj.",
+  "definition": "Qui n'est plus en usage, un peu démodé.",
+  "exemple": "Un vocabulaire désuet qui a pourtant son charme.",
+  "situations": [
+   "Une pratique désuète mais tenace.",
+   "Un graphisme volontairement désuet."
+  ],
+  "synonymes": [
+   "suranné",
+   "obsolète",
+   "vieillot"
+  ],
+  "piege": "Le féminin est « désuète ». Désuet dit le charme autant que l'obsolescence, là où « périmé » est sec."
+ },
+ {
+  "mot": "Diatribe",
+  "categorie": "n. f.",
+  "definition": "Critique violente et développée.",
+  "exemple": "Sa diatribe contre les réunions a duré vingt minutes.",
+  "situations": [
+   "Une diatribe publiée en tribune.",
+   "Épargnez-nous la diatribe, proposez une solution."
+  ],
+  "synonymes": [
+   "pamphlet",
+   "réquisitoire",
+   "charge"
+  ],
+  "piege": "La diatribe est longue et vive ; une remarque sèche n'en est pas une."
+ },
+ {
+  "mot": "Dichotomie",
+  "categorie": "n. f.",
+  "definition": "Division en deux parties opposées.",
+  "exemple": "La dichotomie entre la stratégie affichée et les moyens accordés.",
+  "situations": [
+   "Sortir de la dichotomie qualité ou rapidité.",
+   "Une dichotomie commode, mais fausse."
+  ],
+  "synonymes": [
+   "opposition",
+   "clivage",
+   "partition"
+  ],
+  "piege": "Se prononce « di-ko-to-mie ». La dichotomie suppose deux termes, pas davantage."
+ },
+ {
+  "mot": "Digression",
+  "categorie": "n. f.",
+  "definition": "Écart par rapport au sujet traité.",
+  "exemple": "Après une longue digression, il est revenu au budget.",
+  "situations": [
+   "Une digression éclairante, pour une fois.",
+   "Les digressions ont mangé la moitié du temps."
+  ],
+  "synonymes": [
+   "parenthèse",
+   "écart",
+   "excursus"
+  ],
+  "piege": "Un seul g et deux s. La digression quitte le sujet et y revient ; le hors-sujet n'y revient pas."
+ },
+ {
+  "mot": "Dilatoire",
+  "categorie": "adj.",
+  "definition": "Qui vise à gagner du temps.",
+  "exemple": "Une réponse dilatoire pour éviter de trancher.",
+  "situations": [
+   "Des manœuvres dilatoires en fin de négociation.",
+   "Une question dilatoire posée au bon moment."
+  ],
+  "synonymes": [
+   "retardateur",
+   "temporisateur"
+  ],
+  "piege": "Terme de procédure. Il suppose une intention de retarder, pas une simple lenteur."
+ },
+ {
+  "mot": "Éclectique",
+  "categorie": "adj.",
+  "definition": "Qui emprunte à des sources variées sans s'enfermer dans une seule.",
+  "exemple": "Une programmation éclectique, du baroque au rap.",
+  "situations": [
+   "Des goûts éclectiques, assumés.",
+   "Une équipe éclectique par ses parcours."
+  ],
+  "synonymes": [
+   "varié",
+   "divers",
+   "composite"
+  ],
+  "piege": "Éclectique dit un choix réfléchi parmi des sources ; « hétéroclite » dit un assemblage sans cohérence."
+ },
+ {
+  "mot": "Édifiant",
+  "categorie": "adj.",
+  "definition": "Qui instruit par l'exemple, souvent de façon frappante.",
+  "exemple": "Le rapport d'audit est édifiant.",
+  "situations": [
+   "Un chiffre édifiant sur le gaspillage.",
+   "Une histoire édifiante, au bon et au mauvais sens."
+  ],
+  "synonymes": [
+   "instructif",
+   "révélateur",
+   "exemplaire"
+  ],
+  "piege": "À l'origine, ce qui élève moralement. Aujourd'hui le mot est souvent ironique : édifiant veut dire accablant."
+ },
+ {
+  "mot": "Effluve",
+  "categorie": "n. m.",
+  "definition": "Émanation qui se dégage d'un corps, d'un lieu.",
+  "exemple": "Les effluves de la boulangerie portaient jusqu'à la place.",
+  "situations": [
+   "Des effluves de peinture fraîche.",
+   "Les premiers effluves de l'automne."
+  ],
+  "synonymes": [
+   "émanation",
+   "exhalaison",
+   "senteur"
+  ],
+  "piege": "Le mot est masculin : de doux effluves. Le féminin, très répandu, est fautif."
+ },
+ {
+  "mot": "Égide",
+  "categorie": "n. f.",
+  "definition": "Protection, patronage.",
+  "exemple": "Le programme est mené sous l'égide du ministère.",
+  "situations": [
+   "Sous l'égide d'une fondation européenne.",
+   "Travailler sous l'égide d'un comité scientifique."
+  ],
+  "synonymes": [
+   "patronage",
+   "protection",
+   "tutelle"
+  ],
+  "piege": "S'emploie presque toujours dans « sous l'égide de ». L'égide est le bouclier d'Athéna."
+ },
+ {
+  "mot": "Émollient",
+  "categorie": "adj.",
+  "definition": "Qui adoucit ; au figuré, qui amollit la fermeté.",
+  "exemple": "Un discours émollient, qui ne tranche rien.",
+  "situations": [
+   "Une crème émolliente.",
+   "Des formules émollientes pour ne froisser personne."
+  ],
+  "synonymes": [
+   "adoucissant",
+   "lénifiant",
+   "amollissant"
+  ],
+  "piege": "L'emploi figuré est critique : il reproche un manque de fermeté."
+ },
+ {
+  "mot": "Endémique",
+  "categorie": "adj.",
+  "definition": "Propre à une région donnée ; qui sévit en permanence.",
+  "exemple": "Un absentéisme endémique sur ce site.",
+  "situations": [
+   "Une espèce endémique de Corse.",
+   "Des retards endémiques depuis deux ans."
+  ],
+  "synonymes": [
+   "chronique",
+   "permanent",
+   "local"
+  ],
+  "piege": "Endémique est permanent et localisé ; épidémique est brutal et se propage. Les deux ne sont pas synonymes."
+ },
+ {
+  "mot": "Enjoindre",
+  "categorie": "v.",
+  "definition": "Ordonner expressément.",
+  "exemple": "Le tribunal lui a enjoint de restituer les pièces.",
+  "situations": [
+   "Il nous a été enjoint de respecter le protocole.",
+   "Enjoindre à quelqu'un de se taire est rarement efficace."
+  ],
+  "synonymes": [
+   "ordonner",
+   "sommer",
+   "prescrire"
+  ],
+  "piege": "Se construit avec « à quelqu'un de faire ». La forme « enjoindre quelqu'un de » est fautive."
+ },
+ {
+  "mot": "Épistolaire",
+  "categorie": "adj.",
+  "definition": "Qui se rapporte à la correspondance écrite.",
+  "exemple": "Une relation épistolaire de quinze ans.",
+  "situations": [
+   "Un roman épistolaire.",
+   "Des échanges épistolaires devenus des courriels."
+  ],
+  "synonymes": [
+   "écrit",
+   "correspondancier"
+  ],
+  "piege": "Concerne les lettres, pas les écrits en général."
+ },
+ {
+  "mot": "Équanimité",
+  "categorie": "n. f.",
+  "definition": "Égalité d'humeur en toute circonstance.",
+  "exemple": "Elle a traversé la crise avec équanimité.",
+  "situations": [
+   "Accueillir la critique avec équanimité.",
+   "Une équanimité qui n'est pas de l'indifférence."
+  ],
+  "synonymes": [
+   "sérénité",
+   "égalité d'âme",
+   "impassibilité"
+  ],
+  "piege": "Mot rare, venu du stoïcisme. Il dit l'égalité, pas l'absence d'émotion."
+ },
+ {
+  "mot": "Ersatz",
+  "categorie": "n. m.",
+  "definition": "Produit de remplacement, de qualité inférieure.",
+  "exemple": "Un ersatz de formation en deux heures.",
+  "situations": [
+   "Un ersatz de café pendant la pénurie.",
+   "Ce dispositif est un ersatz de politique publique."
+  ],
+  "synonymes": [
+   "succédané",
+   "substitut",
+   "contrefaçon"
+  ],
+  "piege": "Mot allemand, invariable, qui garde son z au pluriel. Toujours péjoratif."
+ },
+ {
+  "mot": "Eschatologie",
+  "categorie": "n. f.",
+  "definition": "Discours sur les fins dernières, sur la fin des temps.",
+  "exemple": "Une eschatologie du numérique, entre apocalypse et salut.",
+  "situations": [
+   "Le débat glisse vers l'eschatologie.",
+   "Une rhétorique eschatologique sur le climat."
+  ],
+  "synonymes": [
+   "fin des temps",
+   "apocalyptique"
+  ],
+  "piege": "Se prononce « es-ka-to-lo-gie ». Ne pas confondre avec « scatologie », qui est tout autre chose."
+ },
+ {
+  "mot": "Exergue",
+  "categorie": "n. m.",
+  "definition": "Mention mise en évidence, en tête d'un texte.",
+  "exemple": "Mettre en exergue le chiffre le plus parlant.",
+  "situations": [
+   "Une citation en exergue du rapport.",
+   "Le rapport met en exergue trois priorités."
+  ],
+  "synonymes": [
+   "épigraphe",
+   "en-tête",
+   "relief"
+  ],
+  "piege": "Masculin : un exergue. Mettre en exergue, c'est faire ressortir, pas seulement citer."
+ },
+ {
+  "mot": "Exhaustif",
+  "categorie": "adj.",
+  "definition": "Qui épuise entièrement un sujet.",
+  "exemple": "Une liste exhaustive des pièces à fournir.",
+  "situations": [
+   "Sans être exhaustif, voici les trois points clés.",
+   "Un inventaire exhaustif demanderait deux semaines."
+  ],
+  "synonymes": [
+   "complet",
+   "intégral",
+   "total"
+  ],
+  "piege": "Exhaustif est absolu : « assez exhaustif » n'a pas de sens. Dites plutôt « assez complet »."
+ },
+ {
+  "mot": "Expédient",
+  "categorie": "n. m.",
+  "definition": "Moyen commode pour se tirer d'affaire, souvent sans régler le fond.",
+  "exemple": "Un expédient pour tenir jusqu'à la fin du trimestre.",
+  "situations": [
+   "Vivre d'expédients.",
+   "Ce contournement est un expédient, pas une solution."
+  ],
+  "synonymes": [
+   "palliatif",
+   "échappatoire",
+   "pis-aller"
+  ],
+  "piege": "L'adjectif « expédient », qui convient, est devenu rare. Le nom porte une nuance de bricolage."
+ },
+ {
+  "mot": "Factice",
+  "categorie": "adj.",
+  "definition": "Qui imite le vrai sans l'être.",
+  "exemple": "Un enthousiasme factice en fin de présentation.",
+  "situations": [
+   "Des fruits factices en vitrine.",
+   "Une urgence factice créée pour faire signer."
+  ],
+  "synonymes": [
+   "artificiel",
+   "simulé",
+   "postiche"
+  ],
+  "piege": "Factice dit l'imitation ; « faux » dit l'erreur ou la tromperie. Un décor factice n'est pas un faux document."
+ },
+ {
+  "mot": "Factieux",
+  "categorie": "adj.",
+  "definition": "Qui cherche à troubler l'ordre établi.",
+  "exemple": "Un ton factieux dans une note interne.",
+  "situations": [
+   "Des éléments factieux au sein du conseil.",
+   "On l'a dit factieux pour avoir posé des questions."
+  ],
+  "synonymes": [
+   "séditieux",
+   "rebelle",
+   "subversif"
+  ],
+  "piege": "Ne pas confondre avec « fictif » ni avec « factuel ». Le mot est politique et accusateur."
+ },
+ {
+  "mot": "Fatuité",
+  "categorie": "n. f.",
+  "definition": "Satisfaction de soi affichée avec sottise.",
+  "exemple": "La fatuité de son introduction a refroidi la salle.",
+  "situations": [
+   "Une fatuité qui masque mal l'inquiétude.",
+   "Parler de soi sans fatuité est un art."
+  ],
+  "synonymes": [
+   "suffisance",
+   "vanité",
+   "prétention"
+  ],
+  "piege": "La fatuité ajoute la bêtise à la vanité. Elle est plus sévère que l'orgueil."
+ },
+ {
+  "mot": "Fortuit",
+  "categorie": "adj.",
+  "definition": "Qui arrive par hasard.",
+  "exemple": "Une rencontre fortuite à l'origine du partenariat.",
+  "situations": [
+   "Un cas fortuit prévu par le contrat.",
+   "La ressemblance est fortuite."
+  ],
+  "synonymes": [
+   "accidentel",
+   "imprévu",
+   "casuel"
+  ],
+  "piege": "Se prononce « for-tui » et non « for-tuit-e » au masculin. Le hasard est au cœur du mot : rien d'intentionnel."
+ },
+ {
+  "mot": "Frugal",
+  "categorie": "adj.",
+  "definition": "Simple et peu abondant, sans excès.",
+  "exemple": "Un déjeuner frugal avant la réunion.",
+  "situations": [
+   "Une innovation frugale, conçue avec peu.",
+   "Un mode de vie frugal par choix."
+  ],
+  "synonymes": [
+   "sobre",
+   "simple",
+   "modeste"
+  ],
+  "piege": "Frugal est un choix de simplicité ; « maigre » est un manque subi."
+ },
+ {
+  "mot": "Galvauder",
+  "categorie": "v.",
+  "definition": "Dégrader par un usage abusif ou médiocre.",
+  "exemple": "Le mot « innovation » est galvaudé.",
+  "situations": [
+   "Galvauder son talent dans des missions sans intérêt.",
+   "Une marque galvaudée par trop de licences."
+  ],
+  "synonymes": [
+   "dévaloriser",
+   "avilir",
+   "user"
+  ],
+  "piege": "On galvaude un mot, un nom, un talent : toujours quelque chose qui avait de la valeur."
+ },
+ {
+  "mot": "Grandiloquent",
+  "categorie": "adj.",
+  "definition": "Qui s'exprime avec une emphase excessive.",
+  "exemple": "Un titre grandiloquent pour une annonce mineure.",
+  "situations": [
+   "Des promesses grandiloquentes en ouverture.",
+   "Éviter le grandiloquent dans un communiqué de crise."
+  ],
+  "synonymes": [
+   "emphatique",
+   "pompeux",
+   "ampoulé"
+  ],
+  "piege": "Le défaut est dans la disproportion entre le ton et le propos, pas dans l'ampleur seule."
+ },
+ {
+  "mot": "Hermétique",
+  "categorie": "adj.",
+  "definition": "Fermé de façon étanche ; impénétrable au sens figuré.",
+  "exemple": "Un jargon hermétique pour qui n'est pas du métier.",
+  "situations": [
+   "Un contenant hermétique.",
+   "Il est resté hermétique à tous les arguments."
+  ],
+  "synonymes": [
+   "étanche",
+   "impénétrable",
+   "obscur"
+  ],
+  "piege": "Le mot vient d'Hermès Trismégiste et de l'alchimie, d'où le double sens d'étanche et de secret."
+ },
+ {
+  "mot": "Hétéroclite",
+  "categorie": "adj.",
+  "definition": "Composé d'éléments disparates, sans unité.",
+  "exemple": "Un assortiment hétéroclite de prestataires.",
+  "situations": [
+   "Un mobilier hétéroclite, chiné au fil des ans.",
+   "Une équipe hétéroclite qui a fini par trouver son rythme."
+  ],
+  "synonymes": [
+   "disparate",
+   "composite",
+   "bigarré"
+  ],
+  "piege": "Hétéroclite souligne le manque d'unité ; « éclectique » suppose au contraire un choix réfléchi."
+ },
+ {
+  "mot": "Hiatus",
+  "categorie": "n. m.",
+  "definition": "Interruption, décalage entre deux choses qui devraient se rejoindre.",
+  "exemple": "Un hiatus entre le discours et les actes.",
+  "situations": [
+   "Un hiatus de six mois dans le suivi.",
+   "En phonétique, la rencontre de deux voyelles forme un hiatus."
+  ],
+  "synonymes": [
+   "décalage",
+   "rupture",
+   "écart"
+  ],
+  "piege": "Se prononce « ya-tus », avec le s final. Invariable au pluriel."
+ },
+ {
+  "mot": "Idiosyncrasie",
+  "categorie": "n. f.",
+  "definition": "Manière d'être propre à un individu, qui le distingue de tous les autres.",
+  "exemple": "Chaque équipe a ses idiosyncrasies.",
+  "situations": [
+   "Une idiosyncrasie qui explique son style de management.",
+   "Ce n'est pas une règle, c'est une idiosyncrasie."
+  ],
+  "synonymes": [
+   "particularité",
+   "singularité",
+   "tempérament"
+  ],
+  "piege": "S'écrit avec un y : idiosyncrasie. À l'origine, un terme de médecine sur les réactions propres à chacun."
+ },
+ {
+  "mot": "Imminent",
+  "categorie": "adj.",
+  "definition": "Qui va se produire dans très peu de temps.",
+  "exemple": "Un départ imminent, annoncé pour la fin du mois.",
+  "situations": [
+   "Une rupture de stock imminente.",
+   "Le lancement est imminent, plus rien ne bouge."
+  ],
+  "synonymes": [
+   "proche",
+   "prochain",
+   "immédiat"
+  ],
+  "piege": "Ne pas confondre avec « éminent », qui veut dire remarquable. Un éminent professeur, un danger imminent."
+ },
+ {
+  "mot": "Impartir",
+  "categorie": "v.",
+  "definition": "Accorder, attribuer un délai ou une part.",
+  "exemple": "Le temps imparti est de vingt minutes.",
+  "situations": [
+   "Respecter le budget imparti.",
+   "Les moyens impartis ne suffisent pas à la mission."
+  ],
+  "synonymes": [
+   "accorder",
+   "allouer",
+   "attribuer"
+  ],
+  "piege": "S'emploie surtout au participe passé : le délai imparti, la somme impartie."
+ },
+ {
+  "mot": "Impécunieux",
+  "categorie": "adj.",
+  "definition": "Qui manque d'argent.",
+  "exemple": "Une clientèle impécunieuse mais fidèle.",
+  "situations": [
+   "Un étudiant impécunieux.",
+   "Des débuts impécunieux dont elle parle sans gêne."
+  ],
+  "synonymes": [
+   "démuni",
+   "désargenté",
+   "fauché"
+  ],
+  "piege": "Registre soutenu et un peu ironique. Vient de « pecunia », l'argent, comme pécuniaire."
+ },
+ {
+  "mot": "Impétrant",
+  "categorie": "n. m.",
+  "definition": "Personne qui obtient un titre, un diplôme, une autorisation.",
+  "exemple": "L'impétrant recevra son diplôme en juin.",
+  "situations": [
+   "Les impétrants défilent par ordre alphabétique.",
+   "L'impétrante a signé le registre."
+  ],
+  "synonymes": [
+   "récipiendaire",
+   "titulaire",
+   "lauréat"
+  ],
+  "piege": "Désigne celui qui obtient, pas celui qui demande. Le demandeur est le postulant."
+ },
+ {
+  "mot": "Incurie",
+  "categorie": "n. f.",
+  "definition": "Négligence grave dans la conduite des affaires.",
+  "exemple": "L'incurie du prestataire a coûté deux mois.",
+  "situations": [
+   "Une incurie administrative documentée.",
+   "Entre l'incurie et la malveillance, il y a souvent le manque de moyens."
+  ],
+  "synonymes": [
+   "négligence",
+   "laisser-aller",
+   "impéritie"
+  ],
+  "piege": "L'incurie est un manque de soin ; l'impéritie, un manque de compétence. Le reproche n'est pas le même."
+ },
+ {
+  "mot": "Indolent",
+  "categorie": "adj.",
+  "definition": "Qui évite l'effort, sans énergie.",
+  "exemple": "Un rythme indolent en août.",
+  "situations": [
+   "Une gestion indolente du dossier.",
+   "Il n'est pas indolent, il est débordé."
+  ],
+  "synonymes": [
+   "nonchalant",
+   "apathique",
+   "mou"
+  ],
+  "piege": "En médecine, une lésion indolente ne fait pas souffrir : le sens premier est « qui ne cause pas de douleur »."
+ },
+ {
+  "mot": "Inextricable",
+  "categorie": "adj.",
+  "definition": "Si emmêlé qu'on ne peut s'en démêler.",
+  "exemple": "Une situation contractuelle inextricable.",
+  "situations": [
+   "Un enchevêtrement inextricable de sous-traitants.",
+   "Un désordre inextricable dans les archives."
+  ],
+  "synonymes": [
+   "embrouillé",
+   "insoluble",
+   "indémêlable"
+  ],
+  "piege": "Le mot suppose l'impossibilité, pas seulement la difficulté."
+ },
+ {
+  "mot": "Inique",
+  "categorie": "adj.",
+  "definition": "Profondément injuste.",
+  "exemple": "Une répartition inique des moyens.",
+  "situations": [
+   "Une décision inique, maintenue malgré les recours.",
+   "Un système inique que personne n'ose réformer."
+  ],
+  "synonymes": [
+   "injuste",
+   "inéquitable",
+   "arbitraire"
+  ],
+  "piege": "Plus fort qu'injuste : l'iniquité touche à la morale, pas seulement au droit."
+ },
+ {
+  "mot": "Interstice",
+  "categorie": "n. m.",
+  "definition": "Petit espace vide entre deux éléments.",
+  "exemple": "Travailler dans les interstices du calendrier.",
+  "situations": [
+   "La lumière passe par les interstices du volet.",
+   "Les interstices du droit laissent place à l'interprétation."
+  ],
+  "synonymes": [
+   "intervalle",
+   "fente",
+   "espace"
+  ],
+  "piege": "Masculin : un interstice. L'adjectif « interstitiel » s'emploie en médecine et en physique."
+ },
+ {
+  "mot": "Intrinsèque",
+  "categorie": "adj.",
+  "definition": "Qui appartient à la chose elle-même, indépendamment du contexte.",
+  "exemple": "La valeur intrinsèque du produit n'explique pas son prix.",
+  "situations": [
+   "Une qualité intrinsèque, visible dès le prototype.",
+   "Distinguer les limites intrinsèques des contraintes extérieures."
+  ],
+  "synonymes": [
+   "inhérent",
+   "propre",
+   "essentiel"
+  ],
+  "piege": "S'oppose à « extrinsèque », qui vient de l'extérieur. Les deux s'emploient en droit et en économie."
+ },
+ {
+  "mot": "Invective",
+  "categorie": "n. f.",
+  "definition": "Parole violente adressée à quelqu'un.",
+  "exemple": "La discussion a dégénéré en invectives.",
+  "situations": [
+   "Des invectives échangées en séance.",
+   "Répondre aux invectives par des faits."
+  ],
+  "synonymes": [
+   "insulte",
+   "injure",
+   "imprécation"
+  ],
+  "piege": "L'invective est adressée à une personne présente, à la différence de la diatribe, qui vise une idée ou un groupe."
+ },
+ {
+  "mot": "Irénique",
+  "categorie": "adj.",
+  "definition": "Qui vise à la paix, qui cherche l'apaisement.",
+  "exemple": "Une approche irénique du conflit social.",
+  "situations": [
+   "Un ton irénique, peut-être trop.",
+   "Une proposition irénique qui n'a satisfait personne."
+  ],
+  "synonymes": [
+   "pacificateur",
+   "conciliant",
+   "apaisant"
+  ],
+  "piege": "Vient du grec « eirênê », la paix. À ne pas confondre avec « ironique », malgré la proximité sonore."
+ },
+ {
+  "mot": "Jouvence",
+  "categorie": "n. f.",
+  "definition": "Rajeunissement, retour de la vigueur.",
+  "exemple": "Une cure de jouvence pour la marque.",
+  "situations": [
+   "Le site a connu une cure de jouvence.",
+   "Une jouvence passagère après le changement d'équipe."
+  ],
+  "synonymes": [
+   "rajeunissement",
+   "renouveau",
+   "renaissance"
+  ],
+  "piege": "S'emploie presque toujours dans « cure de jouvence » ou « fontaine de jouvence »."
+ },
+ {
+  "mot": "Judicieux",
+  "categorie": "adj.",
+  "definition": "Qui témoigne d'un bon jugement.",
+  "exemple": "Un choix judicieux de format.",
+  "situations": [
+   "Une remarque judicieuse en fin de réunion.",
+   "Il serait judicieux d'attendre les chiffres."
+  ],
+  "synonymes": [
+   "pertinent",
+   "avisé",
+   "sensé"
+  ],
+  "piege": "Qualifie une décision ou une remarque, rarement une personne. On dit d'une personne qu'elle est avisée."
+ },
+ {
+  "mot": "Lapidaire",
+  "categorie": "adj.",
+  "definition": "D'une brièveté frappante, comme gravé dans la pierre.",
+  "exemple": "Une formule lapidaire qui a fait le tour du bureau.",
+  "situations": [
+   "Un refus lapidaire, sans explication.",
+   "Un style lapidaire, efficace en titre."
+  ],
+  "synonymes": [
+   "concis",
+   "laconique",
+   "sec"
+  ],
+  "piege": "Vient des inscriptions sur pierre. Le mot suppose la force, pas seulement la brièveté."
+ },
+ {
+  "mot": "Lascif",
+  "categorie": "adj.",
+  "definition": "Qui exprime une sensualité langoureuse.",
+  "exemple": "Une pose lascive dans la publicité des années soixante-dix.",
+  "situations": [
+   "Un rythme lascif, presque alangui.",
+   "Une atmosphère lascive dans le tableau."
+  ],
+  "synonymes": [
+   "langoureux",
+   "sensuel",
+   "alangui"
+  ],
+  "piege": "Le mot garde une connotation forte : à éviter là où « nonchalant » suffirait."
+ },
+ {
+  "mot": "Latent",
+  "categorie": "adj.",
+  "definition": "Présent mais non encore manifeste.",
+  "exemple": "Un conflit latent depuis le rachat.",
+  "situations": [
+   "Une demande latente que personne n'avait mesurée.",
+   "Une chaleur latente, invisible sur le thermomètre."
+  ],
+  "synonymes": [
+   "sous-jacent",
+   "caché",
+   "potentiel"
+  ],
+  "piege": "Le latent existe déjà ; le potentiel pourrait exister. Nuance utile en stratégie."
+ },
+ {
+  "mot": "Lascar",
+  "categorie": "n. m.",
+  "definition": "Individu malin et un peu débrouillard, souvent peu recommandable.",
+  "exemple": "Le lascar avait déjà revendu le lot.",
+  "situations": [
+   "Un drôle de lascar, ce fournisseur.",
+   "Les lascars du quartier connaissent tous les raccourcis."
+  ],
+  "synonymes": [
+   "gaillard",
+   "loustic",
+   "zigoto"
+  ],
+  "piege": "Registre familier. Le mot vient du persan « lachkar », le soldat."
+ },
+ {
+  "mot": "Litote",
+  "categorie": "n. f.",
+  "definition": "Figure qui dit moins pour faire entendre plus.",
+  "exemple": "« Ce n'est pas mauvais » pour dire que c'est excellent.",
+  "situations": [
+   "Une litote toute britannique.",
+   "« Va, je ne te hais point » est la litote la plus célèbre du théâtre français."
+  ],
+  "synonymes": [
+   "atténuation",
+   "euphémisme (voisin)"
+  ],
+  "piege": "La litote atténue pour renforcer ; l'euphémisme atténue pour adoucir. L'effet visé est inverse."
+ },
+ {
+  "mot": "Lucratif",
+  "categorie": "adj.",
+  "definition": "Qui procure un gain.",
+  "exemple": "Une activité lucrative, assumée comme telle.",
+  "situations": [
+   "Une association à but non lucratif.",
+   "Le segment le plus lucratif du catalogue."
+  ],
+  "synonymes": [
+   "rentable",
+   "profitable",
+   "rémunérateur"
+  ],
+  "piege": "Se dit de l'activité, pas de la personne. Un métier est lucratif, une personne est fortunée."
+ },
+ {
+  "mot": "Magnanime",
+  "categorie": "adj.",
+  "definition": "Qui pardonne et se montre généreux envers plus faible que soi.",
+  "exemple": "Le jury s'est montré magnanime.",
+  "situations": [
+   "Une décision magnanime après une faute reconnue.",
+   "Être magnanime quand on a gagné coûte peu."
+  ],
+  "synonymes": [
+   "généreux",
+   "clément",
+   "indulgent"
+  ],
+  "piege": "La magnanimité suppose une position de force : on n'est pas magnanime envers son supérieur."
+ },
+ {
+  "mot": "Malléable",
+  "categorie": "adj.",
+  "definition": "Qui se laisse façonner.",
+  "exemple": "Un format malléable, adaptable à chaque canal.",
+  "situations": [
+   "Un matériau malléable à froid.",
+   "Une organisation malléable, pour le meilleur et pour le pire."
+  ],
+  "synonymes": [
+   "souple",
+   "ductile",
+   "adaptable"
+  ],
+  "piege": "Appliqué à une personne, le mot devient critique : il suggère un manque de caractère."
+ },
+ {
+  "mot": "Manichéen",
+  "categorie": "adj.",
+  "definition": "Qui divise le monde en bien et en mal, sans nuance.",
+  "exemple": "Une lecture manichéenne du marché.",
+  "situations": [
+   "Un récit manichéen qui simplifie à l'extrême.",
+   "Sortir d'une vision manichéenne du débat."
+  ],
+  "synonymes": [
+   "binaire",
+   "simpliste",
+   "tranché"
+  ],
+  "piege": "Le manichéisme est une religion antique. Le mot désigne aujourd'hui surtout un défaut de raisonnement."
+ },
+ {
+  "mot": "Mémorandum",
+  "categorie": "n. m.",
+  "definition": "Note écrite qui récapitule des points à retenir.",
+  "exemple": "Un mémorandum de trois pages avant la négociation.",
+  "situations": [
+   "Rédiger un mémorandum d'accord.",
+   "Le mémorandum circule depuis lundi."
+  ],
+  "synonymes": [
+   "note",
+   "mémo",
+   "aide-mémoire"
+  ],
+  "piege": "Pluriel francisé : des mémorandums. La forme latine « memoranda » est réservée aux usages savants."
+ },
+ {
+  "mot": "Mercantile",
+  "categorie": "adj.",
+  "definition": "Qui ne considère que le profit.",
+  "exemple": "Une approche mercantile du patrimoine.",
+  "situations": [
+   "Des motivations mercantiles à peine voilées.",
+   "On lui reproche un virage mercantile."
+  ],
+  "synonymes": [
+   "intéressé",
+   "vénal",
+   "commercial"
+  ],
+  "piege": "Toujours péjoratif, à la différence de « commercial », qui est neutre."
+ },
+ {
+  "mot": "Mésestimer",
+  "categorie": "v.",
+  "definition": "Apprécier en dessous de la valeur réelle.",
+  "exemple": "Nous avons mésestimé le temps de validation.",
+  "situations": [
+   "Ne pas mésestimer la force de l'habitude.",
+   "Son travail a longtemps été mésestimé."
+  ],
+  "synonymes": [
+   "sous-estimer",
+   "méconnaître",
+   "déprécier"
+  ],
+  "piege": "Mésestimer, c'est mal estimer ; sous-estimer, c'est estimer trop bas. L'usage les confond souvent."
+ },
+ {
+  "mot": "Métonymie",
+  "categorie": "n. f.",
+  "definition": "Figure qui désigne une chose par un terme qui lui est lié.",
+  "exemple": "« Boire un verre » pour boire son contenu.",
+  "situations": [
+   "« Matignon a tranché » est une métonymie.",
+   "La métonymie du lieu pour l'institution est partout dans la presse."
+  ],
+  "synonymes": [
+   "figure de substitution"
+  ],
+  "piege": "La métonymie repose sur un lien réel entre les deux termes ; la métaphore, sur une ressemblance."
+ },
+ {
+  "mot": "Mirifique",
+  "categorie": "adj.",
+  "definition": "Merveilleux, souvent au point d'être invraisemblable.",
+  "exemple": "Des promesses mirifiques de retour sur investissement.",
+  "situations": [
+   "Un contrat mirifique qui n'a jamais été signé.",
+   "Des perspectives mirifiques en avril, un plan social en octobre."
+  ],
+  "synonymes": [
+   "mirobolant",
+   "fabuleux",
+   "extraordinaire"
+  ],
+  "piege": "Presque toujours ironique aujourd'hui : il annonce la déception."
+ },
+ {
+  "mot": "Misanthrope",
+  "categorie": "n. m.",
+  "definition": "Personne qui fuit la compagnie des autres.",
+  "exemple": "Il se dit misanthrope, mais répond à tous les messages.",
+  "situations": [
+   "Un misanthrope de bureau, discret et efficace.",
+   "La misanthropie passe parfois pour de la timidité."
+  ],
+  "synonymes": [
+   "sauvage",
+   "ours",
+   "asocial"
+  ],
+  "piege": "Le misanthrope n'aime pas les hommes en général ; le solitaire aime simplement être seul."
+ },
+ {
+  "mot": "Moratoire",
+  "categorie": "n. m.",
+  "definition": "Suspension provisoire décidée d'une obligation ou d'une activité.",
+  "exemple": "Un moratoire de six mois sur les nouvelles implantations.",
+  "situations": [
+   "Demander un moratoire sur les recrutements.",
+   "Le moratoire a été levé en juin."
+  ],
+  "synonymes": [
+   "suspension",
+   "gel",
+   "sursis"
+  ],
+  "piege": "Le moratoire est temporaire et décidé ; l'abandon est définitif."
+ },
+ {
+  "mot": "Nébuleux",
+  "categorie": "adj.",
+  "definition": "Confus, dont on ne distingue pas les contours.",
+  "exemple": "Un plan d'action nébuleux.",
+  "situations": [
+   "Des responsabilités nébuleuses dans l'organigramme.",
+   "Un montage financier nébuleux."
+  ],
+  "synonymes": [
+   "flou",
+   "vague",
+   "obscur"
+  ],
+  "piege": "Le mot décrit souvent un flou volontaire, surtout en contexte financier ou administratif."
+ },
+ {
+  "mot": "Néologisme",
+  "categorie": "n. m.",
+  "definition": "Mot nouveau, ou sens nouveau donné à un mot existant.",
+  "exemple": "Le secteur produit un néologisme par trimestre.",
+  "situations": [
+   "Un néologisme utile comble un vrai manque.",
+   "La plupart des néologismes ne survivent pas cinq ans."
+  ],
+  "synonymes": [
+   "mot nouveau",
+   "création lexicale"
+  ],
+  "piege": "Un néologisme peut être une forme nouvelle ou un sens nouveau : les deux cas comptent."
+ },
+ {
+  "mot": "Obsolescence",
+  "categorie": "n. f.",
+  "definition": "Fait de devenir dépassé, hors d'usage.",
+  "exemple": "L'obsolescence du parc informatique est planifiée sur cinq ans.",
+  "situations": [
+   "L'obsolescence programmée est encadrée par la loi.",
+   "Une obsolescence rapide des compétences techniques."
+  ],
+  "synonymes": [
+   "vieillissement",
+   "péremption",
+   "désuétude"
+  ],
+  "piege": "Un seul c, un seul s après le l : obsolescence. L'adjectif est « obsolescent », différent d'« obsolète »."
+ },
+ {
+  "mot": "Occurrence",
+  "categorie": "n. f.",
+  "definition": "Apparition d'un élément dans un ensemble ; circonstance.",
+  "exemple": "Trois occurrences du terme dans le contrat.",
+  "situations": [
+   "En l'occurrence, c'est la date qui pose problème.",
+   "Compter les occurrences d'un mot-clé."
+  ],
+  "synonymes": [
+   "apparition",
+   "cas",
+   "circonstance"
+  ],
+  "piege": "Deux c et deux r. « En l'occurrence » signifie « dans le cas présent »."
+ },
+ {
+  "mot": "Onéreux",
+  "categorie": "adj.",
+  "definition": "Qui coûte cher.",
+  "exemple": "Une solution onéreuse au regard du gain attendu.",
+  "situations": [
+   "Un entretien onéreux chaque année.",
+   "Une cession à titre onéreux, par opposition au don."
+  ],
+  "synonymes": [
+   "coûteux",
+   "dispendieux",
+   "cher"
+  ],
+  "piege": "En droit, « à titre onéreux » veut dire contre paiement, sans idée d'excès."
+ },
+ {
+  "mot": "Ostensible",
+  "categorie": "adj.",
+  "definition": "Qu'on montre volontairement, sans chercher à le cacher.",
+  "exemple": "Un désaccord ostensible pendant la présentation.",
+  "situations": [
+   "Un soupir ostensible en fin de phrase.",
+   "Un soutien ostensible de la direction."
+  ],
+  "synonymes": [
+   "visible",
+   "manifeste",
+   "affiché"
+  ],
+  "piege": "Ostensible se voit ; « ostentatoire » cherche à impressionner. Le second est critique."
+ },
+ {
+  "mot": "Ostracisme",
+  "categorie": "n. m.",
+  "definition": "Mise à l'écart décidée par un groupe.",
+  "exemple": "Un ostracisme discret mais constant envers les nouveaux.",
+  "situations": [
+   "Frapper d'ostracisme une méthode de travail.",
+   "L'ostracisme athénien durait dix ans."
+  ],
+  "synonymes": [
+   "exclusion",
+   "mise au ban",
+   "bannissement"
+  ],
+  "piege": "À Athènes, le vote se faisait sur des tessons, les ostraka, d'où le mot."
+ },
+ {
+  "mot": "Outrecuidance",
+  "categorie": "n. f.",
+  "definition": "Confiance en soi poussée jusqu'à l'impertinence.",
+  "exemple": "Il a eu l'outrecuidance de corriger la fondatrice en public.",
+  "situations": [
+   "Une outrecuidance qui a coûté le contrat.",
+   "Un peu d'outrecuidance aide parfois à oser."
+  ],
+  "synonymes": [
+   "présomption",
+   "arrogance",
+   "effronterie"
+  ],
+  "piege": "Plus précis que « arrogance » : l'outrecuidance est l'excès de confiance dans ses propres forces."
+ },
+ {
+  "mot": "Panacée",
+  "categorie": "n. f.",
+  "definition": "Remède censé guérir tous les maux.",
+  "exemple": "L'automatisation n'est pas une panacée.",
+  "situations": [
+   "Chercher la panacée fait perdre du temps.",
+   "Aucun outil n'est une panacée."
+  ],
+  "synonymes": [
+   "remède universel",
+   "solution miracle"
+  ],
+  "piege": "« Panacée universelle » est un pléonasme : le mot contient déjà « tout »."
+ },
+ {
+  "mot": "Paroxysme",
+  "categorie": "n. m.",
+  "definition": "Point le plus intense d'un phénomène.",
+  "exemple": "La tension a atteint son paroxysme en fin de trimestre.",
+  "situations": [
+   "Le paroxysme de la crise a duré trois jours.",
+   "Porter un style à son paroxysme."
+  ],
+  "synonymes": [
+   "comble",
+   "sommet",
+   "apogée"
+  ],
+  "piege": "S'écrit avec un y. Le paroxysme est un sommet d'intensité, pas un sommet de réussite : pour cela, dites apogée."
+ },
+ {
+  "mot": "Patent",
+  "categorie": "adj.",
+  "definition": "Évident, que rien ne permet de contester.",
+  "exemple": "Un déséquilibre patent entre les deux équipes.",
+  "situations": [
+   "Une erreur patente dans le calcul.",
+   "Un désintérêt patent pour le sujet."
+  ],
+  "synonymes": [
+   "manifeste",
+   "flagrant",
+   "évident"
+  ],
+  "piege": "Rien à voir avec le brevet, malgré l'anglais patent. Le mot vient de « patere », être ouvert."
+ },
+ {
+  "mot": "Pécuniaire",
+  "categorie": "adj.",
+  "definition": "Qui concerne l'argent.",
+  "exemple": "Un avantage pécuniaire inscrit au contrat.",
+  "situations": [
+   "Des difficultés pécuniaires passagères.",
+   "Une sanction pécuniaire plutôt qu'une suspension."
+  ],
+  "synonymes": [
+   "financier",
+   "monétaire"
+  ],
+  "piege": "« Pécunier » n'existe pas. La seule forme correcte est pécuniaire, au masculin comme au féminin."
+ },
+ {
+  "mot": "Pernicieux",
+  "categorie": "adj.",
+  "definition": "Nuisible de façon insidieuse.",
+  "exemple": "Un effet pernicieux de l'indicateur : on optimise le chiffre, pas le service.",
+  "situations": [
+   "Une habitude pernicieuse, prise sans y penser.",
+   "Des conseils pernicieux donnés de bonne foi."
+  ],
+  "synonymes": [
+   "insidieux",
+   "nocif",
+   "délétère"
+  ],
+  "piege": "Le pernicieux agit lentement et par surprise, à la différence du simplement nuisible."
+ },
+ {
+  "mot": "Philanthrope",
+  "categorie": "n. m.",
+  "definition": "Personne qui agit pour le bien des autres, souvent par des dons.",
+  "exemple": "Le fonds a été créé par une philanthrope de la région.",
+  "situations": [
+   "Un philanthrope discret, qui refuse que son nom figure.",
+   "La philanthropie ne remplace pas l'impôt."
+  ],
+  "synonymes": [
+   "bienfaiteur",
+   "mécène",
+   "donateur"
+  ],
+  "piege": "Le mécène soutient les arts, le philanthrope soutient les personnes. L'usage les mêle de plus en plus."
+ },
+ {
+  "mot": "Pléonasme",
+  "categorie": "n. m.",
+  "definition": "Répétition inutile d'une idée déjà exprimée.",
+  "exemple": "« Monter en haut » est un pléonasme.",
+  "situations": [
+   "« Au jour d'aujourd'hui » cumule deux pléonasmes.",
+   "Certains pléonasmes sont devenus idiomatiques."
+  ],
+  "synonymes": [
+   "redondance",
+   "tautologie",
+   "battologie"
+  ],
+  "piege": "Tous les pléonasmes ne sont pas fautifs : « je l'ai vu de mes yeux » insiste volontairement."
+ },
+ {
+  "mot": "Prémices",
+  "categorie": "n. f. pl.",
+  "definition": "Premiers signes, premiers fruits d'une chose à venir.",
+  "exemple": "Les prémices d'une reprise se lisent dans les commandes.",
+  "situations": [
+   "Les prémices du printemps.",
+   "Nous n'avons que les prémices du résultat."
+  ],
+  "synonymes": [
+   "débuts",
+   "commencements",
+   "signes avant-coureurs"
+  ],
+  "piege": "Ne pas confondre avec « prémisse », la proposition d'un raisonnement. Prémices est toujours au pluriel."
+ },
+ {
+  "mot": "Prémisse",
+  "categorie": "n. f.",
+  "definition": "Proposition de départ d'un raisonnement.",
+  "exemple": "La conclusion est juste, mais la prémisse est fausse.",
+  "situations": [
+   "Vérifier les prémisses avant de discuter la conclusion.",
+   "Deux prémisses suffisent à un syllogisme."
+  ],
+  "synonymes": [
+   "postulat",
+   "hypothèse",
+   "point de départ"
+  ],
+  "piege": "Un seul mot, deux s, à ne pas confondre avec « prémices », les premiers signes."
+ },
+ {
+  "mot": "Prévaloir",
+  "categorie": "v.",
+  "definition": "L'emporter, avoir le dessus.",
+  "exemple": "C'est l'avis du juriste qui a prévalu.",
+  "situations": [
+   "La règle locale prévaut sur l'usage.",
+   "Le bon sens a fini par prévaloir."
+  ],
+  "synonymes": [
+   "l'emporter",
+   "dominer",
+   "primer"
+  ],
+  "piege": "Au subjonctif présent : qu'il prévale. À la forme pronominale, « se prévaloir de » signifie faire valoir."
+ },
+ {
+  "mot": "Probité",
+  "categorie": "n. f.",
+  "definition": "Honnêteté scrupuleuse dans l'exercice de ses fonctions.",
+  "exemple": "Une probité jamais prise en défaut en trente ans.",
+  "situations": [
+   "Un manquement à la probité entraîne la révocation.",
+   "Sa probité est son meilleur argument commercial."
+  ],
+  "synonymes": [
+   "intégrité",
+   "honnêteté",
+   "droiture"
+  ],
+  "piege": "La probité porte sur les actes professionnels ; la sincérité porte sur la parole."
+ },
+ {
+  "mot": "Procrastiner",
+  "categorie": "v.",
+  "definition": "Remettre systématiquement au lendemain.",
+  "exemple": "J'ai procrastiné trois semaines sur cette relance.",
+  "situations": [
+   "Procrastiner sur les tâches ingrates.",
+   "La procrastination n'est pas de la paresse, c'est souvent de l'évitement."
+  ],
+  "synonymes": [
+   "différer",
+   "traîner",
+   "reporter"
+  ],
+  "piege": "Vient de « cras », demain en latin. Le mot est récent en français courant, mais attesté depuis le XVIe siècle."
+ },
+ {
+  "mot": "Prodigue",
+  "categorie": "adj.",
+  "definition": "Qui dépense ou donne sans compter.",
+  "exemple": "Prodigue en conseils, avare en moyens.",
+  "situations": [
+   "Un financeur prodigue la première année.",
+   "Le fils prodigue de la parabole."
+  ],
+  "synonymes": [
+   "dépensier",
+   "généreux",
+   "large"
+  ],
+  "piege": "Ne pas confondre avec « prodige », l'enfant surdoué ou le fait extraordinaire."
+ },
+ {
+  "mot": "Promiscuité",
+  "categorie": "n. f.",
+  "definition": "Voisinage imposé et désagréable.",
+  "exemple": "La promiscuité du plateau ouvert pèse sur la concentration.",
+  "situations": [
+   "Une promiscuité difficile à vivre en période de pointe.",
+   "Réduire la promiscuité en décalant les horaires."
+  ],
+  "synonymes": [
+   "entassement",
+   "voisinage",
+   "cohabitation"
+  ],
+  "piege": "Le mot a pris une connotation morale en anglais qu'il n'a pas en français : il dit d'abord la proximité subie."
+ },
+ {
+  "mot": "Propension",
+  "categorie": "n. f.",
+  "definition": "Tendance naturelle à faire quelque chose.",
+  "exemple": "Une propension à tout vouloir trancher soi-même.",
+  "situations": [
+   "La propension à consommer des ménages.",
+   "Il a une propension certaine à l'exagération."
+  ],
+  "synonymes": [
+   "penchant",
+   "inclination",
+   "tendance"
+  ],
+  "piege": "Se construit avec « à ». Un seul s : propension, comme propenser n'existe pas."
+ },
+ {
+  "mot": "Protéiforme",
+  "categorie": "adj.",
+  "definition": "Qui change sans cesse de forme.",
+  "exemple": "Une menace protéiforme, impossible à cartographier.",
+  "situations": [
+   "Un métier protéiforme, différent selon les structures.",
+   "Une œuvre protéiforme, du roman au documentaire."
+  ],
+  "synonymes": [
+   "changeant",
+   "polymorphe",
+   "multiforme"
+  ],
+  "piege": "Vient de Protée, dieu marin qui changeait d'apparence pour échapper aux questions."
+ },
+ {
+  "mot": "Putatif",
+  "categorie": "adj.",
+  "definition": "Supposé, tenu pour tel sans certitude.",
+  "exemple": "Le père putatif du projet n'en était que le relais.",
+  "situations": [
+   "Un bénéfice putatif inscrit au prévisionnel.",
+   "Le mariage putatif produit certains effets malgré sa nullité."
+  ],
+  "synonymes": [
+   "supposé",
+   "présumé",
+   "prétendu"
+  ],
+  "piege": "Terme de droit, employé au figuré avec une légère ironie."
+ },
+ {
+  "mot": "Quiproquo",
+  "categorie": "n. m.",
+  "definition": "Malentendu où l'on prend une chose ou une personne pour une autre.",
+  "exemple": "Un quiproquo sur la date a vidé la salle.",
+  "situations": [
+   "Le quiproquo a duré une semaine entière.",
+   "Toute la pièce repose sur un quiproquo."
+  ],
+  "synonymes": [
+   "malentendu",
+   "méprise",
+   "confusion"
+  ],
+  "piege": "S'écrit en un mot, sans accent. Pluriel : des quiproquos."
+ },
+ {
+  "mot": "Rébarbatif",
+  "categorie": "adj.",
+  "definition": "Rebutant, qui décourage d'avance.",
+  "exemple": "Un formulaire rébarbatif que personne ne remplit jusqu'au bout.",
+  "situations": [
+   "Une présentation rébarbative malgré un contenu solide.",
+   "Rendre moins rébarbatif un sujet technique."
+  ],
+  "synonymes": [
+   "rebutant",
+   "ingrat",
+   "austère"
+  ],
+  "piege": "Le mot juge l'effet produit, pas la difficulté réelle : un sujet simple peut être rébarbatif."
+ },
+ {
+  "mot": "Récurrent",
+  "categorie": "adj.",
+  "definition": "Qui revient à intervalles réguliers.",
+  "exemple": "Un problème récurrent de synchronisation.",
+  "situations": [
+   "Des coûts récurrents à distinguer des dépenses ponctuelles.",
+   "Une question récurrente en comité."
+  ],
+  "synonymes": [
+   "répétitif",
+   "périodique",
+   "cyclique"
+  ],
+  "piege": "Le récurrent revient ; le rémanent persiste sans revenir. Les deux ne décrivent pas la même chose."
+ },
+ {
+  "mot": "Réfréner",
+  "categorie": "v.",
+  "definition": "Contenir, modérer une tendance.",
+  "exemple": "Réfréner l'envie de répondre tout de suite.",
+  "situations": [
+   "Réfréner les dépenses jusqu'au prochain versement.",
+   "Il a du mal à réfréner son impatience."
+  ],
+  "synonymes": [
+   "contenir",
+   "modérer",
+   "brider"
+  ],
+  "piege": "S'écrit avec un accent aigu : réfréner. La graphie « refréner » est admise mais plus rare."
+ },
+ {
+  "mot": "Réticent",
+  "categorie": "adj.",
+  "definition": "Qui hésite à faire ou à dire quelque chose.",
+  "exemple": "L'équipe reste réticente devant ce changement d'outil.",
+  "situations": [
+   "Un accord donné du bout des lèvres, visiblement réticent.",
+   "Réticent à communiquer ses chiffres."
+  ],
+  "synonymes": [
+   "hésitant",
+   "réservé",
+   "rétif"
+  ],
+  "piege": "La réticence est d'abord une omission volontaire dans le discours. Le sens de « réserve » est une extension admise."
+ },
+ {
+  "mot": "Rétif",
+  "categorie": "adj.",
+  "definition": "Qui refuse d'avancer, qui résiste.",
+  "exemple": "Un public rétif aux formats longs.",
+  "situations": [
+   "Un cheval rétif.",
+   "Des équipes rétives au reporting hebdomadaire."
+  ],
+  "synonymes": [
+   "récalcitrant",
+   "indocile",
+   "réfractaire"
+  ],
+  "piege": "Se construit avec « à ». Le mot vient du vocabulaire équestre."
+ },
+ {
+  "mot": "Révolu",
+  "categorie": "adj.",
+  "definition": "Entièrement écoulé, achevé.",
+  "exemple": "Avoir dix-huit ans révolus.",
+  "situations": [
+   "Une époque révolue du métier.",
+   "Trois exercices révolus depuis la création."
+  ],
+  "synonymes": [
+   "achevé",
+   "passé",
+   "terminé"
+  ],
+  "piege": "En droit, « ans révolus » signifie complètement accomplis : à seize ans révolus, on a dépassé son seizième anniversaire."
+ },
+ {
+  "mot": "Salutaire",
+  "categorie": "adj.",
+  "definition": "Qui fait du bien, qui sauve d'une difficulté.",
+  "exemple": "Une pause salutaire au milieu du projet.",
+  "situations": [
+   "Une remise en question salutaire.",
+   "Un échec salutaire, avec le recul."
+  ],
+  "synonymes": [
+   "bienfaisant",
+   "bénéfique",
+   "profitable"
+  ],
+  "piege": "Le mot garde l'idée de salut : il suppose un danger évité, pas un simple agrément."
+ },
+ {
+  "mot": "Sibyllin",
+  "categorie": "adj.",
+  "definition": "Obscur, à double sens, comme les oracles antiques.",
+  "exemple": "Une réponse sibylline qui n'engageait à rien.",
+  "situations": [
+   "Un message sibyllin envoyé à minuit.",
+   "Des consignes sibyllines, diversement interprétées."
+  ],
+  "synonymes": [
+   "énigmatique",
+   "obscur",
+   "ambigu"
+  ],
+  "piege": "Vient des sibylles, prophétesses de l'Antiquité. Deux l : sibyllin."
+ },
+ {
+  "mot": "Stigmatiser",
+  "categorie": "v.",
+  "definition": "Dénoncer publiquement en marquant d'infamie.",
+  "exemple": "Stigmatiser une profession entière pour quelques cas.",
+  "situations": [
+   "Le rapport stigmatise les retards de paiement.",
+   "Stigmatiser ne corrige rien, cela isole."
+  ],
+  "synonymes": [
+   "dénoncer",
+   "flétrir",
+   "montrer du doigt"
+  ],
+  "piege": "Le stigmate est une marque au fer rouge. Le mot est fort et implique une mise au ban."
+ },
+ {
+  "mot": "Suranné",
+  "categorie": "adj.",
+  "definition": "Qui a cessé d'être en usage depuis longtemps.",
+  "exemple": "Un vocabulaire suranné qui fait sourire.",
+  "situations": [
+   "Des procédures surannées, toujours appliquées.",
+   "Un charme suranné, assumé par la maison."
+  ],
+  "synonymes": [
+   "désuet",
+   "vieillot",
+   "démodé"
+  ],
+  "piege": "Vient de « sur l'an », qui a plus d'un an. Deux n : suranné."
+ },
+ {
+  "mot": "Sycophante",
+  "categorie": "n. m.",
+  "definition": "Délateur, personne qui dénonce pour en tirer profit.",
+  "exemple": "Le climat de sycophantes a fini par vider l'équipe.",
+  "situations": [
+   "Un sycophante bien informé.",
+   "Il n'est pas critique, il est sycophante."
+  ],
+  "synonymes": [
+   "délateur",
+   "dénonciateur",
+   "mouchard"
+  ],
+  "piege": "À Athènes, le sycophante était un accusateur professionnel. Le mot est très péjoratif."
+ },
+ {
+  "mot": "Taciturne",
+  "categorie": "adj.",
+  "definition": "Qui parle peu, par tempérament.",
+  "exemple": "Un associé taciturne, redoutable en négociation.",
+  "situations": [
+   "Taciturne en réunion, prolixe en tête-à-tête.",
+   "Une humeur taciturne depuis l'annonce."
+  ],
+  "synonymes": [
+   "silencieux",
+   "renfermé",
+   "peu disert"
+  ],
+  "piege": "Le taciturne parle peu par nature ; le laconique parle peu mais frappe juste."
+ },
+ {
+  "mot": "Tergiverser",
+  "categorie": "v.",
+  "definition": "Hésiter en usant de détours, sans décider.",
+  "exemple": "Trois mois à tergiverser avant de signer.",
+  "situations": [
+   "Cesser de tergiverser et poser une date.",
+   "Il tergiverse dès qu'il faut arbitrer."
+  ],
+  "synonymes": [
+   "hésiter",
+   "atermoyer",
+   "biaiser"
+  ],
+  "piege": "Tergiverser, c'est tourner autour ; atermoyer, c'est repousser le terme. Nuance faible mais réelle."
+ },
+ {
+  "mot": "Thaumaturge",
+  "categorie": "n. m.",
+  "definition": "Faiseur de miracles.",
+  "exemple": "On attend du nouveau directeur qu'il soit thaumaturge.",
+  "situations": [
+   "Aucun thaumaturge ne sauvera ce budget.",
+   "Les rois de France passaient pour thaumaturges."
+  ],
+  "synonymes": [
+   "faiseur de miracles",
+   "guérisseur"
+  ],
+  "piege": "S'emploie surtout avec ironie, pour souligner une attente déraisonnable."
+ },
+ {
+  "mot": "Trivial",
+  "categorie": "adj.",
+  "definition": "Banal, commun ; ou vulgaire.",
+  "exemple": "Une explication triviale, mais exacte.",
+  "situations": [
+   "Un cas trivial, traité en deux minutes.",
+   "Un vocabulaire trivial dans un courrier officiel."
+  ],
+  "synonymes": [
+   "banal",
+   "ordinaire",
+   "vulgaire"
+  ],
+  "piege": "En mathématiques, une solution triviale est évidente, sans aucune connotation négative."
+ },
+ {
+  "mot": "Usuel",
+  "categorie": "adj.",
+  "definition": "Dont on se sert couramment.",
+  "exemple": "Le tarif usuel de la profession.",
+  "situations": [
+   "Les documents usuels du dossier.",
+   "Un terme usuel dans le métier, obscur ailleurs."
+  ],
+  "synonymes": [
+   "courant",
+   "habituel",
+   "ordinaire"
+  ],
+  "piege": "L'usuel est fréquent dans l'usage ; l'habituel l'est pour une personne donnée."
+ },
+ {
+  "mot": "Vicissitude",
+  "categorie": "n. f.",
+  "definition": "Changement de fortune, succession de hauts et de bas.",
+  "exemple": "Les vicissitudes de la trésorerie en première année.",
+  "situations": [
+   "Après bien des vicissitudes, l'atelier a rouvert.",
+   "Les vicissitudes du métier n'ont pas entamé son envie."
+  ],
+  "synonymes": [
+   "aléa",
+   "péripétie",
+   "revers"
+  ],
+  "piege": "S'emploie presque toujours au pluriel et suppose l'alternance, pas seulement l'adversité."
+ },
+ {
+  "mot": "Zélateur",
+  "categorie": "n. m.",
+  "definition": "Partisan ardent, parfois jusqu'à l'excès.",
+  "exemple": "Les zélateurs de la méthode refusent toute objection.",
+  "situations": [
+   "Un zélateur de la première heure.",
+   "Mieux vaut des praticiens que des zélateurs."
+  ],
+  "synonymes": [
+   "adepte",
+   "partisan",
+   "prosélyte"
+  ],
+  "piege": "Le zélateur a la foi du militant. Le mot est moins servile que « thuriféraire », qui flatte une personne."
+ },
+ {
+  "mot": "Abject",
+  "categorie": "adj.",
+  "definition": "Qui inspire le mépris par sa bassesse.",
+  "exemple": "Un procédé abject pour récupérer un fichier client.",
+  "situations": [
+   "Des conditions de travail abjectes.",
+   "Un chantage abject, documenté par écrit."
+  ],
+  "synonymes": [
+   "ignoble",
+   "vil",
+   "méprisable"
+  ],
+  "piege": "Le t final se prononce : « ab-jekt ». Le mot est très fort, à réserver aux cas qui le méritent."
+ },
+ {
+  "mot": "Abroger",
+  "categorie": "v.",
+  "definition": "Supprimer une loi, un règlement, pour l'avenir.",
+  "exemple": "Le décret a été abrogé en janvier.",
+  "situations": [
+   "Abroger un arrêté devenu sans objet.",
+   "Le texte n'est pas abrogé, seulement suspendu."
+  ],
+  "synonymes": [
+   "annuler",
+   "abolir",
+   "supprimer"
+  ],
+  "piege": "Abroger vaut pour l'avenir ; annuler efface rétroactivement. La différence est lourde de conséquences."
+ },
+ {
+  "mot": "Acerbe",
+  "categorie": "adj.",
+  "definition": "D'une critique mordante et blessante.",
+  "exemple": "Une remarque acerbe en pleine présentation.",
+  "situations": [
+   "Un ton acerbe dans les commentaires.",
+   "Une critique acerbe mais fondée."
+  ],
+  "synonymes": [
+   "mordant",
+   "caustique",
+   "cinglant"
+  ],
+  "piege": "Acerbe qualifie le propos ; acariâtre qualifie le caractère."
+ },
+ {
+  "mot": "Acquiescer",
+  "categorie": "v.",
+  "definition": "Donner son accord.",
+  "exemple": "Il a acquiescé d'un signe de tête.",
+  "situations": [
+   "Acquiescer à une demande raisonnable.",
+   "Elle a acquiescé sans enthousiasme."
+  ],
+  "synonymes": [
+   "approuver",
+   "consentir",
+   "agréer"
+  ],
+  "piege": "Se construit avec « à » : acquiescer à une proposition. Attention au groupe « cqui »."
+ },
+ {
+  "mot": "Adhérence",
+  "categorie": "n. f.",
+  "definition": "Fait de coller à une surface.",
+  "exemple": "L'adhérence du pneu sur route mouillée.",
+  "situations": [
+   "Un revêtement qui perd son adhérence.",
+   "Tester l'adhérence de l'étiquette."
+  ],
+  "synonymes": [
+   "accroche",
+   "collage",
+   "prise"
+  ],
+  "piege": "L'adhérence est physique ; l'adhésion est morale ou contractuelle. L'adhésion au projet, l'adhérence de la colle."
+ },
+ {
+  "mot": "Adultérer",
+  "categorie": "v.",
+  "definition": "Altérer la pureté d'une chose en y mêlant un élément étranger.",
+  "exemple": "Un rapport adultéré par des chiffres approximatifs.",
+  "situations": [
+   "Adultérer un produit pour en baisser le coût.",
+   "Une citation adultérée par la coupe."
+  ],
+  "synonymes": [
+   "altérer",
+   "frelater",
+   "falsifier"
+  ],
+  "piege": "Rien à voir avec l'adultère conjugal, malgré la racine commune de mélange."
+ },
+ {
+  "mot": "Afféterie",
+  "categorie": "n. f.",
+  "definition": "Manière affectée, recherche excessive dans le ton ou le geste.",
+  "exemple": "Une afféterie de style qui alourdit le texte.",
+  "situations": [
+   "Parler sans afféterie.",
+   "Des afféteries de langage dans un rapport technique."
+  ],
+  "synonymes": [
+   "affectation",
+   "maniérisme",
+   "préciosité"
+  ],
+  "piege": "Deux f, deux e : afféterie. Le mot est rare, son sens reste très utile."
+ },
+ {
+  "mot": "Aléa",
+  "categorie": "n. m.",
+  "definition": "Événement imprévisible qui peut survenir.",
+  "exemple": "Les aléas du chantier ont ajouté trois semaines.",
+  "situations": [
+   "Prévoir une marge pour les aléas.",
+   "Un aléa climatique a retardé la livraison."
+  ],
+  "synonymes": [
+   "hasard",
+   "imprévu",
+   "risque"
+  ],
+  "piege": "En droit, l'aléa est l'incertitude qui fonde certains contrats, comme l'assurance."
+ },
+ {
+  "mot": "Altruisme",
+  "categorie": "n. m.",
+  "definition": "Souci désintéressé du bien d'autrui.",
+  "exemple": "Un altruisme qui ne se raconte pas.",
+  "situations": [
+   "Son altruisme est connu de tout le village.",
+   "L'altruisme n'exclut pas la lucidité."
+  ],
+  "synonymes": [
+   "générosité",
+   "dévouement",
+   "abnégation"
+  ],
+  "piege": "Le mot a été forgé au XIXe siècle par Auguste Comte, en opposition à l'égoïsme."
+ },
+ {
+  "mot": "Ambivalent",
+  "categorie": "adj.",
+  "definition": "Qui comporte deux valeurs opposées en même temps.",
+  "exemple": "Un signal ambivalent du marché.",
+  "situations": [
+   "Des retours ambivalents sur le prototype.",
+   "Une position ambivalente, tenue trop longtemps."
+  ],
+  "synonymes": [
+   "équivoque",
+   "contradictoire",
+   "double"
+  ],
+  "piege": "L'ambivalent contient deux sens à la fois ; l'ambigu peut n'en avoir qu'un, mal défini."
+ },
+ {
+  "mot": "Amender",
+  "categorie": "v.",
+  "definition": "Modifier un texte pour l'améliorer ; enrichir une terre.",
+  "exemple": "Le contrat a été amendé sur trois points.",
+  "situations": [
+   "Amender le règlement intérieur.",
+   "Amender un sol argileux avec du compost."
+  ],
+  "synonymes": [
+   "modifier",
+   "corriger",
+   "rectifier"
+  ],
+  "piege": "Amender améliore ; modifier est neutre. En agriculture, l'amendement est un apport au sol."
+ },
+ {
+  "mot": "Amphitryon",
+  "categorie": "n. m.",
+  "definition": "Celui qui reçoit à sa table.",
+  "exemple": "Notre amphitryon avait tout prévu, jusqu'au café.",
+  "situations": [
+   "Un amphitryon généreux.",
+   "Remercier l'amphitryon avant de partir."
+  ],
+  "synonymes": [
+   "hôte",
+   "maître de maison"
+  ],
+  "piege": "Vient d'une pièce de Molière. L'hôte désigne aussi bien celui qui reçoit que celui qui est reçu ; l'amphitryon, seulement le premier."
+ },
+ {
+  "mot": "Anodine",
+  "categorie": "adj.",
+  "definition": "Forme féminine d'anodin, sans gravité.",
+  "exemple": "Une phrase anodine qui a tout déclenché.",
+  "situations": [
+   "Une correction anodine en apparence.",
+   "Une anomalie anodine, mais répétée."
+  ],
+  "synonymes": [
+   "bénigne",
+   "insignifiante",
+   "inoffensive"
+  ],
+  "piege": "Écrire « anodine » au féminin, jamais « anodyne », qui est la forme anglaise."
+ },
+ {
+  "mot": "Antinomie",
+  "categorie": "n. f.",
+  "definition": "Contradiction entre deux principes également défendables.",
+  "exemple": "L'antinomie entre transparence et confidentialité.",
+  "situations": [
+   "Une antinomie classique en droit.",
+   "Il y a antinomie, pas simple désaccord."
+  ],
+  "synonymes": [
+   "contradiction",
+   "opposition",
+   "conflit"
+  ],
+  "piege": "L'antinomie oppose deux règles ou deux principes, non deux personnes."
+ },
+ {
+  "mot": "Apostasie",
+  "categorie": "n. f.",
+  "definition": "Abandon public d'une foi ou d'une doctrine.",
+  "exemple": "Son changement d'avis a été vécu comme une apostasie.",
+  "situations": [
+   "Une apostasie bruyante après vingt ans de militantisme.",
+   "On ne parle plus d'apostasie, mais de départ."
+  ],
+  "synonymes": [
+   "reniement",
+   "abjuration",
+   "défection"
+  ],
+  "piege": "Terme religieux employé au figuré, toujours avec une charge forte."
+ },
+ {
+  "mot": "Approbation",
+  "categorie": "n. f.",
+  "definition": "Accord donné à quelque chose.",
+  "exemple": "Le budget attend l'approbation du conseil.",
+  "situations": [
+   "Un hochement de tête en signe d'approbation.",
+   "Sans approbation écrite, rien ne démarre."
+  ],
+  "synonymes": [
+   "accord",
+   "agrément",
+   "aval"
+  ],
+  "piege": "L'approbation valide ; l'approbation tacite résulte du silence quand le texte le prévoit."
+ },
+ {
+  "mot": "Apurer",
+  "categorie": "v.",
+  "definition": "Mettre à jour et solder un compte.",
+  "exemple": "Apurer les comptes avant la clôture.",
+  "situations": [
+   "Apurer un arriéré de factures.",
+   "La dette a été apurée en trois ans."
+  ],
+  "synonymes": [
+   "solder",
+   "régler",
+   "assainir"
+  ],
+  "piege": "Vocabulaire comptable. Apurer, c'est vérifier puis solder, pas seulement payer."
+ },
+ {
+  "mot": "Arborescence",
+  "categorie": "n. f.",
+  "definition": "Structure en forme d'arbre, avec des branches et des sous-branches.",
+  "exemple": "Revoir l'arborescence du site avant la refonte.",
+  "situations": [
+   "Une arborescence à quatre niveaux, deux de trop.",
+   "L'arborescence des dossiers partagés."
+  ],
+  "synonymes": [
+   "ramification",
+   "structure",
+   "hiérarchie"
+  ],
+  "piege": "Le mot décrit la structure, pas le menu qui l'affiche. Les deux ne coïncident pas toujours."
+ },
+ {
+  "mot": "Ascèse",
+  "categorie": "n. f.",
+  "definition": "Discipline volontaire de privation en vue d'un progrès.",
+  "exemple": "Une ascèse éditoriale : un sujet par semaine, pas plus.",
+  "situations": [
+   "L'ascèse du sportif de haut niveau.",
+   "Une forme d'ascèse numérique, sans notifications."
+  ],
+  "synonymes": [
+   "discipline",
+   "privation",
+   "rigueur"
+  ],
+  "piege": "L'ascèse est choisie et orientée vers un but ; la privation peut être subie."
+ },
+ {
+  "mot": "Assener",
+  "categorie": "v.",
+  "definition": "Porter un coup violent ; dire avec brutalité.",
+  "exemple": "Assener un chiffre sans en expliquer la source.",
+  "situations": [
+   "Il assène ses certitudes en réunion.",
+   "Assener un argument ne convainc personne."
+  ],
+  "synonymes": [
+   "marteler",
+   "infliger",
+   "imposer"
+  ],
+  "piege": "S'écrit « assener » ou « asséner », les deux sont admis. La prononciation est « a-sé-né »."
+ },
+ {
+  "mot": "Atone",
+  "categorie": "adj.",
+  "definition": "Sans vitalité, sans réaction.",
+  "exemple": "Un marché atone depuis l'été.",
+  "situations": [
+   "Une salle atone malgré la bonne nouvelle.",
+   "Une syllabe atone, non accentuée."
+  ],
+  "synonymes": [
+   "morne",
+   "inerte",
+   "languissant"
+  ],
+  "piege": "En phonétique, atone qualifie une syllabe sans accent : usage technique, sans jugement."
+ },
+ {
+  "mot": "Attentisme",
+  "categorie": "n. m.",
+  "definition": "Attitude qui consiste à attendre les événements sans agir.",
+  "exemple": "L'attentisme des acheteurs a figé le marché.",
+  "situations": [
+   "Sortir de l'attentisme par une offre claire.",
+   "Un attentisme prudent en période d'incertitude."
+  ],
+  "synonymes": [
+   "expectative",
+   "passivité",
+   "temporisation"
+  ],
+  "piege": "L'attentisme peut être une stratégie ; le mot est souvent critique, mais pas toujours."
+ },
+ {
+  "mot": "Austérité",
+  "categorie": "n. f.",
+  "definition": "Rigueur dans la dépense ou dans les mœurs.",
+  "exemple": "Un plan d'austérité annoncé en novembre.",
+  "situations": [
+   "L'austérité du décor sert le propos.",
+   "Deux années d'austérité budgétaire."
+  ],
+  "synonymes": [
+   "rigueur",
+   "sobriété",
+   "privation"
+  ],
+  "piege": "En économie, le mot est devenu un terme de débat politique : son usage n'est jamais neutre."
+ },
+ {
+  "mot": "Avenant",
+  "categorie": "n. m.",
+  "definition": "Document qui modifie un contrat existant.",
+  "exemple": "Un avenant a prolongé la mission de six mois.",
+  "situations": [
+   "Signer un avenant plutôt qu'un nouveau contrat.",
+   "L'avenant précise le nouveau tarif."
+  ],
+  "synonymes": [
+   "additif",
+   "modification",
+   "annexe"
+  ],
+  "piege": "L'adjectif « avenant » signifie aimable : une personne avenante. Même forme, sens sans rapport."
+ },
+ {
+  "mot": "Bénévolat",
+  "categorie": "n. m.",
+  "definition": "Activité exercée sans rémunération au service d'autrui.",
+  "exemple": "Le festival repose sur quatre-vingts personnes en bénévolat.",
+  "situations": [
+   "Le bénévolat ne dispense pas d'une convention écrite.",
+   "Concilier bénévolat et emploi salarié."
+  ],
+  "synonymes": [
+   "volontariat",
+   "engagement",
+   "service"
+  ],
+  "piege": "Le bénévole n'est pas rémunéré ; le volontaire peut l'être par une indemnité. Statuts différents."
+ },
+ {
+  "mot": "Bicéphale",
+  "categorie": "adj.",
+  "definition": "Qui a deux têtes, deux directions.",
+  "exemple": "Une gouvernance bicéphale, source de lenteurs.",
+  "situations": [
+   "Une direction bicéphale assumée.",
+   "Un aigle bicéphale sur les armoiries."
+  ],
+  "synonymes": [
+   "à deux têtes",
+   "dual"
+  ],
+  "piege": "S'emploie surtout pour des organisations. Le terme n'est pas péjoratif en soi, le contexte l'est souvent."
+ },
+ {
+  "mot": "Bienséance",
+  "categorie": "n. f.",
+  "definition": "Ce que les usages demandent de faire ou de ne pas faire.",
+  "exemple": "La bienséance voulait qu'on prévienne avant de partir.",
+  "situations": [
+   "Les règles de bienséance d'un dîner professionnel.",
+   "Par bienséance, il n'a rien dit."
+  ],
+  "synonymes": [
+   "convenance",
+   "savoir-vivre",
+   "décence"
+  ],
+  "piege": "La bienséance relève de l'usage social ; la politesse relève du comportement individuel."
+ },
+ {
+  "mot": "Burlesque",
+  "categorie": "adj.",
+  "definition": "D'un comique outré, qui joue sur le décalage.",
+  "exemple": "Une situation burlesque, dont personne n'osait rire.",
+  "situations": [
+   "Un enchaînement burlesque de contretemps.",
+   "Le cinéma burlesque des années vingt."
+  ],
+  "synonymes": [
+   "bouffon",
+   "grotesque",
+   "cocasse"
+  ],
+  "piege": "Le burlesque traite un sujet noble de façon triviale. L'héroï-comique fait l'inverse."
+ },
+ {
+  "mot": "Cacophonie",
+  "categorie": "n. f.",
+  "definition": "Mélange de sons discordants ; par extension, confusion des messages.",
+  "exemple": "Une cacophonie de canaux : trois outils pour une seule annonce.",
+  "situations": [
+   "La cacophonie du marché couvert à midi.",
+   "Éviter la cacophonie en désignant un porte-parole."
+  ],
+  "synonymes": [
+   "vacarme",
+   "confusion",
+   "charivari"
+  ],
+  "piege": "S'oppose à euphonie, l'harmonie des sons. Le mot s'emploie bien au figuré."
+ },
+ {
+  "mot": "Casuistique",
+  "categorie": "n. f.",
+  "definition": "Art de résoudre les cas de conscience ; par extension, subtilité excessive.",
+  "exemple": "De la casuistique pour justifier le dépassement.",
+  "situations": [
+   "Une casuistique de comptable.",
+   "La casuistique jésuite a laissé son nom au raisonnement par cas."
+  ],
+  "synonymes": [
+   "ergotage",
+   "subtilité",
+   "argutie"
+  ],
+  "piege": "Le sens technique est neutre. L'usage courant est critique, comme pour « byzantin »."
+ },
+ {
+  "mot": "Célérité",
+  "categorie": "n. f.",
+  "definition": "Grande rapidité d'exécution.",
+  "exemple": "Le dossier a été traité avec célérité.",
+  "situations": [
+   "Agir avec célérité sans sacrifier la qualité.",
+   "La célérité de la réponse a impressionné le client."
+  ],
+  "synonymes": [
+   "promptitude",
+   "rapidité",
+   "diligence"
+  ],
+  "piege": "En physique, la célérité désigne la vitesse de propagation d'une onde."
+ },
+ {
+  "mot": "Censément",
+  "categorie": "adv.",
+  "definition": "Selon ce qu'on suppose, en principe.",
+  "exemple": "Le document est censément public.",
+  "situations": [
+   "Il est censément responsable de ce périmètre.",
+   "Censément terminé, le chantier a repris en mars."
+  ],
+  "synonymes": [
+   "théoriquement",
+   "en principe",
+   "supposément"
+  ],
+  "piege": "On écrit « il est censé faire », avec un s, jamais « sensé », qui veut dire plein de bon sens."
+ },
+ {
+  "mot": "Chenu",
+  "categorie": "adj.",
+  "definition": "Blanchi par l'âge.",
+  "exemple": "Un chêne chenu au bout de l'allée.",
+  "situations": [
+   "Une barbe chenue.",
+   "Le chenu portail de la ferme."
+  ],
+  "synonymes": [
+   "blanchi",
+   "vieilli",
+   "vénérable"
+  ],
+  "piege": "S'applique aux cheveux, aux arbres, aux choses très anciennes. Rare mais précis."
+ },
+ {
+  "mot": "Chronique",
+  "categorie": "adj.",
+  "definition": "Qui dure ou revient sans cesse.",
+  "exemple": "Un manque chronique de temps de préparation.",
+  "situations": [
+   "Un déficit chronique de la filière.",
+   "Une douleur chronique, par opposition à aiguë."
+  ],
+  "synonymes": [
+   "persistant",
+   "endémique",
+   "durable"
+  ],
+  "piege": "S'oppose à « aigu », qui est bref et intense. Le nom « chronique » désigne un article régulier."
+ },
+ {
+  "mot": "Cocasse",
+  "categorie": "adj.",
+  "definition": "D'un comique inattendu.",
+  "exemple": "Un malentendu cocasse sur le nom du client.",
+  "situations": [
+   "Une situation cocasse racontée au déjeuner.",
+   "Le détail cocasse de l'histoire."
+  ],
+  "synonymes": [
+   "drôle",
+   "burlesque",
+   "savoureux"
+  ],
+  "piege": "Le cocasse est léger et bon enfant, là où le grotesque est lourd et critique."
+ },
+ {
+  "mot": "Coercitif",
+  "categorie": "adj.",
+  "definition": "Qui contraint.",
+  "exemple": "Une mesure coercitive après deux rappels restés sans effet.",
+  "situations": [
+   "Des moyens coercitifs prévus au contrat.",
+   "Préférer l'incitation au coercitif."
+  ],
+  "synonymes": [
+   "contraignant",
+   "répressif",
+   "impératif"
+  ],
+  "piege": "Se prononce « co-èr-si-tif ». Le mot suppose un pouvoir de contrainte réel."
+ },
+ {
+  "mot": "Commisération",
+  "categorie": "n. f.",
+  "definition": "Pitié mêlée de compassion pour le malheur d'autrui.",
+  "exemple": "Un regard de commisération qui l'a blessée plus que la critique.",
+  "situations": [
+   "Beaucoup de commisération, peu d'aide concrète.",
+   "La commisération est parfois humiliante."
+  ],
+  "synonymes": [
+   "pitié",
+   "compassion",
+   "apitoiement"
+  ],
+  "piege": "La commisération peut être perçue comme condescendante, là où la compassion est horizontale."
+ },
+ {
+  "mot": "Confondre",
+  "categorie": "v.",
+  "definition": "Prendre une chose pour une autre ; aussi, démasquer quelqu'un.",
+  "exemple": "Les preuves l'ont confondu.",
+  "situations": [
+   "Confondre deux fournisseurs aux noms proches.",
+   "Le témoin a confondu l'accusé."
+  ],
+  "synonymes": [
+   "mêler",
+   "démasquer",
+   "convaincre"
+  ],
+  "piege": "Le second sens, démasquer, est fréquent en langue juridique et surprend souvent."
+ },
+ {
+  "mot": "Congruent",
+  "categorie": "adj.",
+  "definition": "Qui s'accorde, qui coïncide.",
+  "exemple": "Un discours congruent avec les actes.",
+  "situations": [
+   "Des objectifs congruents entre les deux services.",
+   "Deux figures congruentes en géométrie."
+  ],
+  "synonymes": [
+   "cohérent",
+   "concordant",
+   "adéquat"
+  ],
+  "piege": "Terme venu de la géométrie et de la psychologie. En français courant, « cohérent » suffit souvent."
+ },
+ {
+  "mot": "Conjecture",
+  "categorie": "n. f.",
+  "definition": "Supposition fondée sur des indices incomplets.",
+  "exemple": "Nous en sommes aux conjectures, pas aux conclusions.",
+  "situations": [
+   "Une conjecture plausible, à vérifier.",
+   "Les conjectures vont bon train depuis l'annonce."
+  ],
+  "synonymes": [
+   "hypothèse",
+   "supposition",
+   "présomption"
+  ],
+  "piege": "Ne pas confondre avec « conjoncture », la situation d'ensemble à un moment donné."
+ },
+ {
+  "mot": "Conjoncture",
+  "categorie": "n. f.",
+  "definition": "Ensemble des circonstances économiques d'un moment.",
+  "exemple": "Une conjoncture défavorable au lancement.",
+  "situations": [
+   "La conjoncture s'est retournée en six mois.",
+   "Tenir compte de la conjoncture locale."
+  ],
+  "synonymes": [
+   "situation",
+   "contexte",
+   "circonstances"
+  ],
+  "piege": "La conjoncture est passagère, la structure est durable. En économie, la distinction est centrale."
+ },
+ {
+  "mot": "Consubstantiel",
+  "categorie": "adj.",
+  "definition": "Qui ne fait qu'un avec autre chose, inséparable.",
+  "exemple": "Le doute est consubstantiel à la recherche.",
+  "situations": [
+   "Une exigence consubstantielle du métier.",
+   "Le risque est consubstantiel à l'entreprise."
+  ],
+  "synonymes": [
+   "inhérent",
+   "indissociable",
+   "intrinsèque"
+  ],
+  "piege": "Terme de théologie trinitaire passé dans la langue soutenue. Se construit avec « à »."
+ },
+ {
+  "mot": "Contempteur",
+  "categorie": "n. m.",
+  "definition": "Personne qui critique et méprise.",
+  "exemple": "Les contempteurs de la méthode n'en ont jamais fait l'essai.",
+  "situations": [
+   "Un contempteur acharné du télétravail.",
+   "Entre zélateurs et contempteurs, peu de gens mesurés."
+  ],
+  "synonymes": [
+   "détracteur",
+   "critique",
+   "adversaire"
+  ],
+  "piege": "Rien à voir avec « contemplateur ». Le contempteur méprise, le contemplateur admire."
+ },
+ {
+  "mot": "Contrefaçon",
+  "categorie": "n. f.",
+  "definition": "Reproduction frauduleuse d'une création protégée.",
+  "exemple": "Une contrefaçon repérée sur trois marketplaces.",
+  "situations": [
+   "Agir en contrefaçon devant le tribunal.",
+   "La contrefaçon porte aussi sur les logiciels."
+  ],
+  "synonymes": [
+   "copie",
+   "imitation",
+   "faux"
+  ],
+  "piege": "La contrefaçon suppose un droit protégé. Une simple ressemblance n'en est pas une."
+ },
+ {
+  "mot": "Contumace",
+  "categorie": "n. f.",
+  "definition": "Situation de l'accusé qui ne comparaît pas.",
+  "exemple": "Condamné par contumace en 1998.",
+  "situations": [
+   "Jugé par contumace, il est revenu dix ans plus tard.",
+   "La procédure de contumace a été réformée."
+  ],
+  "synonymes": [
+   "défaut",
+   "absence"
+  ],
+  "piege": "Terme de procédure pénale, remplacé en France par le « défaut criminel ». L'expression reste courante."
+ },
+ {
+  "mot": "Convoler",
+  "categorie": "v.",
+  "definition": "Se marier.",
+  "exemple": "Ils ont convolé en juin, dans le plus grand secret.",
+  "situations": [
+   "Convoler en justes noces.",
+   "Elle a convolé une seconde fois."
+  ],
+  "synonymes": [
+   "épouser",
+   "se marier",
+   "s'unir"
+  ],
+  "piege": "S'emploie surtout dans « convoler en justes noces » et garde une pointe de plaisanterie."
+ },
+ {
+  "mot": "Coruscant",
+  "categorie": "adj.",
+  "definition": "Qui brille d'un vif éclat.",
+  "exemple": "Un style coruscant, un peu fatigant à la longue.",
+  "situations": [
+   "Des mots coruscants dans un rapport austère.",
+   "Une lumière coruscante sur la façade."
+  ],
+  "synonymes": [
+   "étincelant",
+   "éclatant",
+   "brillant"
+  ],
+  "piege": "Mot rare et littéraire. Son emploi figuré est souvent légèrement moqueur."
+ },
+ {
+  "mot": "Crypter",
+  "categorie": "v.",
+  "definition": "Rendre un message illisible sans la clé.",
+  "exemple": "Les échanges sont cryptés de bout en bout.",
+  "situations": [
+   "Crypter une sauvegarde sensible.",
+   "Un canal crypté pour les données de santé."
+  ],
+  "synonymes": [
+   "chiffrer",
+   "coder"
+  ],
+  "piege": "Les spécialistes préfèrent « chiffrer » : on chiffre avec une clé, on décrypte sans la clé."
+ },
+ {
+  "mot": "Déblatérer",
+  "categorie": "v.",
+  "definition": "Dire du mal avec abondance.",
+  "exemple": "Déblatérer contre la direction ne change pas l'organigramme.",
+  "situations": [
+   "Il déblatère sur tout le monde en pause.",
+   "Déblatérer sur un concurrent se retourne souvent."
+  ],
+  "synonymes": [
+   "médire",
+   "vitupérer",
+   "dénigrer"
+  ],
+  "piege": "Se construit avec « contre » ou « sur ». Registre familier à soutenu, toujours péjoratif."
+ },
+ {
+  "mot": "Décliner",
+  "categorie": "v.",
+  "definition": "Refuser poliment ; ou adapter un même principe à plusieurs supports.",
+  "exemple": "Décliner l'invitation, puis décliner la charte sur tous les formats.",
+  "situations": [
+   "Décliner une offre sans fermer la porte.",
+   "Décliner l'identité visuelle en six formats."
+  ],
+  "synonymes": [
+   "refuser",
+   "adapter",
+   "varier"
+  ],
+  "piege": "Deux sens vivants en même temps dans le même métier : le contexte lève l'ambiguïté."
+ },
+ {
+  "mot": "Décrépit",
+  "categorie": "adj.",
+  "definition": "Usé par la vieillesse.",
+  "exemple": "Un bâtiment décrépit, mais encore debout.",
+  "situations": [
+   "Un mobilier décrépit dans les bureaux du fond.",
+   "Une façade décrépite depuis des années."
+  ],
+  "synonymes": [
+   "délabré",
+   "vétuste",
+   "usé"
+  ],
+  "piege": "Ne pas confondre avec « décrépi », qui a perdu son crépi. Un mur peut être décrépi sans être décrépit."
+ },
+ {
+  "mot": "Déférer",
+  "categorie": "v.",
+  "definition": "Renvoyer devant une autorité ; ou céder par respect.",
+  "exemple": "Le dossier a été déféré au procureur.",
+  "situations": [
+   "Déférer à l'avis du conseil.",
+   "Déféré devant le tribunal correctionnel."
+  ],
+  "synonymes": [
+   "transmettre",
+   "soumettre",
+   "céder"
+  ],
+  "piege": "Déférer à quelqu'un, c'est se ranger à son avis ; déférer quelqu'un, c'est le traduire en justice."
+ },
+ {
+  "mot": "Dénégation",
+  "categorie": "n. f.",
+  "definition": "Refus de reconnaître un fait.",
+  "exemple": "Une dénégation ferme, malgré les pièces.",
+  "situations": [
+   "Les dénégations successives ont aggravé le dossier.",
+   "La dénégation est le premier réflexe."
+  ],
+  "synonymes": [
+   "démenti",
+   "refus",
+   "contestation"
+  ],
+  "piege": "En psychanalyse, la dénégation est le fait de nier ce qu'on vient d'exprimer : sens technique précis."
+ },
+ {
+  "mot": "Déontologie",
+  "categorie": "n. f.",
+  "definition": "Ensemble des devoirs d'une profession.",
+  "exemple": "La déontologie du métier interdit ce type de cadeau.",
+  "situations": [
+   "Un code de déontologie révisé tous les cinq ans.",
+   "La déontologie n'est pas la loi, mais elle oblige."
+  ],
+  "synonymes": [
+   "éthique professionnelle",
+   "devoirs",
+   "règles"
+  ],
+  "piege": "La déontologie est collective et écrite ; la morale est personnelle."
+ },
+ {
+  "mot": "Dérogatoire",
+  "categorie": "adj.",
+  "definition": "Qui fait exception à la règle.",
+  "exemple": "Un régime dérogatoire accordé pour deux ans.",
+  "situations": [
+   "Une clause dérogatoire au droit commun.",
+   "Obtenir un délai dérogatoire."
+  ],
+  "synonymes": [
+   "exceptionnel",
+   "particulier",
+   "spécial"
+  ],
+  "piege": "La dérogation est permise par la règle elle-même : ce n'est pas une infraction."
+ },
+ {
+  "mot": "Désinvolte",
+  "categorie": "adj.",
+  "definition": "Qui agit avec une liberté de ton frôlant le sans-gêne.",
+  "exemple": "Une réponse désinvolte à une réclamation sérieuse.",
+  "situations": [
+   "Un ton désinvolte mal perçu par le client.",
+   "Une élégance désinvolte, travaillée."
+  ],
+  "synonymes": [
+   "cavalier",
+   "léger",
+   "détaché"
+  ],
+  "piege": "La désinvolture peut être un charme ou une faute, selon l'enjeu du moment."
+ },
+ {
+  "mot": "Diaphane",
+  "categorie": "adj.",
+  "definition": "Qui laisse passer la lumière sans être transparent.",
+  "exemple": "Un papier diaphane pour la couverture.",
+  "situations": [
+   "Une lumière diaphane de fin d'hiver.",
+   "Un tissu diaphane, presque immatériel."
+  ],
+  "synonymes": [
+   "translucide",
+   "transparent",
+   "vaporeux"
+  ],
+  "piege": "Le diaphane laisse passer la lumière mais pas l'image : ce n'est pas la transparence."
+ },
+ {
+  "mot": "Didactique",
+  "categorie": "adj.",
+  "definition": "Qui vise à enseigner.",
+  "exemple": "Un ton didactique, parfois un peu appuyé.",
+  "situations": [
+   "Une vidéo didactique de trois minutes.",
+   "Une approche didactique du sujet."
+  ],
+  "synonymes": [
+   "pédagogique",
+   "explicatif",
+   "instructif"
+  ],
+  "piege": "Employé pour une personne, le mot devient souvent reproche : il dit alors le professoral."
+ },
+ {
+  "mot": "Dilettante",
+  "categorie": "n. m.",
+  "definition": "Personne qui pratique une activité pour le plaisir, sans s'y engager pleinement.",
+  "exemple": "Un dilettante éclairé, mais pas un professionnel.",
+  "situations": [
+   "Travailler en dilettante ne tient pas sur la durée.",
+   "Un dilettante de talent, qui refuse les contraintes."
+  ],
+  "synonymes": [
+   "amateur",
+   "fantaisiste"
+  ],
+  "piege": "À l'origine, celui qui se délecte d'un art, sans nuance négative. Le reproche de légèreté est venu après."
+ },
+ {
+  "mot": "Discursif",
+  "categorie": "adj.",
+  "definition": "Qui procède par raisonnement suivi ; ou qui part dans tous les sens.",
+  "exemple": "Une pensée discursive, qui prend le temps d'enchaîner.",
+  "situations": [
+   "Un style discursif plutôt qu'intuitif.",
+   "Un exposé discursif, difficile à suivre."
+  ],
+  "synonymes": [
+   "raisonné",
+   "argumentatif",
+   "décousu"
+  ],
+  "piege": "Deux sens presque contraires selon le contexte philosophique ou courant. À manier avec précaution."
+ },
+ {
+  "mot": "Dissension",
+  "categorie": "n. f.",
+  "definition": "Désaccord profond au sein d'un groupe.",
+  "exemple": "Des dissensions au conseil ont retardé le vote.",
+  "situations": [
+   "Les dissensions internes ont fini par se savoir.",
+   "Une dissension de fond sur la stratégie."
+  ],
+  "synonymes": [
+   "division",
+   "discorde",
+   "désaccord"
+  ],
+  "piege": "Avec deux s au milieu : dissension. Plus grave qu'une divergence, moins qu'une rupture."
+ },
+ {
+  "mot": "Doléance",
+  "categorie": "n. f.",
+  "definition": "Plainte formulée, souvent par écrit.",
+  "exemple": "Un registre de doléances ouvert aux usagers.",
+  "situations": [
+   "Les doléances remontées par le terrain.",
+   "Présenter ses doléances au comité."
+  ],
+  "synonymes": [
+   "réclamation",
+   "plainte",
+   "grief"
+  ],
+  "piege": "S'emploie surtout au pluriel. Les cahiers de doléances de 1789 ont fixé l'usage."
+ },
+ {
+  "mot": "Draconien",
+  "categorie": "adj.",
+  "definition": "D'une sévérité extrême.",
+  "exemple": "Des conditions draconiennes de remboursement.",
+  "situations": [
+   "Un protocole draconien pour accéder au site.",
+   "Des coupes draconiennes dans le budget."
+  ],
+  "synonymes": [
+   "sévère",
+   "rigoureux",
+   "impitoyable"
+  ],
+  "piege": "Vient de Dracon, législateur athénien réputé pour ses lois impitoyables."
+ },
+ {
+  "mot": "Dubitatif",
+  "categorie": "adj.",
+  "definition": "Qui exprime le doute.",
+  "exemple": "Un silence dubitatif après la démonstration.",
+  "situations": [
+   "Une moue dubitative en fin de présentation.",
+   "Je reste dubitative sur le calendrier."
+  ],
+  "synonymes": [
+   "sceptique",
+   "incrédule",
+   "hésitant"
+  ],
+  "piege": "Le dubitatif doute encore ; le sceptique doute par principe."
+ },
+ {
+  "mot": "Ébaucher",
+  "categorie": "v.",
+  "definition": "Donner une première forme, encore grossière.",
+  "exemple": "Ébaucher le plan avant d'écrire une ligne.",
+  "situations": [
+   "Un sourire à peine ébauché.",
+   "Ébaucher trois pistes puis en garder une."
+  ],
+  "synonymes": [
+   "esquisser",
+   "amorcer",
+   "commencer"
+  ],
+  "piege": "L'ébauche est une première forme matérielle ; l'esquisse est un tracé rapide. Nuance de métier."
+ },
+ {
+  "mot": "Éclosion",
+  "categorie": "n. f.",
+  "definition": "Apparition de ce qui sort de l'œuf ou du bouton.",
+  "exemple": "L'éclosion d'une nouvelle génération d'ateliers.",
+  "situations": [
+   "L'éclosion des premières fleurs.",
+   "L'éclosion d'un talent repéré très tôt."
+  ],
+  "synonymes": [
+   "naissance",
+   "apparition",
+   "émergence"
+  ],
+  "piege": "Le mot garde l'image de l'ouverture : il convient mal à ce qui s'installe lentement."
+ },
+ {
+  "mot": "Effarant",
+  "categorie": "adj.",
+  "definition": "Qui stupéfie par son ampleur ou son absurdité.",
+  "exemple": "Un délai effarant pour un document de deux pages.",
+  "situations": [
+   "Un gaspillage effarant, chiffré par l'audit.",
+   "Une désinvolture effarante dans la réponse."
+  ],
+  "synonymes": [
+   "stupéfiant",
+   "ahurissant",
+   "sidérant"
+  ],
+  "piege": "Effarant dit la stupeur ; « effrayant » dit la peur. Un seul r de différence, deux émotions."
+ },
+ {
+  "mot": "Égérie",
+  "categorie": "n. f.",
+  "definition": "Femme qui inspire une œuvre, une entreprise.",
+  "exemple": "L'égérie de la marque depuis dix ans.",
+  "situations": [
+   "Elle fut l'égérie du mouvement, bien plus que sa porte-parole.",
+   "Chercher une égérie plutôt qu'un ambassadeur."
+  ],
+  "synonymes": [
+   "inspiratrice",
+   "muse",
+   "icône"
+  ],
+  "piege": "Égérie était la nymphe conseillère du roi Numa : le mot dit l'inspiration, pas la seule représentation."
+ },
+ {
+  "mot": "Élégiaque",
+  "categorie": "adj.",
+  "definition": "D'une tristesse douce et mélancolique.",
+  "exemple": "Un ton élégiaque pour parler des débuts.",
+  "situations": [
+   "Une page élégiaque sur l'ancien atelier.",
+   "Un documentaire élégiaque sur la vallée."
+  ],
+  "synonymes": [
+   "mélancolique",
+   "nostalgique",
+   "plaintif"
+  ],
+  "piege": "L'élégie est un poème de deuil. L'adjectif garde cette gravité : il ne décrit pas une simple nostalgie."
+ },
+ {
+  "mot": "Éloquence",
+  "categorie": "n. f.",
+  "definition": "Art de parler avec force et justesse.",
+  "exemple": "L'éloquence ne remplace pas les chiffres, mais elle les porte.",
+  "situations": [
+   "Une éloquence sobre, sans effets.",
+   "L'éloquence du silence après l'annonce."
+  ],
+  "synonymes": [
+   "art oratoire",
+   "verve",
+   "faconde"
+  ],
+  "piege": "L'éloquence convainc ; la faconde est seulement abondante. Le compliment n'est pas le même."
+ },
+ {
+  "mot": "Émaner",
+  "categorie": "v.",
+  "definition": "Provenir de, se dégager d'une source.",
+  "exemple": "La consigne émane de la direction générale.",
+  "situations": [
+   "Une odeur qui émane de la cave.",
+   "L'autorité émane du conseil, pas du comité."
+  ],
+  "synonymes": [
+   "provenir",
+   "découler",
+   "se dégager"
+  ],
+  "piege": "Se construit avec « de ». Pour une décision, « émaner » insiste sur l'origine officielle."
+ },
+ {
+  "mot": "Embryonnaire",
+  "categorie": "adj.",
+  "definition": "Qui n'en est qu'à ses tout premiers stades.",
+  "exemple": "Un service encore embryonnaire, deux personnes et un tableur.",
+  "situations": [
+   "Une filière embryonnaire dans la région.",
+   "Un projet embryonnaire qu'il faut protéger."
+  ],
+  "synonymes": [
+   "naissant",
+   "rudimentaire",
+   "balbutiant"
+  ],
+  "piege": "Deux n : embryonnaire. Le mot dit le stade, pas la qualité."
+ },
+ {
+  "mot": "Emphase",
+  "categorie": "n. f.",
+  "definition": "Exagération dans le ton ou l'expression.",
+  "exemple": "Annoncer un correctif avec emphase dessert le message.",
+  "situations": [
+   "Parler sans emphase des résultats.",
+   "L'emphase du communiqué a fait sourire."
+  ],
+  "synonymes": [
+   "grandiloquence",
+   "pompe",
+   "exagération"
+  ],
+  "piege": "En anglais, emphasis veut dire simplement « accent mis sur ». En français, le mot est critique."
+ },
+ {
+  "mot": "Empirique",
+  "categorie": "adj.",
+  "definition": "Fondé sur l'expérience et l'observation, non sur la théorie.",
+  "exemple": "Une méthode empirique, affinée sur dix chantiers.",
+  "situations": [
+   "Des données empiriques plutôt que des modèles.",
+   "Une règle empirique qui marche sans qu'on sache pourquoi."
+  ],
+  "synonymes": [
+   "expérimental",
+   "pratique",
+   "observé"
+  ],
+  "piege": "Empirique n'est pas approximatif : une science empirique est rigoureuse, elle part des faits."
+ },
+ {
+  "mot": "Encenser",
+  "categorie": "v.",
+  "definition": "Louer avec excès.",
+  "exemple": "La presse a encensé un produit que personne n'avait essayé.",
+  "situations": [
+   "Encenser un fournisseur avant de le quitter.",
+   "Encensé en mai, démoli en septembre."
+  ],
+  "synonymes": [
+   "louer",
+   "flatter",
+   "porter aux nues"
+  ],
+  "piege": "Le mot vient de l'encens brûlé devant une idole : il suppose toujours l'excès."
+ },
+ {
+  "mot": "Enclin",
+  "categorie": "adj.",
+  "definition": "Porté naturellement vers quelque chose.",
+  "exemple": "Peu encline à déléguer, elle a fini par y venir.",
+  "situations": [
+   "Enclin à la prudence après cette expérience.",
+   "Le marché est enclin à la surréaction."
+  ],
+  "synonymes": [
+   "porté",
+   "disposé",
+   "prédisposé"
+  ],
+  "piege": "Se construit avec « à ». Le féminin est « encline »."
+ },
+ {
+  "mot": "Endiguer",
+  "categorie": "v.",
+  "definition": "Contenir une progression, comme on contient une eau.",
+  "exemple": "Endiguer la hausse des coûts de production.",
+  "situations": [
+   "Endiguer la rumeur avant qu'elle ne se propage.",
+   "Des digues pour endiguer la crue."
+  ],
+  "synonymes": [
+   "contenir",
+   "freiner",
+   "juguler"
+  ],
+  "piege": "L'image est hydraulique : on endigue un flux, pas un événement ponctuel."
+ },
+ {
+  "mot": "Entériner",
+  "categorie": "v.",
+  "definition": "Confirmer officiellement ce qui existe déjà en fait.",
+  "exemple": "Le conseil a entériné un choix déjà appliqué.",
+  "situations": [
+   "Entériner une pratique devenue courante.",
+   "La décision a été entérinée sans débat."
+  ],
+  "synonymes": [
+   "ratifier",
+   "valider",
+   "confirmer"
+  ],
+  "piege": "Entériner vient après : on entérine un fait accompli, on décide d'un projet à venir."
+ },
+ {
+  "mot": "Épigone",
+  "categorie": "n. m.",
+  "definition": "Successeur ou imitateur d'un maître, sans son originalité.",
+  "exemple": "Les épigones de ce courant n'ont rien ajouté.",
+  "situations": [
+   "Un épigone talentueux, mais un épigone.",
+   "Les épigones arrivent toujours après la bataille."
+  ],
+  "synonymes": [
+   "imitateur",
+   "suiveur",
+   "disciple"
+  ],
+  "piege": "Le mot est nettement péjoratif, à la différence de « disciple », qui peut être élogieux."
+ },
+ {
+  "mot": "Équivoque",
+  "categorie": "adj.",
+  "definition": "Qui peut se comprendre de deux façons, et qui sème le doute.",
+  "exemple": "Une formulation équivoque dans la clause de résiliation.",
+  "situations": [
+   "Une position équivoque sur le partenariat.",
+   "Un silence équivoque."
+  ],
+  "synonymes": [
+   "ambigu",
+   "douteux",
+   "trouble"
+  ],
+  "piege": "L'équivoque ajoute au double sens un soupçon de malhonnêteté, absent de « ambigu »."
+ },
+ {
+  "mot": "Éreinter",
+  "categorie": "v.",
+  "definition": "Épuiser ; ou critiquer durement.",
+  "exemple": "La critique a éreinté le spectacle.",
+  "situations": [
+   "Une semaine qui éreinte toute l'équipe.",
+   "Éreinter un travail sans proposer d'alternative."
+  ],
+  "synonymes": [
+   "épuiser",
+   "démolir",
+   "étriller"
+  ],
+  "piege": "Les deux sens, physique et critique, sont également vivants. Le contexte tranche."
+ },
+ {
+  "mot": "Ésotérique",
+  "categorie": "adj.",
+  "definition": "Réservé aux initiés, incompréhensible aux autres.",
+  "exemple": "Un tableau de bord ésotérique pour qui n'a pas la clé.",
+  "situations": [
+   "Un vocabulaire ésotérique en comité technique.",
+   "Des doctrines ésotériques transmises oralement."
+  ],
+  "synonymes": [
+   "hermétique",
+   "obscur",
+   "initiatique"
+  ],
+  "piege": "S'oppose à « exotérique », destiné à tous. Le second est rare mais utile."
+ },
+ {
+  "mot": "Étayer",
+  "categorie": "v.",
+  "definition": "Soutenir par des preuves ou par un appui matériel.",
+  "exemple": "Étayer l'argument par trois exemples.",
+  "situations": [
+   "Étayer un mur avant les travaux.",
+   "Une thèse mal étayée s'effondre à la première question."
+  ],
+  "synonymes": [
+   "appuyer",
+   "soutenir",
+   "fonder"
+  ],
+  "piege": "L'étai est une pièce de soutien : l'image concrète éclaire l'emploi figuré."
+ },
+ {
+  "mot": "Euphémisme",
+  "categorie": "n. m.",
+  "definition": "Expression adoucie pour éviter un mot trop dur.",
+  "exemple": "« Ajustement des effectifs » est un euphémisme.",
+  "situations": [
+   "Un euphémisme pour ne pas dire échec.",
+   "Parler de « défi » là où il y a un problème est un euphémisme."
+  ],
+  "synonymes": [
+   "atténuation",
+   "périphrase",
+   "adoucissement"
+  ],
+  "piege": "L'euphémisme adoucit pour ménager ; la litote atténue pour renforcer. Le but diffère."
+ },
+ {
+  "mot": "Exacerber",
+  "categorie": "v.",
+  "definition": "Rendre plus intense, porter à l'extrême.",
+  "exemple": "La note interne a exacerbé les tensions.",
+  "situations": [
+   "Une concurrence exacerbée par la pénurie.",
+   "Exacerber un conflit au lieu de l'éteindre."
+  ],
+  "synonymes": [
+   "aviver",
+   "aggraver",
+   "intensifier"
+  ],
+  "piege": "S'applique à ce qui est déjà présent : on exacerbe une tension existante, on ne la crée pas."
+ },
+ {
+  "mot": "Exaction",
+  "categorie": "n. f.",
+  "definition": "Abus commis par celui qui détient un pouvoir.",
+  "exemple": "Les exactions dénoncées dans le rapport.",
+  "situations": [
+   "Des exactions commises par des sous-traitants.",
+   "Le terme d'exaction est plus fort que celui d'abus."
+  ],
+  "synonymes": [
+   "abus",
+   "malversation",
+   "violence"
+  ],
+  "piege": "À l'origine, le fait d'exiger plus que son dû. Le mot a glissé vers les violences graves."
+ },
+ {
+  "mot": "Exhorter",
+  "categorie": "v.",
+  "definition": "Encourager vivement à faire quelque chose.",
+  "exemple": "Elle a exhorté l'équipe à documenter chaque décision.",
+  "situations": [
+   "Exhorter à la prudence avant le lancement.",
+   "Un message qui exhorte sans contraindre."
+  ],
+  "synonymes": [
+   "encourager",
+   "inciter",
+   "presser"
+  ],
+  "piege": "Se construit avec « à ». L'exhortation est insistante mais n'oblige pas."
+ },
+ {
+  "mot": "Exonérer",
+  "categorie": "v.",
+  "definition": "Dispenser d'une charge ou d'une obligation.",
+  "exemple": "Exonérer les petites structures de cette déclaration.",
+  "situations": [
+   "Exonéré de taxe pendant trois ans.",
+   "Rien n'exonère de vérifier les sources."
+  ],
+  "synonymes": [
+   "dispenser",
+   "décharger",
+   "affranchir"
+  ],
+  "piege": "On exonère quelqu'un de quelque chose. L'exonération est fiscale ou morale, pas judiciaire."
+ },
+ {
+  "mot": "Expurger",
+  "categorie": "v.",
+  "definition": "Retirer d'un texte ce qui est jugé gênant.",
+  "exemple": "Une version expurgée du rapport a circulé.",
+  "situations": [
+   "Expurger les noms avant publication.",
+   "Un classique expurgé pour l'école."
+  ],
+  "synonymes": [
+   "censurer",
+   "élaguer",
+   "épurer"
+  ],
+  "piege": "Expurger suppose un retrait volontaire, souvent discutable. Le mot n'est jamais tout à fait neutre."
+ },
+ {
+  "mot": "Extrapoler",
+  "categorie": "v.",
+  "definition": "Étendre à un domaine plus large des conclusions tirées d'un cas.",
+  "exemple": "Extrapoler sur dix ans à partir de trois mois est hasardeux.",
+  "situations": [
+   "Ne pas extrapoler ces résultats à l'ensemble du marché.",
+   "Extrapoler une courbe au-delà des données."
+  ],
+  "synonymes": [
+   "généraliser",
+   "projeter",
+   "déduire"
+  ],
+  "piege": "Interpoler estime entre deux points connus ; extrapoler va au-delà, avec bien plus de risque."
+ },
+ {
+  "mot": "Fallacieusement",
+  "categorie": "adv.",
+  "definition": "D'une manière trompeuse sous couvert de logique.",
+  "exemple": "Le chiffre est fallacieusement présenté comme une croissance.",
+  "situations": [
+   "Un graphique fallacieusement tronqué.",
+   "Fallacieusement attribué à un scientifique."
+  ],
+  "synonymes": [
+   "trompeusement",
+   "spécieusement"
+  ],
+  "piege": "L'adverbe implique une intention. Pour une erreur de bonne foi, dites « à tort »."
+ },
+ {
+  "mot": "Féconder",
+  "categorie": "v.",
+  "definition": "Rendre fertile ; au figuré, enrichir et faire produire.",
+  "exemple": "Un échange qui a fécondé toute la réflexion.",
+  "situations": [
+   "Féconder une méthode par des apports extérieurs.",
+   "Une rencontre qui a fécondé dix ans de travail."
+  ],
+  "synonymes": [
+   "fertiliser",
+   "enrichir",
+   "nourrir"
+  ],
+  "piege": "L'emploi figuré est littéraire et soutenu. Dans un cadre professionnel, « nourrir » passe mieux."
+ },
+ {
+  "mot": "Féru",
+  "categorie": "adj.",
+  "definition": "Passionné par un sujet, très au fait.",
+  "exemple": "Férue d'histoire locale, elle a tout retrouvé en deux jours.",
+  "situations": [
+   "Féru de typographie.",
+   "Un public féru de détails techniques."
+  ],
+  "synonymes": [
+   "passionné",
+   "amateur",
+   "épris"
+  ],
+  "piege": "Se construit avec « de ». Vient de « férir », frapper : on est frappé par une passion."
+ },
+ {
+  "mot": "Fiduciaire",
+  "categorie": "adj.",
+  "definition": "Fondé sur la confiance ; relatif à la monnaie de papier.",
+  "exemple": "La monnaie fiduciaire ne vaut que par la confiance qu'on lui accorde.",
+  "situations": [
+   "Un rapport fiduciaire entre le mandant et le mandataire.",
+   "La circulation fiduciaire a baissé."
+  ],
+  "synonymes": [
+   "de confiance",
+   "monétaire"
+  ],
+  "piege": "Vient de « fides », la confiance. En gestion, un devoir fiduciaire oblige à agir dans l'intérêt d'autrui."
+ },
+ {
+  "mot": "Flagornerie",
+  "categorie": "n. f.",
+  "definition": "Flatterie basse et intéressée.",
+  "exemple": "La flagornerie des réunions d'ouverture.",
+  "situations": [
+   "Une flagornerie si appuyée qu'elle gênait tout le monde.",
+   "Distinguer la reconnaissance de la flagornerie."
+  ],
+  "synonymes": [
+   "flatterie",
+   "courtisanerie",
+   "obséquiosité"
+  ],
+  "piege": "Plus sévère que la flatterie : la flagornerie est servile et calculée."
+ },
+ {
+  "mot": "Forfaiture",
+  "categorie": "n. f.",
+  "definition": "Manquement grave d'un dépositaire de l'autorité publique à ses devoirs.",
+  "exemple": "Le terme de forfaiture a été employé, à tort, pour un simple désaccord.",
+  "situations": [
+   "Une forfaiture au sens strict est devenue rare en droit.",
+   "Crier à la forfaiture pour une décision impopulaire."
+  ],
+  "synonymes": [
+   "trahison",
+   "prévarication",
+   "manquement"
+  ],
+  "piege": "Le crime de forfaiture a disparu du code pénal français en 1994. Le mot survit dans le débat public."
+ },
+ {
+  "mot": "Fortuné",
+  "categorie": "adj.",
+  "definition": "Qui possède une fortune ; ou favorisé par le sort.",
+  "exemple": "Une clientèle fortunée, exigeante sur le service.",
+  "situations": [
+   "Des débuts peu fortunés.",
+   "Une tentative fortunée, après deux échecs."
+  ],
+  "synonymes": [
+   "riche",
+   "aisé",
+   "heureux"
+  ],
+  "piege": "Le second sens, favorisé par la chance, est aujourd'hui rare mais correct."
+ },
+ {
+  "mot": "Frauduleux",
+  "categorie": "adj.",
+  "definition": "Entaché de fraude.",
+  "exemple": "Un usage frauduleux des identifiants.",
+  "situations": [
+   "Une déclaration frauduleuse découverte au contrôle.",
+   "Des pratiques frauduleuses sur les avis en ligne."
+  ],
+  "synonymes": [
+   "illicite",
+   "malhonnête",
+   "trompeur"
+  ],
+  "piege": "La fraude suppose l'intention. Une erreur déclarative n'est pas frauduleuse."
+ },
+ {
+  "mot": "Gabegie",
+  "categorie": "n. f.",
+  "definition": "Gaspillage dû à une mauvaise gestion.",
+  "exemple": "Une gabegie révélée par l'audit : deux équipes sur le même sujet.",
+  "situations": [
+   "Dénoncer la gabegie sans proposer de méthode ne sert à rien.",
+   "Une gabegie de temps plus que d'argent."
+  ],
+  "synonymes": [
+   "gaspillage",
+   "dilapidation",
+   "incurie"
+  ],
+  "piege": "La gabegie suppose le désordre ; la dilapidation suppose la dépense. Les deux se cumulent souvent."
+ },
+ {
+  "mot": "Gargantuesque",
+  "categorie": "adj.",
+  "definition": "D'une démesure énorme, surtout en matière de nourriture.",
+  "exemple": "Un programme gargantuesque pour une équipe de quatre.",
+  "situations": [
+   "Un repas gargantuesque après la livraison.",
+   "Des ambitions gargantuesques, des moyens modestes."
+  ],
+  "synonymes": [
+   "pantagruélique",
+   "colossal",
+   "démesuré"
+  ],
+  "piege": "Vient de Gargantua, le géant de Rabelais. S'emploie surtout pour la quantité."
+ },
+ {
+  "mot": "Gratifiant",
+  "categorie": "adj.",
+  "definition": "Qui procure une satisfaction valorisante.",
+  "exemple": "Un travail gratifiant, même quand il est difficile.",
+  "situations": [
+   "Un retour client particulièrement gratifiant.",
+   "Peu gratifiant, mais nécessaire."
+  ],
+  "synonymes": [
+   "valorisant",
+   "satisfaisant",
+   "réconfortant"
+  ],
+  "piege": "La gratification peut aussi être une somme versée : le nom et l'adjectif ne se recouvrent pas."
+ },
+ {
+  "mot": "Grégaire",
+  "categorie": "adj.",
+  "definition": "Qui pousse à suivre le groupe.",
+  "exemple": "Un réflexe grégaire au moment de voter.",
+  "situations": [
+   "Un instinct grégaire bien utile en montagne.",
+   "L'effet grégaire sur les marchés financiers."
+  ],
+  "synonymes": [
+   "moutonnier",
+   "collectif",
+   "suiviste"
+  ],
+  "piege": "Vient de « grex », le troupeau. Le mot n'est pas forcément critique en éthologie."
+ },
+ {
+  "mot": "Hagard",
+  "categorie": "adj.",
+  "definition": "Qui a l'air égaré, sous le choc.",
+  "exemple": "Hagarde après trois nuits de bouclage.",
+  "situations": [
+   "Un regard hagard au moment de l'annonce.",
+   "Des visages hagards à la sortie de la réunion."
+  ],
+  "synonymes": [
+   "égaré",
+   "hébété",
+   "ahuri"
+  ],
+  "piege": "Vient de la fauconnerie, où le faucon hagard est celui qui n'est pas apprivoisé."
+ },
+ {
+  "mot": "Hédoniste",
+  "categorie": "n. m.",
+  "definition": "Personne qui fait du plaisir le principe de sa conduite.",
+  "exemple": "Une programmation hédoniste, assumée comme telle.",
+  "situations": [
+   "Un hédoniste méthodique, ce qui n'est pas contradictoire.",
+   "L'hédonisme antique visait la sérénité, pas l'excès."
+  ],
+  "synonymes": [
+   "jouisseur",
+   "épicurien",
+   "sybarite"
+  ],
+  "piege": "L'hédonisme philosophique est une doctrine réfléchie, loin de la simple recherche de plaisirs."
+ },
+ {
+  "mot": "Hégémonie",
+  "categorie": "n. f.",
+  "definition": "Domination d'un acteur sur tous les autres.",
+  "exemple": "L'hégémonie d'une plateforme sur la distribution.",
+  "situations": [
+   "Contester une hégémonie bien installée.",
+   "L'hégémonie culturelle se joue sur les récits."
+  ],
+  "synonymes": [
+   "domination",
+   "suprématie",
+   "prépondérance"
+  ],
+  "piege": "L'hégémonie suppose une acceptation, même tacite ; la domination peut être seulement subie."
+ },
+ {
+  "mot": "Heuristique",
+  "categorie": "adj.",
+  "definition": "Qui aide à découvrir, par tâtonnements et règles approchées.",
+  "exemple": "Une règle heuristique : si le titre dépasse dix mots, le couper.",
+  "situations": [
+   "Une approche heuristique plutôt qu'exhaustive.",
+   "Des heuristiques utiles mais faillibles."
+  ],
+  "synonymes": [
+   "exploratoire",
+   "approché",
+   "pratique"
+  ],
+  "piege": "Une heuristique n'est pas une preuve : elle donne un bon résultat, pas le résultat optimal."
+ },
+ {
+  "mot": "Hiératique",
+  "categorie": "adj.",
+  "definition": "D'une solennité raide, comme figée.",
+  "exemple": "Une posture hiératique derrière le pupitre.",
+  "situations": [
+   "Un portrait hiératique du fondateur.",
+   "Une mise en scène hiératique, un peu froide."
+  ],
+  "synonymes": [
+   "solennel",
+   "figé",
+   "majestueux"
+  ],
+  "piege": "Vient du sacré, « hieros ». Le mot décrit l'attitude, pas le caractère."
+ },
+ {
+  "mot": "Homélie",
+  "categorie": "n. f.",
+  "definition": "Discours moralisateur et un peu long.",
+  "exemple": "Une homélie de vingt minutes sur la ponctualité.",
+  "situations": [
+   "Épargnez-nous l'homélie du lundi matin.",
+   "L'homélie dominicale, au sens propre."
+  ],
+  "synonymes": [
+   "sermon",
+   "prêche",
+   "leçon"
+  ],
+  "piege": "Le sens religieux reste premier. Employé au bureau, le mot est franchement moqueur."
+ },
+ {
+  "mot": "Hyperbole",
+  "categorie": "n. f.",
+  "definition": "Figure qui exagère pour frapper l'esprit.",
+  "exemple": "« Un million de fois mieux » est une hyperbole.",
+  "situations": [
+   "L'hyperbole use vite son effet.",
+   "Une hyperbole assumée dans le slogan."
+  ],
+  "synonymes": [
+   "exagération",
+   "amplification",
+   "emphase"
+  ],
+  "piege": "En mathématiques, l'hyperbole est une courbe. Même mot, deux disciplines."
+ },
+ {
+  "mot": "Immanent",
+  "categorie": "adj.",
+  "definition": "Qui est contenu dans la chose même, sans cause extérieure.",
+  "exemple": "Une justice immanente : la faute porte en elle sa sanction.",
+  "situations": [
+   "Une logique immanente au système.",
+   "Rien d'immanent ici, tout vient d'une décision."
+  ],
+  "synonymes": [
+   "intrinsèque",
+   "interne",
+   "inhérent"
+  ],
+  "piege": "S'oppose à « transcendant », qui dépasse et vient de l'extérieur."
+ },
+ {
+  "mot": "Immarcescible",
+  "categorie": "adj.",
+  "definition": "Qui ne peut se flétrir, qui ne se fane pas.",
+  "exemple": "Une réputation qu'on croyait immarcescible.",
+  "situations": [
+   "Une gloire immarcescible, du moins le pensait-on.",
+   "Un enthousiasme immarcescible."
+  ],
+  "synonymes": [
+   "inaltérable",
+   "impérissable",
+   "éternel"
+  ],
+  "piege": "Mot rare, souvent employé avec une légère ironie tant il est solennel."
+ },
+ {
+  "mot": "Impavidité",
+  "categorie": "n. f.",
+  "definition": "Absence totale de peur apparente.",
+  "exemple": "Son impavidité au comité a rassuré toute l'équipe.",
+  "situations": [
+   "Une impavidité travaillée, pas naturelle.",
+   "L'impavidité n'est pas l'inconscience."
+  ],
+  "synonymes": [
+   "sang-froid",
+   "intrépidité",
+   "calme"
+  ],
+  "piege": "Forme nominale d'impavide, plus rare que l'adjectif."
+ },
+ {
+  "mot": "Impérieux",
+  "categorie": "adj.",
+  "definition": "Qui s'impose sans discussion.",
+  "exemple": "Une nécessité impérieuse de trancher avant vendredi.",
+  "situations": [
+   "Un ton impérieux mal accepté.",
+   "Un motif impérieux prévu par le règlement."
+  ],
+  "synonymes": [
+   "pressant",
+   "autoritaire",
+   "impératif"
+  ],
+  "piege": "S'emploie pour une personne comme pour une nécessité, avec un jugement différent dans chaque cas."
+ },
+ {
+  "mot": "Impondérable",
+  "categorie": "n. m.",
+  "definition": "Élément imprévisible qu'on ne peut mesurer à l'avance.",
+  "exemple": "Les impondérables ont ajouté quinze pour cent au budget.",
+  "situations": [
+   "Prévoir une ligne pour les impondérables.",
+   "Un impondérable météorologique."
+  ],
+  "synonymes": [
+   "imprévu",
+   "aléa",
+   "hasard"
+  ],
+  "piege": "Au sens propre, ce qui n'a pas de poids mesurable. L'usage courant en a fait l'imprévisible."
+ },
+ {
+  "mot": "Impubère",
+  "categorie": "adj.",
+  "definition": "Qui n'a pas atteint la puberté.",
+  "exemple": "Le droit distingue le mineur impubère du mineur pubère.",
+  "situations": [
+   "Une catégorie impubère en compétition sportive.",
+   "Un terme juridique ancien, aujourd'hui remplacé."
+  ],
+  "synonymes": [
+   "enfant",
+   "prépubère"
+  ],
+  "piege": "Terme juridique et médical, sans emploi figuré acceptable."
+ },
+ {
+  "mot": "Inaliénable",
+  "categorie": "adj.",
+  "definition": "Qu'on ne peut ni vendre ni céder.",
+  "exemple": "Un droit inaliénable du salarié.",
+  "situations": [
+   "Le domaine public est inaliénable.",
+   "Le droit moral de l'auteur est inaliénable."
+  ],
+  "synonymes": [
+   "incessible",
+   "intransmissible",
+   "sacré"
+  ],
+  "piege": "L'inaliénable ne peut être cédé même volontairement : c'est plus fort qu'« incessible » par contrat."
+ },
+ {
+  "mot": "Incidence",
+  "categorie": "n. f.",
+  "definition": "Conséquence, effet sur autre chose.",
+  "exemple": "Quelle incidence sur le calendrier de livraison ?",
+  "situations": [
+   "Une incidence directe sur la trésorerie.",
+   "L'incidence d'un rayon sur une surface."
+  ],
+  "synonymes": [
+   "conséquence",
+   "impact",
+   "effet"
+  ],
+  "piege": "En épidémiologie, l'incidence compte les cas nouveaux ; la prévalence compte tous les cas."
+ },
+ {
+  "mot": "Incriminer",
+  "categorie": "v.",
+  "definition": "Mettre en cause, désigner comme responsable.",
+  "exemple": "Le rapport incrimine le défaut de maintenance.",
+  "situations": [
+   "Incriminer un composant plutôt qu'une personne.",
+   "Le produit incriminé a été retiré."
+  ],
+  "synonymes": [
+   "accuser",
+   "mettre en cause",
+   "imputer"
+  ],
+  "piege": "En droit, incriminer c'est ériger un comportement en infraction : sens technique différent de l'usage courant."
+ },
+ {
+  "mot": "Incurable",
+  "categorie": "adj.",
+  "definition": "Qu'on ne peut guérir ; au figuré, impossible à corriger.",
+  "exemple": "Un optimisme incurable, qui a souvent eu raison.",
+  "situations": [
+   "Une légèreté incurable dans le suivi.",
+   "Une maladie incurable, mais que l'on soigne."
+  ],
+  "synonymes": [
+   "inguérissable",
+   "irrémédiable",
+   "incorrigible"
+  ],
+  "piege": "Incurable ne veut pas dire intraitable : une maladie incurable se soigne, elle ne se guérit pas."
+ },
+ {
+  "mot": "Indéfectible",
+  "categorie": "adj.",
+  "definition": "Qui ne peut cesser d'exister, qui ne faiblit jamais.",
+  "exemple": "Un soutien indéfectible depuis la première année.",
+  "situations": [
+   "Une fidélité indéfectible à la maison.",
+   "Un attachement indéfectible au territoire."
+  ],
+  "synonymes": [
+   "inébranlable",
+   "constant",
+   "immuable"
+  ],
+  "piege": "S'emploie surtout pour les sentiments et les engagements, rarement pour les objets."
+ },
+ {
+  "mot": "Indigence",
+  "categorie": "n. f.",
+  "definition": "Extrême pauvreté ; au figuré, grande pauvreté de contenu.",
+  "exemple": "L'indigence de l'argumentaire a sauté aux yeux.",
+  "situations": [
+   "Une indigence de moyens assumée.",
+   "L'indigence du dossier a surpris le jury."
+  ],
+  "synonymes": [
+   "pauvreté",
+   "dénuement",
+   "misère"
+  ],
+  "piege": "L'emploi figuré est sévère : dire d'un texte qu'il est indigent, c'est le juger vide."
+ },
+ {
+  "mot": "Indolence",
+  "categorie": "n. f.",
+  "definition": "Mollesse, absence d'énergie.",
+  "exemple": "Une indolence de fin d'année, difficile à combattre.",
+  "situations": [
+   "L'indolence de l'été dans les bureaux.",
+   "Entre indolence et épuisement, la frontière est mince."
+  ],
+  "synonymes": [
+   "nonchalance",
+   "apathie",
+   "mollesse"
+  ],
+  "piege": "Attention au double sens médical : une tumeur indolente ne fait pas souffrir."
+ },
+ {
+  "mot": "Inexorable",
+  "categorie": "adj.",
+  "definition": "Qu'on ne peut fléchir ni arrêter.",
+  "exemple": "La montée inexorable des coûts de l'énergie.",
+  "situations": [
+   "Un calendrier inexorable.",
+   "Une logique inexorable, qu'on voudrait pourtant contredire."
+  ],
+  "synonymes": [
+   "implacable",
+   "inéluctable",
+   "impitoyable"
+  ],
+  "piege": "Vient de « exorare », fléchir par la prière. L'inexorable ne se laisse pas supplier."
+ },
+ {
+  "mot": "Infère",
+  "categorie": "v.",
+  "definition": "Forme du verbe inférer : tirer une conclusion d'un fait.",
+  "exemple": "De ce silence, il infère un refus.",
+  "situations": [
+   "On ne peut rien inférer d'un échantillon si réduit.",
+   "Inférer une tendance à partir de deux points."
+  ],
+  "synonymes": [
+   "déduire",
+   "conclure",
+   "induire"
+  ],
+  "piege": "Inférer est une opération logique ; « insinuer » est une suggestion malveillante. Les deux se confondent parfois à l'oral."
+ },
+ {
+  "mot": "Ingérence",
+  "categorie": "n. f.",
+  "definition": "Intervention dans ce qui ne relève pas de sa compétence.",
+  "exemple": "Une ingérence du siège dans la gestion locale.",
+  "situations": [
+   "Dénoncer une ingérence répétée.",
+   "Le devoir d'ingérence est un concept discuté."
+  ],
+  "synonymes": [
+   "immixtion",
+   "intrusion",
+   "intervention"
+  ],
+  "piege": "S'écrit avec un seul r. Le verbe correspondant est « s'ingérer dans »."
+ },
+ {
+  "mot": "Inopérant",
+  "categorie": "adj.",
+  "definition": "Qui ne produit aucun effet.",
+  "exemple": "Un argument inopérant devant cette juridiction.",
+  "situations": [
+   "Une clause inopérante faute de signature.",
+   "Une mesure inopérante sur le terrain."
+  ],
+  "synonymes": [
+   "inefficace",
+   "sans effet",
+   "stérile"
+  ],
+  "piege": "Terme très employé en droit : un moyen inopérant n'est pas faux, il est sans portée sur le litige."
+ },
+ {
+  "mot": "Insidieux",
+  "categorie": "adj.",
+  "definition": "Qui progresse de façon dissimulée, en préparant un piège.",
+  "exemple": "Un biais insidieux dans la formulation du questionnaire.",
+  "situations": [
+   "Une dégradation insidieuse de la qualité.",
+   "Une question insidieuse posée en fin d'entretien."
+  ],
+  "synonymes": [
+   "sournois",
+   "pernicieux",
+   "trompeur"
+  ],
+  "piege": "L'insidieux suppose une progression cachée, pas seulement une intention mauvaise."
+ },
+ {
+  "mot": "Insipide",
+  "categorie": "adj.",
+  "definition": "Sans saveur ; au figuré, sans intérêt.",
+  "exemple": "Un texte insipide, correct et oubliable.",
+  "situations": [
+   "Une sauce insipide.",
+   "Une campagne insipide, qui n'a fâché ni séduit personne."
+  ],
+  "synonymes": [
+   "fade",
+   "terne",
+   "plat"
+  ],
+  "piege": "L'insipide n'a pas de défaut marquant : c'est justement son problème."
+ },
+ {
+  "mot": "Intangible",
+  "categorie": "adj.",
+  "definition": "Auquel on ne doit pas toucher ; ou qu'on ne peut saisir matériellement.",
+  "exemple": "Un principe intangible de la maison.",
+  "situations": [
+   "Des actifs intangibles au bilan.",
+   "Une règle intangible depuis la fondation."
+  ],
+  "synonymes": [
+   "immuable",
+   "sacré",
+   "immatériel"
+  ],
+  "piege": "Deux sens : moral, ce qu'on ne modifie pas ; matériel, ce qui n'a pas de corps. Le contexte décide."
+ },
+ {
+  "mot": "Intempestif",
+  "categorie": "adj.",
+  "definition": "Qui survient au mauvais moment.",
+  "exemple": "Une relance intempestive la veille de la signature.",
+  "situations": [
+   "Des notifications intempestives.",
+   "Une intervention intempestive en pleine démonstration."
+  ],
+  "synonymes": [
+   "inopportun",
+   "déplacé",
+   "hors de propos"
+  ],
+  "piege": "Le défaut est le moment, pas le contenu : une remarque juste peut être intempestive."
+ },
+ {
+  "mot": "Intransigeance",
+  "categorie": "n. f.",
+  "definition": "Refus de toute concession.",
+  "exemple": "Une intransigeance utile sur la qualité, coûteuse sur le calendrier.",
+  "situations": [
+   "L'intransigeance du client sur ce point précis.",
+   "Une intransigeance de principe."
+  ],
+  "synonymes": [
+   "fermeté",
+   "rigidité",
+   "inflexibilité"
+  ],
+  "piege": "Qualité ou défaut selon l'objet : intransigeant sur l'éthique se dit en bien, sur les détails en mal."
+ },
+ {
+  "mot": "Ipso facto",
+  "categorie": "adv.",
+  "definition": "Par le fait même, automatiquement.",
+  "exemple": "La résiliation entraîne ipso facto la fin des accès.",
+  "situations": [
+   "Un manquement rend ipso facto la garantie caduque.",
+   "Signer ne vaut pas ipso facto accord sur les annexes."
+  ],
+  "synonymes": [
+   "automatiquement",
+   "de ce fait",
+   "par là même"
+  ],
+  "piege": "Locution latine, qui s'écrit sans accent et sans trait d'union, souvent en italique."
+ },
+ {
+  "mot": "Irrévérencieux",
+  "categorie": "adj.",
+  "definition": "Qui manque de respect, souvent avec humour.",
+  "exemple": "Un ton irrévérencieux qui plaît à ce public.",
+  "situations": [
+   "Une campagne irrévérencieuse mais jamais blessante.",
+   "Un commentaire irrévérencieux en réunion."
+  ],
+  "synonymes": [
+   "impertinent",
+   "insolent",
+   "railleur"
+  ],
+  "piege": "L'irrévérence est joueuse ; l'insolence est agressive. La frontière dépend du destinataire."
+ },
+ {
+  "mot": "Itinérance",
+  "categorie": "n. f.",
+  "definition": "Fait de se déplacer d'un lieu à l'autre.",
+  "exemple": "Une exposition en itinérance dans six communes.",
+  "situations": [
+   "L'itinérance des données à l'étranger.",
+   "Un service en itinérance deux jours par semaine."
+  ],
+  "synonymes": [
+   "déplacement",
+   "circulation",
+   "tournée"
+  ],
+  "piege": "En téléphonie, l'itinérance traduit « roaming ». Sens technique, bien installé."
+ },
+ {
+  "mot": "Jachère",
+  "categorie": "n. f.",
+  "definition": "Terre laissée au repos ; au figuré, période d'inactivité volontaire.",
+  "exemple": "Laisser le projet en jachère six mois a été salutaire.",
+  "situations": [
+   "Une parcelle en jachère depuis deux ans.",
+   "Un talent laissé en jachère."
+  ],
+  "synonymes": [
+   "repos",
+   "friche",
+   "pause"
+  ],
+  "piege": "La jachère est un repos organisé ; la friche est un abandon. La nuance compte en agriculture comme au figuré."
+ },
+ {
+  "mot": "Jonchée",
+  "categorie": "n. f.",
+  "definition": "Ensemble de choses répandues sur le sol.",
+  "exemple": "Une jonchée de papiers après le tri des archives.",
+  "situations": [
+   "Une jonchée de feuilles mortes.",
+   "Une jonchée de fleurs sur le parcours."
+  ],
+  "synonymes": [
+   "tapis",
+   "amas",
+   "couche"
+  ],
+  "piege": "Le verbe « joncher » est bien plus courant que le nom, qui reste littéraire."
+ },
+ {
+  "mot": "Jugulaire",
+  "categorie": "adj.",
+  "definition": "Qui concerne la gorge.",
+  "exemple": "La veine jugulaire doit son nom à « jugulum », la gorge.",
+  "situations": [
+   "Une sangle jugulaire sur le casque.",
+   "Un repère anatomique jugulaire."
+  ],
+  "synonymes": [
+   "cervical"
+  ],
+  "piege": "Le verbe « juguler », arrêter net, vient de la même racine : étrangler le mal à la gorge."
+ },
+ {
+  "mot": "Juguler",
+  "categorie": "v.",
+  "definition": "Arrêter net le développement de quelque chose.",
+  "exemple": "Juguler l'inflation des coûts de structure.",
+  "situations": [
+   "Juguler une épidémie.",
+   "Juguler une rumeur demande de la rapidité."
+  ],
+  "synonymes": [
+   "enrayer",
+   "endiguer",
+   "maîtriser"
+  ],
+  "piege": "Juguler arrête ; endiguer contient. Le premier est plus radical."
+ }
 ]

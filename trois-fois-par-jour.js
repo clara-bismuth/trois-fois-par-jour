@@ -53,6 +53,11 @@ const NIVEAUX = [
 const QUESTIONS_SEMAINE = 10
 const QUESTIONS_REVISION = 5
 
+// Rappel du quiz : jour et heure de la notification (0 = dimanche).
+// Mettre RAPPEL_QUIZ à null pour ne plus être prévenue.
+const RAPPEL_QUIZ = { jour: 0, heure: 18, minute: 0 }
+const ID_RAPPEL = "tfpj-quiz"
+
 // Les folles histoires : combien sont offertes dès la première ouverture.
 // Ensuite, une par quiz de la semaine terminé, et une en bonus à chaque grade passé.
 const HISTOIRES_OFFERTES = 1
@@ -159,9 +164,69 @@ function numeroDuJour(jour) {
   return Math.round((a - b) / 86400000)
 }
 
+function moisJour(d) {
+  return `${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`
+}
+
+// Un pas premier avec la taille du fichier : en avançant de ce pas, on parcourt
+// tout le fichier sans jamais repasser deux fois sur la même entrée.
+function pgcd(a, b) { return b ? pgcd(b, a % b) : a }
+function pasDe(n) {
+  let p = Math.max(1, Math.round(n * 0.6180339887))
+  while (p > 1 && (pgcd(p, n) !== 1 || p === n - 1)) p--
+  return p || 1
+}
+
+// Index du jour dans une liste libre : aucune répétition avant la fin du fichier,
+// et un ordre différent à chaque tour.
+function rangLibre(d, n) {
+  if (n <= 1) return 0
+  const tour = Math.floor(d / n)
+  const i = d - tour * n
+  return ((i * pasDe(n) + tour) % n + n) % n
+}
+
+// Une liste est indexée une seule fois : les entrées qui portent un champ "jour"
+// au format MM-JJ sont réservées à cette date du calendrier (14 juillet,
+// 11 novembre, anniversaire d'un artiste). Les autres défilent librement.
+const INDEX = new Map()
+function indexer(liste) {
+  if (INDEX.has(liste)) return INDEX.get(liste)
+  const cales = new Map()
+  const libres = []
+  for (const e of liste) {
+    const j = typeof e.jour === "string" && /^\d{2}-\d{2}$/.test(e.jour) ? e.jour : null
+    if (j) {
+      if (!cales.has(j)) cales.set(j, [])
+      cales.get(j).push(e)
+    } else {
+      libres.push(e)
+    }
+  }
+  const index = { cales, libres }
+  INDEX.set(liste, index)
+  return index
+}
+
 function choisir(liste, jour) {
+  if (!liste || !liste.length) return null
+  const { cales, libres } = indexer(liste)
+  const d = numeroDuJour(jour)
+
+  // Date du calendrier : on tourne d'une année sur l'autre entre les entrées réservées.
+  let reservees = cales.get(moisJour(jour))
+  // Le 29 février, à défaut d'entrée propre, on reprend celles du 28.
+  if (!reservees && moisJour(jour) === "02-29") reservees = cales.get("02-28")
+  if (reservees && reservees.length) {
+    const annee = jour.getFullYear() - DEBUT.getFullYear()
+    const n = reservees.length
+    return reservees[((annee % n) + n) % n]
+  }
+
+  if (libres.length) return libres[rangLibre(d, libres.length)]
+  // Tout le fichier est calé sur le calendrier mais ce jour-là n'a rien : on prend au large.
   const n = liste.length
-  return liste[((numeroDuJour(jour) % n) + n) % n]
+  return liste[rangLibre(d, n)]
 }
 
 function momentActuel(maintenant) {
@@ -196,6 +261,51 @@ function dimancheDuQuiz(maintenant) {
   let dimanche = decaler(d, -ecart)
   if (ecart === 0 && !revele("mot", maintenant)) dimanche = decaler(dimanche, -7)
   return dimanche
+}
+
+
+
+// ---------- RAPPEL DU QUIZ ----------
+// Une notification locale, reprogrammée à chaque passage de l'app ou du widget.
+// Si le quiz de la semaine est déjà fait, le rappel saute directement au dimanche suivant.
+
+function prochainRappel(maintenant, quizFait) {
+  const d = new Date(maintenant)
+  d.setHours(RAPPEL_QUIZ.heure, RAPPEL_QUIZ.minute, 0, 0)
+  let ecart = (RAPPEL_QUIZ.jour - d.getDay() + 7) % 7
+  if (ecart === 0 && (d <= maintenant || quizFait)) ecart = 7
+  return decaler(d, ecart)
+}
+
+async function programmerRappelQuiz(h, maintenant) {
+  if (!RAPPEL_QUIZ) return
+  try {
+    const quizFait = !!h.quiz[cle(dimancheDuQuiz(maintenant))]
+    const quand = prochainRappel(maintenant, quizFait)
+    const id = `${ID_RAPPEL}-${cle(quand)}`
+
+    const attente = await Notification.allPending()
+    const miennes = attente.filter(n => (n.identifier || "").startsWith(ID_RAPPEL))
+    if (miennes.some(n => n.identifier === id)) {
+      // Déjà programmé : on retire seulement les rappels périmés
+      const vieux = miennes.filter(n => n.identifier !== id).map(n => n.identifier)
+      if (vieux.length) Notification.removePending(vieux)
+      return
+    }
+    if (miennes.length) Notification.removePending(miennes.map(n => n.identifier))
+
+    const n = new Notification()
+    n.identifier = id
+    n.title = "Le quiz de la semaine"
+    n.body = `${QUESTIONS_SEMAINE} questions sur ce que vous avez appris cette semaine.`
+    n.sound = "default"
+    n.scriptName = Script.name()
+    n.userInfo = { ouvrir: "quiz" }
+    n.setTriggerDate(quand)
+    await n.schedule()
+  } catch (e) {
+    console.log(`Rappel du quiz non programmé : ${e}`)
+  }
 }
 
 
@@ -404,34 +514,138 @@ async function lireJSON(url) {
 }
 
 // Wikipédia en français n'utilise que des images sous licence libre.
-async function wikipedia(recherche, avecGalerie) {
+
+// Sections d'annexes : utiles sur le site, sans intérêt dans une fiche.
+const SECTIONS_IGNOREES = /^(notes et r[ée]f[ée]rences|r[ée]f[ée]rences|notes|voir aussi|annexes?|bibliographie|liens externes|articles? connexes?|sources?|filmographie s[ée]lective|pour approfondir|galerie)$/i
+
+// Fichiers qui ne montrent ni une œuvre ni un événement : signatures, blasons, cartes, logos.
+const IMAGES_IGNOREES = /(signature|blason|coat.?of.?arms|logo|armoiries|drapeau|flag[_ ]|carte|map[_ ]|locator|plaque|timbre|stamp[_ ]|disambig|question_book|wiki)/i
+
+// Liens qui ne mènent pas à un article : notices d'autorité, catalogues, fichiers.
+const LIENS_IGNORES = /(wikidata|wikimedia|wikisource|commons|viaf|isni|idref|worldcat|data\.bnf|catalogue\.bnf|doi\.org|\.pdf($|\?)|archive\.org\/details\/.*\/mode)/i
+
+// Domaines reconnus : on affiche un nom de source lisible plutôt qu'une URL.
+const SOURCES = [
+  [/metmuseum\.org/i, "The Met", true], [/rijksmuseum\.nl/i, "Rijksmuseum", true],
+  [/musee-orsay\.fr/i, "Musée d'Orsay", true], [/louvre\.fr/i, "Musée du Louvre", true],
+  [/collections\.louvre\.fr/i, "Louvre, collections", true],
+  [/centrepompidou\.fr/i, "Centre Pompidou", true], [/tate\.org\.uk/i, "Tate", true],
+  [/moma\.org/i, "MoMA", true], [/nga\.gov/i, "National Gallery of Art", true],
+  [/britishmuseum\.org/i, "British Museum", true], [/nationalgallery\.org\.uk/i, "National Gallery", true],
+  [/guggenheim\.org/i, "Guggenheim", true], [/museodelprado\.es/i, "Musée du Prado", true],
+  [/uffizi\.it/i, "Galerie des Offices", true], [/smk\.dk/i, "SMK, Copenhague", true],
+  [/artic\.edu/i, "Art Institute of Chicago", true], [/getty\.edu/i, "Getty", true],
+  [/europeana\.eu/i, "Europeana", true], [/pop\.culture\.gouv\.fr/i, "Plateforme ouverte du patrimoine", true],
+  [/musee-picasso\.fr/i, "Musée Picasso", true], [/museeduquaibranly\.fr/i, "Quai Branly", true],
+  [/radiofrance\.fr/i, "Radio France", false], [/ina\.fr/i, "INA", false],
+  [/gallica\.bnf\.fr/i, "Gallica", false], [/bnf\.fr/i, "BnF", false],
+  [/lemonde\.fr/i, "Le Monde", false], [/liberation\.fr/i, "Libération", false],
+  [/persee\.fr/i, "Persée", false], [/openedition\.org/i, "OpenEdition", false],
+  [/britannica\.com/i, "Encyclopædia Britannica", false], [/universalis\.fr/i, "Universalis", false],
+  [/herodote\.net/i, "Hérodote", false], [/retronews\.fr/i, "RetroNews", false],
+  [/unesco\.org/i, "Unesco", false], [/imdb\.com/i, "IMDb", false],
+]
+
+function nomDeSource(url) {
+  for (const [motif, nom, musee] of SOURCES) if (motif.test(url)) return { nom, musee }
+  try {
+    const hote = url.replace(/^https?:\/\//, "").split("/")[0].replace(/^www\./, "")
+    return { nom: hote, musee: false }
+  } catch (e) { return { nom: "Lien", musee: false } }
+}
+
+// Découpe le texte brut de Wikipédia en parties, à partir des titres « == Titre == ».
+function decouper(texte) {
+  if (!texte) return []
+  const parties = []
+  let courante = null
+  for (const ligne of texte.split("\n")) {
+    const t = ligne.match(/^(={2,4})\s*(.+?)\s*\1\s*$/)
+    if (t) {
+      const titre = t[2]
+      courante = SECTIONS_IGNOREES.test(titre) ? null : { titre, niveau: t[1].length, texte: "" }
+      if (courante) parties.push(courante)
+    } else if (courante && ligne.trim()) {
+      courante.texte += (courante.texte ? "\n" : "") + ligne.trim()
+    }
+  }
+  return parties
+    .filter(s => s.texte.length > 120)
+    .map(s => ({ titre: s.titre, texte: s.texte.length > 1400 ? s.texte.slice(0, 1400).replace(/\s+\S*$/, "") + "…" : s.texte }))
+    .slice(0, 6)
+}
+
+async function wikipedia(recherche, options) {
   if (!recherche) return null
+  const opt = options === true ? { galerie: true } : (options || {})
   try {
     const s = await lireJSON(`https://fr.wikipedia.org/w/api.php?action=query&list=search&srlimit=1&format=json&srsearch=${encodeURIComponent(recherche)}`)
     const titre = s && s.query && s.query.search && s.query.search[0] && s.query.search[0].title
     if (!titre) return null
     const t = encodeURIComponent(titre.replace(/ /g, "_"))
-    const resume = await lireJSON(`https://fr.wikipedia.org/api/rest_v1/page/summary/${t}`)
+
+    // Un seul appel pour le texte complet, les liens externes et les articles voisins
+    const detail = opt.complet
+      ? lireJSON(`https://fr.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=extracts|extlinks|links&explaintext=1&exsectionformat=wiki&ellimit=120&pllimit=60&plnamespace=0&titles=${t}`).catch(() => null)
+      : Promise.resolve(null)
+    const resumeP = lireJSON(`https://fr.wikipedia.org/api/rest_v1/page/summary/${t}`)
+    const mediaP = opt.galerie
+      ? lireJSON(`https://fr.wikipedia.org/api/rest_v1/page/media-list/${t}`).catch(() => null)
+      : Promise.resolve(null)
+
+    const [resume, media, pages] = await Promise.all([resumeP, mediaP, detail])
+
+    // Nom de fichier de l'image principale, pour ne pas la remontrer dans la galerie
+    const principale = ((resume && resume.originalimage && resume.originalimage.source) || (resume && resume.thumbnail && resume.thumbnail.source) || "")
+      .split("/").pop().replace(/^\d+px-/, "").toLowerCase()
+
     let galerie = []
-    if (avecGalerie) {
-      try {
-        const media = await lireJSON(`https://fr.wikipedia.org/api/rest_v1/page/media-list/${t}`)
-        galerie = (media.items || [])
-          .filter(i => i.type === "image" && i.srcset && i.srcset.length && !/\.svg/i.test(i.title || ""))
-          .slice(0, 6)
-          .map(i => {
-            const src = i.srcset[i.srcset.length - 1].src
-            return { src: src.startsWith("//") ? "https:" + src : src, legende: (i.caption && i.caption.text) || "" }
-          })
-      } catch (e) {}
+    if (media) {
+      galerie = (media.items || [])
+        .filter(i => i.type === "image" && i.srcset && i.srcset.length)
+        .filter(i => !/\.svg/i.test(i.title || "") && !IMAGES_IGNOREES.test(i.title || ""))
+        .map(i => {
+          const src = i.srcset[i.srcset.length - 1].src
+          return {
+            src: src.startsWith("//") ? "https:" + src : src,
+            legende: (i.caption && i.caption.text) || "",
+            fichier: (i.title || "").replace(/^File:|^Fichier:/i, ""),
+          }
+        })
+        .filter(g => !principale || !g.src.toLowerCase().includes(principale.replace(/\.[a-z]+$/, "")))
+        .slice(0, 10)
     }
+
+    let parties = [], liens = [], musees = [], articles = []
+    if (pages && pages.query && pages.query.pages) {
+      const page = Object.values(pages.query.pages)[0] || {}
+      parties = decouper(page.extract || "")
+      const vus = new Set()
+      for (const l of page.extlinks || []) {
+        let url = l["*"] || l.url || ""
+        if (url.startsWith("//")) url = "https:" + url
+        if (!/^https?:/.test(url) || LIENS_IGNORES.test(url)) continue
+        const { nom, musee } = nomDeSource(url)
+        if (vus.has(nom)) continue
+        vus.add(nom)
+        ;(musee ? musees : liens).push({ url, source: nom })
+      }
+      liens = liens.slice(0, 5)
+      musees = musees.slice(0, 4)
+      articles = (page.links || [])
+        .map(l => l.title)
+        .filter(x => x && !/^(Liste|Portail|Catégorie|Modèle)/i.test(x) && !/\d{4}/.test(x))
+        .slice(0, 8)
+        .map(x => ({ titre: x, url: `https://fr.m.wikipedia.org/wiki/${encodeURIComponent(x.replace(/ /g, "_"))}` }))
+    }
+
     return {
       titre,
-      extrait: resume.extract || "",
+      extrait: (resume && resume.extract) || "",
       // L'original s'il reste léger, sinon la vignette de Wikipédia
-      image: (resume.originalimage && resume.originalimage.width <= 1600 && resume.originalimage.source) || (resume.thumbnail && resume.thumbnail.source) || "",
-      url: (resume.content_urls && resume.content_urls.mobile && resume.content_urls.mobile.page) || `https://fr.wikipedia.org/wiki/${t}`,
-      galerie,
+      image: (resume && resume.originalimage && resume.originalimage.width <= 1600 && resume.originalimage.source) || (resume && resume.thumbnail && resume.thumbnail.source) || "",
+      url: (resume && resume.content_urls && resume.content_urls.mobile && resume.content_urls.mobile.page) || `https://fr.wikipedia.org/wiki/${t}`,
+      galerie, parties, liens, musees, articles,
     }
   } catch (e) {
     console.log(`Wikipédia indisponible : ${e}`)
@@ -628,6 +842,13 @@ details.volet .contenu li + li { margin-top: 6px; }
 .lire strong { font-size: 16px; }
 .visuel img { display: block; width: 100%; height: auto; background: var(--piste); }
 .visuel p { margin-top: 6px; font-size: 12px; color: var(--doux); }
+.article h3 { margin: 18px 0 6px; font-size: 15px; letter-spacing: .01em; }
+.article h3:first-child { margin-top: 0; }
+.article p { margin: 0 0 10px; font-size: 15px; line-height: 1.62; }
+.article .source { font-size: 12px; color: var(--doux); margin-top: 14px; }
+.liens { display: flex; flex-direction: column; gap: 8px; }
+.voisins { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+.voisins a { display: inline-block; padding: 7px 12px; border: 1px solid var(--piste); border-radius: 999px; font-size: 13px; text-decoration: none; color: inherit; }
 .galerie { display: flex; gap: 10px; overflow-x: auto; margin: 0 -20px; padding: 0 20px; scroll-snap-type: x mandatory; }
 .galerie:empty { display: none; }
 .galerie figure { flex: none; width: 72%; margin: 0; scroll-snap-align: start; }
@@ -1239,6 +1460,24 @@ const SCRIPT_PAGE = String.raw`
       return '<a class="ecoute" href="' + esc(c.url) + '"><span class="ecoute-jouer">' + I.jouer + '</span><span><small>' + esc([c.emission, c.chaine].filter(Boolean).join(' · ')) + '</small><strong>' + esc(c.titre) + '</strong></span></a>';
     }).join(''));
   }
+  function blocVoir(e) {
+    if (!e.voir || !e.voir.length) return '';
+    return bloc('À voir', e.voir.map(function (c) {
+      var sur = [c.type === 'biopic' ? 'Biopic' : 'Documentaire', c.realisateur, c.annee, c.ou].filter(Boolean).join(' · ');
+      return lien(c.url, sur, c.titre);
+    }).join(''));
+  }
+  function blocLivres(e) {
+    if (!e.lire || !e.lire.length) return '';
+    return bloc('À lire', e.lire.map(function (c) {
+      var sur = [c.auteur, c.editeur, c.annee].filter(Boolean).join(' · ');
+      return lien(c.url, sur, c.titre);
+    }).join(''));
+  }
+  function paragraphes(texte) {
+    return String(texte).split(/\n+/).filter(function (p) { return p.trim(); })
+      .map(function (p) { return '<p>' + esc(p.trim()) + '</p>'; }).join('');
+  }
   function zoneWiki(t, k, partie, classe) { return '<div class="' + (classe || '') + '" data-wiki="' + t + '|' + k + '" data-part="' + partie + '"></div>'; }
   function corpsMot(e, k) {
     var lemme = e.lemme || String(e.mot).toLowerCase();
@@ -1258,9 +1497,14 @@ const SCRIPT_PAGE = String.raw`
       '<p class="lead">' + esc(e.contexte) + '</p>' +
       (e.recit ? '<p class="texte">' + esc(e.recit) + '</p>' : '') +
       zoneWiki('date', k, 'image', 'visuel') +
+      zoneWiki('date', k, 'galerie', 'galerie') +
       blocEcoute(e) +
-      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">À lire</p>' + zoneWiki('date', k, 'lire') +
-        volet('Le résumé de Wikipédia', zoneWiki('date', k, 'extrait')) + '</div>';
+      blocVoir(e) +
+      blocLivres(e) +
+      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">Sources</p>' + zoneWiki('date', k, 'lire') +
+        zoneWiki('date', k, 'liens', 'liens') +
+        volet('L\u2019article de Wikipédia', zoneWiki('date', k, 'article', 'article')) +
+        volet('Pour aller plus loin', zoneWiki('date', k, 'voisins', 'voisins')) + '</div>';
   }
   function corpsArtiste(e, k) {
     var meta = [e.discipline, e.pays, e.epoque].filter(Boolean).join(' · ');
@@ -1271,10 +1515,14 @@ const SCRIPT_PAGE = String.raw`
       (e.oeuvre ? bloc('Pour commencer', '<p class="texte" style="font-weight:600">' + esc(e.oeuvre) + '</p>') : '') +
       (e.bio ? bloc('Sa vie', '<p class="texte">' + esc(e.bio) + '</p>') : '') +
       blocEcoute(e) +
-      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">À lire</p>' + zoneWiki('artiste', k, 'lire') +
+      blocVoir(e) +
+      blocLivres(e) +
+      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">Sources</p>' + zoneWiki('artiste', k, 'lire') +
+        zoneWiki('artiste', k, 'musees', 'liens') +
         volet('Œuvres clés', liste(e.oeuvres_cles || (e.oeuvre ? [e.oeuvre] : []))) +
         (mv.nom ? volet('Le courant : ' + mv.nom, '<p>' + esc(mv.texte) + '</p>') : '') +
-        volet('Le résumé de Wikipédia', zoneWiki('artiste', k, 'extrait')) + '</div>';
+        volet('L\u2019article de Wikipédia', zoneWiki('artiste', k, 'article', 'article')) +
+        volet('Pour aller plus loin', zoneWiki('artiste', k, 'voisins', 'voisins')) + '</div>';
   }
   function heroFiche(t, sur, titreHTML, fav, avecGarder) {
     return '<header class="hero h-' + t + '"><div class="hero-coin" style="background:' + CORNE[t] + '" aria-hidden="true"></div>' +
@@ -1376,7 +1624,7 @@ const SCRIPT_PAGE = String.raw`
     if (!e) return;
     demandes[c] = true;
     setTimeout(function () { if (!wiki[c]) { wiki[c] = { vide: true }; remplir(); } }, 15000);
-    pont('wiki', { cle: c, items: [{ id: t, q: t === 'date' ? (e.wikipedia || e.evenement) : (e.wikipedia || e.nom), galerie: t === 'artiste' }] });
+    pont('wiki', { cle: c, items: [{ id: t, q: t === 'date' ? (e.wikipedia || e.evenement) : (e.wikipedia || e.nom), galerie: true, complet: true }] });
   }
   window.recevoirWiki = function (r) {
     var res = r.resultats || {};
@@ -1387,7 +1635,7 @@ const SCRIPT_PAGE = String.raw`
     var zones = document.querySelectorAll('[data-wiki]');
     for (var i = 0; i < zones.length; i++) {
       var z = zones[i], w = wiki[z.getAttribute('data-wiki')], partie = z.getAttribute('data-part');
-      if (!w) { if (partie === 'extrait' || partie === 'lire') z.innerHTML = '<p class="attente">Chargement…</p>'; continue; }
+      if (!w) { if (partie === 'article' || partie === 'lire') z.innerHTML = '<p class="attente">Chargement…</p>'; continue; }
       if (partie === 'image') {
         z.innerHTML = w.image ? '<img src="' + esc(w.image) + '" alt=""><p>Image libre de droits · Wikipédia</p>' : '';
       } else if (partie === 'galerie') {
@@ -1396,10 +1644,25 @@ const SCRIPT_PAGE = String.raw`
         }).join('') : '';
       } else if (partie === 'lire') {
         z.innerHTML = w.url ? lien(w.url, 'Wikipédia', w.titre) : '<p class="attente">Wikipédia n’est pas joignable pour le moment.</p>';
-      } else {
-        z.innerHTML = w.extrait
-          ? '<p>' + esc(w.extrait) + '</p><p class="source">Source : Wikipédia, article « ' + esc(w.titre) + ' »</p>'
-          : '<p class="attente">Le résumé n’est pas disponible pour le moment. Vérifiez la connexion, puis rouvrez la fiche.</p>';
+      } else if (partie === 'liens' || partie === 'musees') {
+        var src = (partie === 'musees' ? (w.musees || []).concat(w.liens || []) : (w.liens || []));
+        z.innerHTML = src.slice(0, 5).map(function (l) { return lien(l.url, l.source, 'Consulter la page'); }).join('');
+      } else if (partie === 'voisins') {
+        z.innerHTML = w.articles && w.articles.length
+          ? w.articles.map(function (a) { return '<a href="' + esc(a.url) + '">' + esc(a.titre) + '</a>'; }).join('')
+          : '';
+      } else if (partie === 'article') {
+        if (!w.extrait && !(w.parties || []).length) {
+          z.innerHTML = '<p class="attente">L’article n’est pas disponible pour le moment. Vérifiez la connexion, puis rouvrez la fiche.</p>';
+        } else {
+          var html = '<h3>' + esc(w.titre) + '</h3>';
+          if (w.extrait) html += paragraphes(w.extrait);
+          (w.parties || []).forEach(function (s) {
+            html += '<h3>' + esc(s.titre) + '</h3>' + paragraphes(s.texte);
+          });
+          html += '<p class="source">Source : Wikipédia, article « ' + esc(w.titre) + ' », sous licence CC BY-SA.</p>';
+          z.innerHTML = html;
+        }
       }
     }
   }
@@ -1467,6 +1730,7 @@ const SCRIPT_PAGE = String.raw`
   });
 
   // Un tap sur le widget ouvre la fiche qu'il affiche ; sinon, l'écran Aujourd'hui
+  if (D.onglet) etat.onglet = D.onglet;
   if (D.ouvrir && entreeDe(D.ouvrir.type, D.ouvrir.cle)) ouvrir(D.ouvrir.type, D.ouvrir.cle); else rendre();
 })();
 `
@@ -1499,6 +1763,7 @@ if (config.runsInWidget) {
   const h = lireHistorique()
   noter(h, moment.jour, moment.type, entree)
   ecrireHistorique(h)
+  await programmerRappelQuiz(h, maintenant)
 
   let w
   switch (config.widgetFamily) {
@@ -1532,6 +1797,7 @@ if (config.runsInWidget) {
   if (!h.debut) h.debut = cleAujourdhui
   attribuerHistoires(h, histoires)
   ecrireHistorique(h)
+  await programmerRappelQuiz(h, maintenant)
 
   // Chaque jour depuis la première utilisation, jusqu'à aujourd'hui inclus
   const jours = {}
@@ -1563,6 +1829,10 @@ if (config.runsInWidget) {
     }
   }
 
+  // Ouverture depuis le rappel : directement sur le quiz
+  const avis = args.notification
+  const ongletInitial = avis && avis.userInfo && avis.userInfo.ouvrir === "quiz" ? "quiz" : null
+
   // Ouverture depuis le widget : la fiche qu'il affichait
   const demande = args.queryParameters || {}
   let ouvrir = null
@@ -1575,6 +1845,7 @@ if (config.runsInWidget) {
     aujourdhui: cleAujourdhui,
     debut: h.debut,
     ouvrir,
+    onglet: ongletInitial,
     jours,
     listes,
     niveaux: NIVEAUX,
@@ -1603,7 +1874,7 @@ if (config.runsInWidget) {
       const demande = JSON.parse(decodeURIComponent(url.slice(url.indexOf("?") + 1)))
       if (action === "wiki") {
         const resultats = {}
-        await Promise.all(demande.items.map(async it => { resultats[it.id] = await wikipedia(it.q, it.galerie) }))
+        await Promise.all(demande.items.map(async it => { resultats[it.id] = await wikipedia(it.q, { galerie: it.galerie, complet: it.complet }) }))
         await vue.evaluateJavaScript(`window.recevoirWiki(${JSON.stringify({ cle: demande.cle, resultats })})`, false)
       } else if (action === "lire") {
         const hh = lireHistorique()
