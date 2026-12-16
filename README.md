@@ -57,7 +57,9 @@ Comptez cinq minutes.
 
 Les mots, les dates et les artistes se trouvent dans les fichiers `mots.json`, `dates.json` et `artistes.json`, les folles histoires dans `histoires.json`. Le script les télécharge depuis ce dépôt : chaque correction ou ajout arrive automatiquement chez tout le monde, sans réinstallation. Seule une nouvelle version du script demande de le recopier.
 
-Tous les utilisateurs voient le même contenu le même jour. Aujourd'hui : <!--compteurs-->368 mots, 30 dates, 30 artistes et 50 folles histoires, soit 30 jours sans répétition.<!--/compteurs-->
+Tous les utilisateurs voient le même contenu le même jour. Aujourd'hui : <!--compteurs-->368 mots, 371 dates, 365 artistes et 150 folles histoires, soit 365 jours sans répétition.<!--/compteurs-->
+
+Les 366 jours du calendrier sont couverts par une date : le 14 juillet donne la prise de la Bastille, le 11 novembre l'armistice, le 29 février l'éclipse de Christophe Colomb. Les mots et les artistes défilent sur un an sans jamais se répéter, dans un ordre qui change à chaque tour.
 
 Une entrée peut porter un champ `jour` au format `MM-JJ`. Elle est alors réservée à cette date du calendrier : le 14 juillet pour la prise de la Bastille, le 20 juillet pour les premiers pas sur la Lune, l'anniversaire d'un artiste. Quand plusieurs entrées visent le même jour, elles alternent d'une année sur l'autre. Les entrées sans champ `jour` défilent librement, dans un ordre qui parcourt tout le fichier sans répétition et qui change à chaque tour.
 
@@ -71,11 +73,12 @@ Les dates et les définitions sont relues, mais une erreur reste toujours possib
 
 ## Vérifier et publier
 
-`verifier.js` contrôle les fichiers de contenu : champs obligatoires, doublons, format du champ `jour`, couverture du calendrier, liens de recherche interdits. Avec `--liens`, il teste aussi chaque adresse.
+`verifier.js` contrôle les fichiers de contenu : champs obligatoires, doublons, format du champ `jour`, couverture du calendrier, liens de recherche interdits. Avec `--liens`, il teste chaque adresse. Avec `--wikipedia`, il vérifie pour chaque date et chaque artiste que l'article existe et que l'année annoncée figure bien dans son introduction.
 
 ```
 node verifier.js
 node verifier.js --liens
+node verifier.js --wikipedia
 ```
 
 `publier.sh` enchaîne la vérification de la syntaxe du script, celle du contenu, la mise à jour des compteurs du README, puis la publication sur GitHub après confirmation. Rien n'est envoyé si une vérification échoue.

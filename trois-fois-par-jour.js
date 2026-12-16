@@ -842,6 +842,7 @@ details.volet .contenu li + li { margin-top: 6px; }
 .lire strong { font-size: 16px; }
 .visuel img { display: block; width: 100%; height: auto; background: var(--piste); }
 .visuel p { margin-top: 6px; font-size: 12px; color: var(--doux); }
+.lire.sans-lien { cursor: default; }
 .article h3 { margin: 18px 0 6px; font-size: 15px; letter-spacing: .01em; }
 .article h3:first-child { margin-top: 0; }
 .article p { margin: 0 0 10px; font-size: 15px; line-height: 1.62; }
@@ -1453,7 +1454,12 @@ const SCRIPT_PAGE = String.raw`
     return '<details class="volet"><summary>' + esc(titre) + I.plus + '</summary><div class="contenu">' + contenu + '</div></details>';
   }
   function liste(items) { return items && items.length ? '<ul>' + items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>' : ''; }
-  function lien(url, sur, titre) { return '<a class="lire" href="' + esc(url) + '"><span><small>' + esc(sur) + '</small><strong>' + esc(titre) + '</strong></span>' + I.sortie + '</a>'; }
+  // Sans adresse, on affiche la référence sans lien plutôt qu'un lien mort.
+  function lien(url, sur, titre) {
+    var dedans = '<span><small>' + esc(sur) + '</small><strong>' + esc(titre) + '</strong></span>';
+    if (!url) return '<div class="lire sans-lien">' + dedans + '</div>';
+    return '<a class="lire" href="' + esc(url) + '">' + dedans + I.sortie + '</a>';
+  }
   function blocEcoute(e) {
     if (!e.ecouter || !e.ecouter.length) return '';
     return bloc('À écouter', e.ecouter.map(function (c) {

@@ -760,6 +760,1506 @@
     "titre": "Illusion de verre",
     "url": "https://fr.wikipedia.org/wiki/Illusion_de_verre"
    }
+  },
+  {
+   "id": "melasse",
+   "categorie": "Lieux",
+   "titre": "Le déluge de mélasse",
+   "accroche": "Une vague de sirop de huit mètres dévale une rue de Boston à cinquante kilomètres par heure.",
+   "recit": "Le 15 janvier 1919, dans le quartier de North End, un réservoir de quatorze mille mètres cubes de mélasse cède d'un coup. Le liquide, destiné à la fabrication d'alcool industriel, se répand en une vague qui soulève des wagons, arrache un tronçon de voie ferrée surélevée et emporte des maisons. Vingt et une personnes meurent, cent cinquante sont blessées. Le procès qui suit, l'un des plus longs de l'histoire du Massachusetts, établit que le réservoir avait été construit trop vite, sans test d'étanchéité, et qu'on avait peint ses parois en brun pour masquer les fuites. Il déboucha sur une réforme durable des règles de construction. Les habitants ont longtemps affirmé que les étés chauds sentaient encore le sucre.",
+   "annee": "1919",
+   "lieu": "Boston, États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Catastrophe parfaitement documentée ; seule l'odeur persistante relève du souvenir collectif.",
+   "article": {
+    "titre": "Inondation de mélasse de Boston",
+    "url": "https://fr.wikipedia.org/wiki/Inondation_de_m%C3%A9lasse_de_Boston"
+   }
+  },
+  {
+   "id": "treve-noel",
+   "categorie": "Guerres",
+   "titre": "Le Noël des tranchées",
+   "accroche": "En 1914, des milliers de soldats sortent des tranchées pour se serrer la main.",
+   "recit": "Dans la nuit du 24 décembre 1914, sur plusieurs secteurs du front occidental, des soldats allemands allument des bougies et chantent. Des Britanniques répondent. Au matin, des hommes sortent sans armes dans le no man's land, échangent cigarettes, boutons d'uniforme et chocolat, et enterrent ensemble leurs morts. Des parties de football improvisées sont attestées par plusieurs lettres, sans qu'on puisse en reconstituer les scores malgré la légende. La fraternisation touche peut-être cent mille hommes. Les états-majors réagissent vite : dès l'année suivante, des bombardements sont programmés le soir de Noël pour empêcher toute répétition. Elle ne se reproduira jamais à cette échelle.",
+   "annee": "1914",
+   "lieu": "Front de l'Ouest",
+   "statut": "embelli",
+   "statut_texte": "La trêve est avérée ; les matchs de football ont eu lieu mais les scores précis qu'on cite sont inventés.",
+   "article": {
+    "titre": "Trêve de Noël",
+    "url": "https://fr.wikipedia.org/wiki/Tr%C3%AAve_de_No%C3%ABl"
+   }
+  },
+  {
+   "id": "emeu",
+   "categorie": "Guerres",
+   "titre": "La guerre perdue contre les émeus",
+   "accroche": "L'armée australienne déclare la guerre à vingt mille oiseaux coureurs. Elle perd.",
+   "recit": "En 1932, des dizaines de milliers d'émeus ravagent les cultures de blé de l'ouest australien. Les fermiers, anciens combattants installés là après la guerre, demandent de l'aide. Le gouvernement envoie trois soldats, deux mitrailleuses Lewis et dix mille cartouches. Les émeus se révèlent remarquablement difficiles à atteindre : ils se dispersent en petits groupes, courent à cinquante kilomètres par heure et encaissent plusieurs balles. Après une semaine, le bilan officiel est d'une cinquantaine d'oiseaux pour deux mille cinq cents cartouches. L'opération est suspendue, reprise, puis abandonnée. Le commandant déclara qu'avec la capacité de ces oiseaux à encaisser, ils affronteraient n'importe quelle armée du monde.",
+   "annee": "1932",
+   "lieu": "Australie-Occidentale",
+   "statut": "vrai",
+   "statut_texte": "Opération militaire réelle, documentée par les rapports du ministère australien de la Défense.",
+   "article": {
+    "titre": "Grande guerre de l'Émeu",
+    "url": "https://fr.wikipedia.org/wiki/Grande_guerre_de_l%27%C3%89meu"
+   }
+  },
+  {
+   "id": "eilean-mor",
+   "categorie": "Lieux",
+   "titre": "Les trois gardiens disparus",
+   "accroche": "Un phare des Hébrides retrouvé vide, la table mise, deux cirés manquants.",
+   "recit": "Le 26 décembre 1900, un bateau de ravitaillement aborde l'île déserte d'Eilean Mor, dans les Hébrides extérieures. Le phare est intact mais les trois gardiens ont disparu. Le registre s'arrête au 15 décembre. Deux cirés manquent au portemanteau, le troisième est resté. Une horloge est arrêtée. L'enquête officielle conclut qu'une vague exceptionnelle les a emportés alors qu'ils tentaient de sécuriser du matériel sur la plateforme ouest, ravagée par la tempête. Une légende tenace, née d'un poème de 1912, a ajouté un repas interrompu et une chaise renversée qui ne figurent dans aucun document d'époque.",
+   "annee": "1900",
+   "lieu": "Eilean Mor, Écosse",
+   "statut": "mythe",
+   "statut_texte": "La disparition est réelle ; le repas intact et les détails énigmatiques viennent d'un poème écrit douze ans plus tard.",
+   "article": {
+    "titre": "Phare d'Eilean Mor",
+    "url": "https://fr.wikipedia.org/wiki/Eilean_M%C3%B2r"
+   }
+  },
+  {
+   "id": "mike-poulet",
+   "categorie": "Animaux",
+   "titre": "Le poulet qui vécut sans tête",
+   "accroche": "Décapité en 1945, il a survécu dix-huit mois et fait le tour des États-Unis.",
+   "recit": "Un fermier du Colorado abat un jeune coq pour le dîner. La hache manque une partie du tronc cérébral et laisse une oreille et l'essentiel du bulbe rachidien intacts. L'animal se relève, tente de picorer et de lisser des plumes absentes. Le fermier décide de le nourrir à la pipette, directement dans l'œsophage. Mike survit dix-huit mois, pèse jusqu'à trois kilos et part en tournée, exposé dans les foires contre vingt-cinq cents la visite. Des chercheurs de l'université de l'Utah l'examinent et confirment le mécanisme. Il meurt étouffé dans une chambre de motel. La ville de Fruita lui consacre un festival annuel depuis 1999.",
+   "annee": "1945",
+   "lieu": "Fruita, Colorado",
+   "statut": "vrai",
+   "statut_texte": "Cas authentifié par l'université de l'Utah, qui a examiné l'animal de son vivant.",
+   "article": {
+    "titre": "Mike (poulet)",
+    "url": "https://fr.wikipedia.org/wiki/Mike_le_poulet_sans_t%C3%AAte"
+   }
+  },
+  {
+   "id": "danse-1518",
+   "categorie": "Histoire",
+   "titre": "L'épidémie de danse",
+   "accroche": "À Strasbourg, des centaines de personnes dansent sans pouvoir s'arrêter pendant des semaines.",
+   "recit": "En juillet 1518, une femme nommée Troffea se met à danser dans une rue de Strasbourg. En une semaine, trente-quatre personnes l'ont rejointe ; en un mois, elles sont plusieurs centaines. Les autorités, suivant l'avis des médecins qui diagnostiquent un sang trop chaud, décident que la guérison passe par davantage de danse : elles dégagent des halles, engagent des musiciens et paient des danseurs professionnels pour accompagner les malades. Plusieurs personnes meurent d'épuisement. L'épisode, attesté par des archives municipales, des chroniques et des ordonnances, reste inexpliqué. Les hypothèses vont de l'intoxication par l'ergot de seigle à un phénomène de transe collective lié à la famine et à l'angoisse.",
+   "annee": "1518",
+   "lieu": "Strasbourg",
+   "statut": "vrai",
+   "statut_texte": "Faits attestés par les archives de la ville ; seule la cause reste débattue.",
+   "article": {
+    "titre": "Épidémie dansante de 1518",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89pid%C3%A9mie_dansante_de_1518"
+   }
+  },
+  {
+   "id": "piltdown",
+   "categorie": "Canulars",
+   "titre": "Le crâne qui n'existait pas",
+   "accroche": "Pendant quarante ans, le chaînon manquant anglais était un bricolage à la lime.",
+   "recit": "En 1912, un avocat et collectionneur annonce la découverte dans une carrière du Sussex d'un crâne humain associé à une mâchoire simiesque : l'homme de Piltdown, chaînon manquant tant cherché, et anglais de surcroît. La communauté scientifique britannique y adhère massivement, en partie par fierté nationale. Les découvertes africaines des décennies suivantes ne cadrent pas avec lui, mais c'est l'Afrique qu'on juge suspecte. En 1953, la datation au fluor révèle la supercherie : un crâne humain médiéval, une mâchoire d'orang-outan, des dents limées et l'ensemble teinté au bichromate. L'auteur du faux n'a jamais été identifié avec certitude.",
+   "annee": "1912",
+   "lieu": "Sussex, Angleterre",
+   "statut": "vrai",
+   "statut_texte": "Faux avéré, démontré en 1953 ; l'identité du faussaire reste inconnue.",
+   "article": {
+    "titre": "Homme de Piltdown",
+    "url": "https://fr.wikipedia.org/wiki/Homme_de_Piltdown"
+   }
+  },
+  {
+   "id": "guerre-cochon",
+   "categorie": "Guerres",
+   "titre": "La guerre du cochon",
+   "accroche": "Un porc mangeant des pommes de terre manque de déclencher un conflit anglo-américain.",
+   "recit": "En 1859, sur l'île de San Juan, dont la souveraineté est disputée entre les États-Unis et la Grande-Bretagne, un fermier américain abat un cochon britannique venu fouiller son potager. Le propriétaire réclame cent dollars, l'Américain en propose dix. L'affaire remonte aux autorités. Les États-Unis envoient soixante-six soldats, Londres répond par trois navires de guerre. En quelques semaines, cinq cents Américains et deux mille deux cents Britanniques se font face. Aucun coup de feu n'est tiré, les officiers des deux camps refusant d'engager une guerre pour un porc. L'occupation conjointe durera douze ans, avant un arbitrage de l'empereur d'Allemagne. Le cochon reste la seule victime.",
+   "annee": "1859",
+   "lieu": "Île San Juan, Amérique du Nord",
+   "statut": "vrai",
+   "statut_texte": "Crise diplomatique réelle, réglée par arbitrage international en 1872.",
+   "article": {
+    "titre": "Guerre du Cochon",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_du_Cochon"
+   }
+  },
+  {
+   "id": "loch-ness",
+   "categorie": "Canulars",
+   "titre": "La photo du chirurgien",
+   "accroche": "L'image la plus célèbre du monstre du Loch Ness était un sous-marin jouet.",
+   "recit": "En 1934, le Daily Mail publie une photographie montrant un long cou émergeant des eaux du Loch Ness, attribuée à un gynécologue londonien respectable, ce qui lui vaut sa crédibilité. Elle devient pendant soixante ans la preuve centrale de l'existence du monstre. En 1994, le beau-fils de l'un des participants révèle le montage : un sous-marin jouet de vingt-cinq centimètres surmonté d'une tête en mastic. L'opération avait été organisée par un chasseur de gros gibier humilié par le même journal après qu'on eut prouvé que des empreintes qu'il avait relevées provenaient d'un porte-parapluie en pied d'hippopotame.",
+   "annee": "1934",
+   "lieu": "Loch Ness, Écosse",
+   "statut": "vrai",
+   "statut_texte": "Canular reconnu en 1994 par l'un des derniers participants encore vivants.",
+   "article": {
+    "titre": "Monstre du Loch Ness",
+    "url": "https://fr.wikipedia.org/wiki/Monstre_du_loch_Ness"
+   }
+  },
+  {
+   "id": "agatha-disparue",
+   "categorie": "Personnages",
+   "titre": "Les onze jours d'Agatha Christie",
+   "accroche": "La reine du roman policier disparaît et provoque la plus grande battue d'Angleterre.",
+   "recit": "Le 3 décembre 1926, Agatha Christie quitte sa maison après que son mari lui a annoncé vouloir divorcer. Sa voiture est retrouvée le lendemain, abandonnée près d'une carrière, avec son permis et des vêtements. Mille policiers, quinze mille volontaires et des avions fouillent la campagne. Arthur Conan Doyle consulte un médium avec un de ses gants. Onze jours plus tard, elle est reconnue dans un hôtel thermal du Yorkshire, où elle séjournait sous le nom de famille de la maîtresse de son mari. Elle n'a jamais donné d'explication, et son autobiographie passe l'épisode sous silence. Les médecins conclurent à une amnésie, diagnostic que beaucoup ont contesté.",
+   "annee": "1926",
+   "lieu": "Harrogate, Angleterre",
+   "statut": "dispute",
+   "statut_texte": "La disparition est documentée ; les raisons restent inconnues, l'intéressée n'en ayant jamais parlé.",
+   "article": {
+    "titre": "Agatha Christie",
+    "url": "https://fr.wikipedia.org/wiki/Agatha_Christie"
+   }
+  },
+  {
+   "id": "onoda",
+   "categorie": "Guerres",
+   "titre": "Le soldat qui s'est rendu en 1974",
+   "accroche": "Un lieutenant japonais a continué la Seconde Guerre mondiale pendant vingt-neuf ans.",
+   "recit": "Envoyé en 1944 sur l'île philippine de Lubang avec l'ordre de ne jamais se rendre, Hiroo Onoda refuse de croire à la capitulation du Japon. Il tient la jungle avec trois compagnons, considérant les tracts largués et les appels de haut-parleurs comme de la propagande ennemie. Ses camarades meurent ou se rendent l'un après l'autre. En 1974, un jeune voyageur japonais le retrouve et obtient de lui qu'il n'accepte d'ordre que de son supérieur direct. Le gouvernement retrouve l'ancien major, devenu libraire, qui se rend sur place en uniforme pour le relever de sa mission. Onoda remet son sabre au président philippin, qui le gracie.",
+   "annee": "1974",
+   "lieu": "Lubang, Philippines",
+   "statut": "vrai",
+   "statut_texte": "Reddition publique filmée et abondamment documentée en mars 1974.",
+   "article": {
+    "titre": "Hiroo Onoda",
+    "url": "https://fr.wikipedia.org/wiki/Hiroo_Onoda"
+   }
+  },
+  {
+   "id": "yamaguchi",
+   "categorie": "Personnages",
+   "titre": "Survivant de deux bombes atomiques",
+   "accroche": "Il était à Hiroshima le 6 août et à Nagasaki le 9. Il a vécu jusqu'à quatre-vingt-treize ans.",
+   "recit": "Tsutomu Yamaguchi, ingénieur naval de vingt-neuf ans, termine un déplacement de trois mois à Hiroshima le 6 août 1945. À trois kilomètres de l'hypocentre, il est brûlé au haut du corps et perd temporairement l'audition d'une oreille. Il passe la nuit dans un abri et rentre le lendemain chez lui, à Nagasaki. Le 9 août, il explique à son supérieur incrédule qu'une seule bombe peut détruire une ville entière lorsque la seconde explose, à trois kilomètres également. Il survit encore. Il n'est reconnu officiellement comme double survivant qu'en 2009, un an avant sa mort, et consacre ses dernières années à témoigner contre l'arme nucléaire.",
+   "annee": "1945",
+   "lieu": "Hiroshima et Nagasaki, Japon",
+   "statut": "vrai",
+   "statut_texte": "Statut de double irradié reconnu officiellement par le gouvernement japonais en 2009.",
+   "article": {
+    "titre": "Tsutomu Yamaguchi",
+    "url": "https://fr.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+   }
+  },
+  {
+   "id": "faux-paris",
+   "categorie": "Guerres",
+   "titre": "Le faux Paris",
+   "accroche": "En 1918, la France construit une copie de Paris en bois pour tromper les bombardiers.",
+   "recit": "Après les premiers raids de Gothas sur la capitale, l'armée française lance un projet de leurre grandeur nature au nord de Paris, près de Maisons-Laffitte. Un décorateur de théâtre dirige les travaux : fausses gares éclairées, usines en toile peinte, tronçons des Champs-Élysées et de l'Opéra reconstitués en bois, avec un système d'éclairage imitant les lumières mal masquées d'une ville. Des trains factices devaient circuler sur de vraies voies. Le chantier n'est jamais achevé : l'armistice arrive avant, et les installations sont démontées. Les plans et quelques photographies aériennes, publiés en 1920, sont tout ce qui en reste.",
+   "annee": "1918",
+   "lieu": "Région parisienne",
+   "statut": "vrai",
+   "statut_texte": "Projet réel, partiellement construit, documenté par des plans et des photographies d'époque.",
+   "article": {
+    "titre": "Faux Paris",
+    "url": "https://fr.wikipedia.org/wiki/Faux_Paris"
+   }
+  },
+  {
+   "id": "balto",
+   "categorie": "Animaux",
+   "titre": "La course au sérum",
+   "accroche": "Vingt attelages de chiens traversent l'Alaska en plein blizzard pour sauver une ville.",
+   "recit": "En janvier 1925, une épidémie de diphtérie menace Nome, petite ville d'Alaska isolée par les glaces. Le sérum se trouve à mille vingt-cinq kilomètres, et aucun avion ne peut voler par moins cinquante degrés. On organise un relais d'attelages : cent cinquante chiens et vingt musheurs se passent le colis, enveloppé de fourrure, en cinq jours et demi au lieu des vingt-cinq habituels. Balto, chien de tête de la dernière étape, devient la vedette et obtient une statue à Central Park. Le plus long et le plus dangereux tronçon avait en réalité été parcouru par l'attelage de Togo, un husky de douze ans, dont la postérité fut plus lente.",
+   "annee": "1925",
+   "lieu": "Alaska, États-Unis",
+   "statut": "embelli",
+   "statut_texte": "Course authentique ; la gloire attribuée à Balto revient pour l'essentiel à Togo et à son musher.",
+   "article": {
+    "titre": "Course au sérum de 1925 à Nome",
+    "url": "https://fr.wikipedia.org/wiki/Course_au_s%C3%A9rum_de_1925_%C3%A0_Nome"
+   }
+  },
+  {
+   "id": "tulipes",
+   "categorie": "Histoire",
+   "titre": "La folie des tulipes",
+   "accroche": "Aux Pays-Bas, un seul bulbe a valu le prix d'une maison sur un canal d'Amsterdam.",
+   "recit": "Entre 1634 et 1637, les bulbes de tulipes rares, notamment les variétés panachées par un virus, deviennent l'objet d'une spéculation effrénée aux Provinces-Unies. On négocie des contrats à terme sur des bulbes encore en terre, dans les tavernes, entre gens qui n'ont jamais vu une fleur. Les prix du Semper Augustus atteignent plusieurs milliers de florins, soit des années de salaire d'artisan. En février 1637, une vente à Haarlem ne trouve pas preneur et les prix s'effondrent en quelques jours. Les historiens actuels nuancent l'ampleur du krach, longtemps exagérée par un pamphlet moralisateur de l'époque : l'économie néerlandaise n'en a pas été ébranlée.",
+   "annee": "1637",
+   "lieu": "Provinces-Unies",
+   "statut": "embelli",
+   "statut_texte": "La spéculation a bien eu lieu ; l'effondrement général de l'économie est une exagération de pamphlets contemporains.",
+   "article": {
+    "titre": "Tulipomanie",
+    "url": "https://fr.wikipedia.org/wiki/Tulipomanie"
+   }
+  },
+  {
+   "id": "dreadnought",
+   "categorie": "Canulars",
+   "titre": "Le canular du Dreadnought",
+   "accroche": "Virginia Woolf, grimée en prince abyssin, visite le navire amiral britannique.",
+   "recit": "Le 7 février 1910, un télégramme annonce à la Royal Navy la visite imminente d'une délégation éthiopienne. Six personnes débarquent, le visage noirci au maquillage de théâtre, enturbannées, parlant un charabia mêlant latin de cuisine et grec approximatif. Parmi elles, Virginia Stephen, future Virginia Woolf, âgée de vingt-huit ans. L'équipage du Dreadnought leur fait les honneurs du cuirassé le plus moderne du monde pendant quarante minutes. Le canular, révélé par la presse, humilie la marine et déclenche des questions au Parlement. Aucune poursuite n'aboutit : les farceurs n'avaient enfreint aucune loi. Un officier alla toutefois administrer quelques coups de badine à l'un d'eux.",
+   "annee": "1910",
+   "lieu": "Weymouth, Angleterre",
+   "statut": "vrai",
+   "statut_texte": "Canular authentifié, photographié, et reconnu par ses auteurs.",
+   "article": {
+    "titre": "Canular du Dreadnought",
+    "url": "https://fr.wikipedia.org/wiki/Canular_du_Dreadnought"
+   }
+  },
+  {
+   "id": "cottingley",
+   "categorie": "Canulars",
+   "titre": "Les fées de Cottingley",
+   "accroche": "Deux cousines photographient des fées. Conan Doyle y croit jusqu'à sa mort.",
+   "recit": "En 1917, deux cousines de seize et neuf ans empruntent l'appareil photo du père de l'une et rapportent des clichés où elles posent avec de petites fées ailées. La famille n'y croit guère, mais les images parviennent trois ans plus tard à Arthur Conan Doyle, spiritualiste convaincu, qui les publie dans le Strand Magazine comme preuve de l'existence du monde féerique. Le débat occupe la presse britannique pendant des années. En 1983, les deux femmes, alors âgées, reconnaissent avoir découpé les fées dans un livre pour enfants et les avoir fixées avec des épingles à chapeau. L'une d'elles a toutefois maintenu jusqu'au bout que la cinquième photographie était authentique.",
+   "annee": "1917",
+   "lieu": "Cottingley, Angleterre",
+   "statut": "vrai",
+   "statut_texte": "Supercherie reconnue par les intéressées en 1983, à l'exception d'une photographie que l'une d'elles n'a jamais désavouée.",
+   "article": {
+    "titre": "Fées de Cottingley",
+    "url": "https://fr.wikipedia.org/wiki/F%C3%A9es_de_Cottingley"
+   }
+  },
+  {
+   "id": "moon-hoax",
+   "categorie": "Canulars",
+   "titre": "Les hommes chauves-souris de la Lune",
+   "accroche": "En 1835, un journal new-yorkais décrit une civilisation lunaire. Les ventes explosent.",
+   "recit": "Le New York Sun publie en août 1835 une série de six articles censés reproduire les découvertes de l'astronome John Herschel depuis son observatoire du Cap. On y décrit des plages de sable, des bisons, des licornes bleues et des hommes ailés couverts de poils cuivrés, vivant dans des temples. Le tirage du journal passe de huit mille à près de vingt mille exemplaires, en faisant le quotidien le plus vendu au monde. Herschel, prévenu des mois plus tard, en rit d'abord puis s'agace des questions. Le journal n'a jamais publié de démenti formel. L'auteur présumé, un journaliste formé à Cambridge, voulait moquer la crédulité du public en matière de spéculations astronomiques.",
+   "annee": "1835",
+   "lieu": "New York, États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Canular de presse avéré, jamais formellement démenti par le journal qui l'a publié.",
+   "article": {
+    "titre": "Grand canular de la Lune",
+    "url": "https://fr.wikipedia.org/wiki/Grand_canular_de_la_Lune"
+   }
+  },
+  {
+   "id": "wow",
+   "categorie": "Lieux",
+   "titre": "Le signal Wow!",
+   "accroche": "Soixante-douze secondes d'un signal venu du Sagittaire, jamais réentendu.",
+   "recit": "Le 15 août 1977, le radiotélescope Big Ear de l'Ohio enregistre un signal radio d'une intensité trente fois supérieure au bruit de fond, parfaitement conforme à ce qu'on attendait d'une émission artificielle extraterrestre : bande étroite, fréquence proche de celle de l'hydrogène. L'astronome Jerry Ehman, dépouillant les listings quelques jours plus tard, entoure la séquence au stylo rouge et écrit dans la marge le mot qui a donné son nom à l'événement. Le signal n'a jamais été capté de nouveau, malgré des dizaines de tentatives. Les explications proposées vont du satellite à une comète, aucune ne faisant consensus. Le télescope a été démoli en 1998.",
+   "annee": "1977",
+   "lieu": "Ohio, États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Observation réelle et documentée ; son origine reste inexpliquée à ce jour.",
+   "article": {
+    "titre": "Signal Wow!",
+    "url": "https://fr.wikipedia.org/wiki/Signal_Wow!"
+   }
+  },
+  {
+   "id": "antikythera",
+   "categorie": "Histoire",
+   "titre": "L'ordinateur de l'Antiquité",
+   "accroche": "Repêchée en 1901, une masse de bronze corrodé s'est révélée être une machine astronomique.",
+   "recit": "Des pêcheurs d'éponges grecs découvrent une épave antique au large de l'île d'Anticythère et en remontent des statues, de la vaisselle et un bloc informe qui se fend en séchant, révélant des roues dentées. Il faudra un siècle, et finalement la tomographie à rayons X en 2005, pour comprendre le mécanisme : trente engrenages de bronze permettant de prédire les positions du Soleil et de la Lune, les éclipses et le cycle des jeux panhelléniques. Il date du IIe siècle avant notre ère. Aucun objet d'une complexité comparable n'apparaît ensuite en Europe avant les horloges astronomiques du XIVe siècle, soit quatorze siècles plus tard.",
+   "annee": "1901",
+   "lieu": "Anticythère, Grèce",
+   "statut": "vrai",
+   "statut_texte": "Objet conservé au musée national d'Athènes, analysé par imagerie depuis 2005.",
+   "article": {
+    "titre": "Machine d'Anticythère",
+    "url": "https://fr.wikipedia.org/wiki/Machine_d%27Anticyth%C3%A8re"
+   }
+  },
+  {
+   "id": "zanzibar",
+   "categorie": "Guerres",
+   "titre": "La guerre la plus courte du monde",
+   "accroche": "Trente-huit minutes de combat entre le Royaume-Uni et le sultanat de Zanzibar.",
+   "recit": "Le 25 août 1896, le sultan de Zanzibar meurt et un cousin s'installe au palais sans l'accord britannique, en violation d'un traité. Londres adresse un ultimatum expirant le 27 à neuf heures. À neuf heures deux, trois navires ouvrent le feu. Le palais de bois s'effondre, le yacht du sultan est coulé, et le drapeau est abattu à neuf heures quarante. On compte environ cinq cents morts et blessés côté zanzibarite et un marin britannique blessé. Le sultan évincé se réfugie au consulat allemand et s'échappe par la mer. Zanzibar devra en outre payer le coût des obus tirés contre lui.",
+   "annee": "1896",
+   "lieu": "Zanzibar",
+   "statut": "vrai",
+   "statut_texte": "Conflit le plus bref recensé, documenté par les rapports de la Royal Navy.",
+   "article": {
+    "titre": "Guerre anglo-zanzibarite",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_anglo-zanzibarite"
+   }
+  },
+  {
+   "id": "chien-errant",
+   "categorie": "Guerres",
+   "titre": "La guerre du chien errant",
+   "accroche": "Un soldat court après son chien et déclenche une invasion entre la Grèce et la Bulgarie.",
+   "recit": "En octobre 1925, à la frontière gréco-bulgare, une sentinelle grecque poursuit son chien qui a franchi la ligne et se fait abattre par un garde bulgare. L'incident dégénère : la Grèce envoie un ultimatum, puis une colonne militaire occupe plusieurs villages bulgares. Une cinquantaine de personnes meurent. La Société des Nations, saisie en urgence, obtient un cessez-le-feu en dix jours, impose le retrait grec et condamne Athènes à verser une indemnité. L'affaire est souvent citée comme l'un des rares succès de l'institution, et comme la preuve que la taille d'une cause ne dit rien de la gravité de ses conséquences.",
+   "annee": "1925",
+   "lieu": "Frontière gréco-bulgare",
+   "statut": "vrai",
+   "statut_texte": "Incident réel, arbitré par la Société des Nations ; l'épisode du chien figure dans les rapports d'enquête.",
+   "article": {
+    "titre": "Incident de Petrich",
+    "url": "https://fr.wikipedia.org/wiki/Incident_de_Petrich"
+   }
+  },
+  {
+   "id": "bourbaki",
+   "categorie": "Canulars",
+   "titre": "Le mathématicien qui n'existe pas",
+   "accroche": "Nicolas Bourbaki a publié des milliers de pages et demandé son adhésion à une société savante.",
+   "recit": "En 1935, un groupe de jeunes mathématiciens français décide de réécrire entièrement les fondements de la discipline et publie sous un nom collectif emprunté à un général du XIXe siècle. Nicolas Bourbaki reçoit une biographie, une nationalité poldève et une correspondance. Le groupe, dont les membres se renouvellent par cooptation et partent à cinquante ans, tient des congrès houleux où chaque ligne est discutée jusqu'à l'unanimité. L'American Mathematical Society ayant refusé l'adhésion individuelle de Bourbaki, l'un des membres répliqua par une lettre mettant en doute l'existence du secrétaire de la société. Le groupe publie encore aujourd'hui.",
+   "annee": "1935",
+   "lieu": "France",
+   "statut": "vrai",
+   "statut_texte": "Collectif réel et toujours actif ; la biographie de Bourbaki est entièrement fictive.",
+   "article": {
+    "titre": "Nicolas Bourbaki",
+    "url": "https://fr.wikipedia.org/wiki/Nicolas_Bourbaki"
+   }
+  },
+  {
+   "id": "ern-malley",
+   "categorie": "Canulars",
+   "titre": "Le poète inventé en une après-midi",
+   "accroche": "Deux soldats fabriquent un poète moderniste pour piéger une revue. Les poèmes sont devenus des classiques.",
+   "recit": "En 1943, deux jeunes poètes australiens conservateurs veulent démontrer que l'avant-garde publie n'importe quoi. En une après-midi, ils fabriquent dix-sept poèmes en recopiant au hasard des phrases d'un dictionnaire de citations, d'un manuel de drainage et d'un rapport sur les moustiques, et inventent Ern Malley, garagiste mort à vingt-cinq ans. La revue Angry Penguins publie un numéro spécial enthousiaste. La révélation du canular ridiculise le rédacteur en chef, qui est en outre poursuivi pour obscénité. Mais les poèmes ont survécu : des critiques les tiennent aujourd'hui pour les meilleurs textes jamais écrits par leurs auteurs.",
+   "annee": "1943",
+   "lieu": "Melbourne, Australie",
+   "statut": "vrai",
+   "statut_texte": "Canular littéraire avéré ; la valeur poétique des textes reste sérieusement débattue.",
+   "article": {
+    "titre": "Ern Malley",
+    "url": "https://fr.wikipedia.org/wiki/Ern_Malley"
+   }
+  },
+  {
+   "id": "vasa",
+   "categorie": "Lieux",
+   "titre": "Le navire qui coula à mille mètres",
+   "accroche": "Le plus beau vaisseau de Suède a sombré lors de son voyage inaugural, sous les yeux de la foule.",
+   "recit": "Le 10 août 1628, le Vasa quitte Stockholm pour sa première sortie. Après mille trois cents mètres, une rafale le couche sur le flanc ; l'eau entre par les sabords ouverts pour les salves d'honneur et il coule en quelques minutes, emportant une trentaine de personnes. L'enquête révèle qu'un test de stabilité mené avant le départ avait été interrompu par un amiral inquiet : trente hommes courant d'un bord à l'autre avaient failli le faire chavirer à quai. Personne ne fut condamné, le roi lui-même ayant validé les plans. Repêché intact en 1961 grâce à l'eau peu salée de la Baltique, le navire est aujourd'hui le musée le plus visité de Scandinavie.",
+   "annee": "1628",
+   "lieu": "Stockholm, Suède",
+   "statut": "vrai",
+   "statut_texte": "Naufrage et enquête documentés ; le navire est visible au musée Vasa de Stockholm.",
+   "article": {
+    "titre": "Vasa (navire)",
+    "url": "https://fr.wikipedia.org/wiki/Vasa_(navire)"
+   }
+  },
+  {
+   "id": "somerton",
+   "categorie": "Personnages",
+   "titre": "L'homme de Somerton",
+   "accroche": "Un inconnu retrouvé mort sur une plage, un vers persan cousu dans sa poche.",
+   "recit": "Le 1er décembre 1948, un homme est découvert mort sur une plage d'Adélaïde, en costume impeccable, sans papiers, toutes les étiquettes de ses vêtements découpées. L'autopsie ne trouve pas de cause claire. Des mois plus tard, on découvre dans une poche secrète un morceau de papier portant deux mots persans tirés d'un recueil de poèmes de Khayyam, signifiant terminé. L'exemplaire du livre est retrouvé dans une voiture voisine, avec un code de lettres jamais déchiffré. L'affaire a nourri soixante-dix ans d'hypothèses d'espionnage. En 2022, des analyses génétiques ont proposé une identification : un électricien de Melbourne, conclusion encore discutée.",
+   "annee": "1948",
+   "lieu": "Adélaïde, Australie",
+   "statut": "dispute",
+   "statut_texte": "Faits avérés ; l'identification proposée en 2022 n'est pas universellement acceptée.",
+   "article": {
+    "titre": "Affaire de Tamam Shud",
+    "url": "https://fr.wikipedia.org/wiki/Affaire_de_Tamam_Shud"
+   }
+  },
+  {
+   "id": "demara",
+   "categorie": "Personnages",
+   "titre": "Le grand imposteur",
+   "accroche": "Il fut chirurgien, prêtre, directeur de prison et professeur, sans aucun diplôme.",
+   "recit": "Ferdinand Waldo Demara n'a jamais terminé le lycée. Il emprunte des identités réelles, se procure des copies de diplômes et occupe ainsi, tour à tour, des postes de moine, de professeur de psychologie et de directeur adjoint d'une prison du Texas. Son épisode le plus célèbre se déroule en 1951 : engagé comme chirurgien sur un destroyer canadien pendant la guerre de Corée, il opère seize blessés graves à partir d'un manuel, après s'être enfermé pour le lire. Tous survivent. La publicité donnée à cet exploit le fait démasquer. Il finira aumônier d'hôpital en Californie, cette fois avec de vrais papiers.",
+   "annee": "1951",
+   "lieu": "Canada et États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Parcours documenté par la marine canadienne et par une biographie autorisée de 1959.",
+   "article": {
+    "titre": "Ferdinand Waldo Demara",
+    "url": "https://fr.wikipedia.org/wiki/Ferdinand_Waldo_Demara"
+   }
+  },
+  {
+   "id": "caraboo",
+   "categorie": "Personnages",
+   "titre": "La princesse Caraboo",
+   "accroche": "Une mendiante parlant une langue inconnue fut traitée en princesse exotique pendant dix semaines.",
+   "recit": "En 1817, une jeune femme en turban apparaît dans un village du Gloucestershire et s'exprime dans une langue que personne ne comprend. Un marin portugais prétend la déchiffrer : elle serait la princesse Caraboo, de l'île de Javasu, enlevée par des pirates. Une famille de notables l'accueille, elle nage nue, tire à l'arc, prie un dieu nommé Allah Tallah. Les journaux publient son portrait. Une logeuse de Bristol la reconnaît : il s'agit de Mary Baker, fille de cordonnier, qui avait inventé la langue. Loin de la poursuivre, sa protectrice lui paie un passage pour l'Amérique. Elle finira importatrice de sangsues pour un hôpital de Bristol.",
+   "annee": "1817",
+   "lieu": "Gloucestershire, Angleterre",
+   "statut": "vrai",
+   "statut_texte": "Imposture authentique, largement couverte par la presse anglaise de 1817.",
+   "article": {
+    "titre": "Princesse Caraboo",
+    "url": "https://fr.wikipedia.org/wiki/Princesse_Caraboo"
+   }
+  },
+  {
+   "id": "anna-anderson",
+   "categorie": "Personnages",
+   "titre": "La fausse Anastasia",
+   "accroche": "Repêchée dans un canal berlinois, elle a convaincu une partie de l'Europe pendant soixante ans.",
+   "recit": "En 1920, une femme sans papiers est sauvée d'une tentative de noyade à Berlin et refuse de donner son nom. Internée, elle finit par laisser entendre qu'elle est la grande-duchesse Anastasia, seule survivante du massacre des Romanov. Certains proches de la famille impériale la reconnaissent, d'autres la rejettent catégoriquement. Les procès durent de 1938 à 1970, les plus longs de l'histoire judiciaire allemande, sans trancher. Elle meurt aux États-Unis en 1984. En 1994, l'analyse ADN d'un échantillon de tissu conservé établit qu'elle était Franziska Schanzkowska, ouvrière polonaise disparue au moment même où l'inconnue apparaissait dans le canal.",
+   "annee": "1920",
+   "lieu": "Berlin, Allemagne",
+   "statut": "vrai",
+   "statut_texte": "Imposture établie par analyse génétique en 1994, dix ans après sa mort.",
+   "article": {
+    "titre": "Anna Anderson",
+    "url": "https://fr.wikipedia.org/wiki/Anna_Anderson"
+   }
+  },
+  {
+   "id": "concile-cadaverique",
+   "categorie": "Histoire",
+   "titre": "Le procès d'un cadavre",
+   "accroche": "En 897, un pape fait exhumer son prédécesseur pour le juger, assis sur un trône.",
+   "recit": "Le pape Étienne VI fait déterrer le corps de Formose, mort neuf mois plus tôt, le revêt des habits pontificaux et l'installe sur un siège pour un procès en règle. Un diacre est chargé de répondre à sa place. Le cadavre est reconnu coupable d'avoir accédé au trône irrégulièrement, ses actes sont annulés, trois doigts de sa main droite sont coupés et le corps est jeté dans le Tibre. L'affaire provoque une telle indignation à Rome qu'Étienne VI est déposé et étranglé en prison quelques mois plus tard. Les papes suivants annulèrent le jugement, puis l'un d'eux le rétablit, avant qu'il ne soit annulé définitivement.",
+   "annee": "897",
+   "lieu": "Rome",
+   "statut": "vrai",
+   "statut_texte": "Épisode attesté par plusieurs chroniques contemporaines, malgré des divergences de détail.",
+   "article": {
+    "titre": "Concile cadavérique",
+    "url": "https://fr.wikipedia.org/wiki/Concile_cadav%C3%A9rique"
+   }
+  },
+  {
+   "id": "voynich",
+   "categorie": "Histoire",
+   "titre": "Le livre que personne ne peut lire",
+   "accroche": "Deux cent quarante pages d'une langue inconnue, illustrées de plantes qui n'existent pas.",
+   "recit": "Acheté en 1912 par un libraire polonais, le manuscrit est daté au carbone 14 du début du XVe siècle. Il est écrit dans un alphabet d'une vingtaine de signes, inconnu par ailleurs, et illustré de végétaux impossibles à identifier, de diagrammes astronomiques et de femmes nues dans des bassins reliés par des tuyaux. Les plus grands cryptanalystes du XXe siècle, dont ceux qui ont percé les codes japonais pendant la guerre, s'y sont cassé les dents. L'analyse statistique montre une structure linguistique cohérente, ce qui rend l'hypothèse du simple charabia difficile à tenir. Il est conservé à l'université Yale, numérisé et accessible à tous.",
+   "annee": "XVe siècle",
+   "lieu": "Italie, probablement",
+   "statut": "vrai",
+   "statut_texte": "Manuscrit authentique daté par radiocarbone ; son contenu n'a jamais été déchiffré.",
+   "article": {
+    "titre": "Manuscrit de Voynich",
+    "url": "https://fr.wikipedia.org/wiki/Manuscrit_de_Voynich"
+   }
+  },
+  {
+   "id": "koko",
+   "categorie": "Animaux",
+   "titre": "Le gorille qui parlait avec les mains",
+   "accroche": "Koko maîtrisait plus de mille signes et a demandé un chaton pour Noël.",
+   "recit": "Née au zoo de San Francisco en 1971, la gorille Koko est élevée par la psychologue Penny Patterson, qui lui enseigne une version simplifiée de la langue des signes américaine. Selon sa formatrice, elle utilisait plus de mille signes et en comprenait deux mille d'anglais parlé. L'épisode le plus connu est son attachement à un chaton qu'elle avait baptisé All Ball et dont elle aurait exprimé le deuil après sa mort. Les linguistes restent très partagés : les enregistrements sont peu nombreux, l'interprétation des gestes passe par une seule personne, et la frontière entre langage et conditionnement reste difficile à tracer.",
+   "annee": "1971",
+   "lieu": "Californie, États-Unis",
+   "statut": "dispute",
+   "statut_texte": "Les faits de base sont établis ; l'étendue réelle de ses capacités linguistiques est contestée par de nombreux chercheurs.",
+   "article": {
+    "titre": "Koko (gorille)",
+    "url": "https://fr.wikipedia.org/wiki/Koko_(gorille)"
+   }
+  },
+  {
+   "id": "alex-perroquet",
+   "categorie": "Animaux",
+   "titre": "Le perroquet qui comptait",
+   "accroche": "Alex distinguait les couleurs, les formes et le concept de zéro.",
+   "recit": "Acheté dans une animalerie en 1977 par la chercheuse Irene Pepperberg, le perroquet gris du Gabon Alex a travaillé trente ans dans son laboratoire. Il identifiait une cinquantaine d'objets, sept couleurs, cinq formes, comptait jusqu'à six et savait répondre à des questions combinant plusieurs critères, du type combien d'objets bleus et carrés. Il a aussi manifesté une compréhension de l'absence de quantité, proche du zéro, en répondant spontanément à une question sans réponse. Ses derniers mots, le soir précédant sa mort inattendue à trente et un ans, furent ceux qu'il adressait chaque soir à sa chercheuse : sois sage, je t'aime, à demain.",
+   "annee": "1977",
+   "lieu": "États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Travaux publiés dans des revues scientifiques à comité de lecture pendant trois décennies.",
+   "article": {
+    "titre": "Alex (perroquet)",
+    "url": "https://fr.wikipedia.org/wiki/Alex_(perroquet)"
+   }
+  },
+  {
+   "id": "pepsi-marine",
+   "categorie": "Histoire",
+   "titre": "La flotte de guerre de Pepsi",
+   "accroche": "Pendant quelques semaines, une marque de soda a possédé dix-sept sous-marins soviétiques.",
+   "recit": "Pepsi vendait du soda en URSS depuis 1972, payé en vodka faute de convertibilité du rouble. En 1989, le contrat est renouvelé pour un montant considérable et Moscou, à court de devises, paie en navires : dix-sept sous-marins diesel déclassés, un croiseur, une frégate et un destroyer. Le président de Pepsi plaisanta auprès d'un conseiller de la Maison-Blanche en disant qu'il désarmait l'Union soviétique plus vite que lui. L'entreprise revendit immédiatement l'ensemble à un ferrailleur suédois. L'épisode, souvent raconté de façon exagérée, repose sur un accord de troc réel, courant dans le commerce avec le bloc de l'Est.",
+   "annee": "1989",
+   "lieu": "URSS",
+   "statut": "embelli",
+   "statut_texte": "L'échange a eu lieu, mais les navires étaient déclassés et destinés à la ferraille, non à une flotte opérationnelle.",
+   "article": {
+    "titre": "Pepsi",
+    "url": "https://fr.wikipedia.org/wiki/Pepsi"
+   }
+  },
+  {
+   "id": "bielefeld",
+   "categorie": "Canulars",
+   "titre": "La ville qui n'existe pas",
+   "accroche": "Depuis 1994, des Allemands soutiennent par plaisanterie que Bielefeld est une invention.",
+   "recit": "En 1994, un étudiant en informatique publie sur un forum une parodie de théorie du complot affirmant que la ville de Bielefeld, trois cent trente mille habitants, n'existe pas, et que ceux qui prétendent y être allés sont des agents. La blague repose sur trois questions rituelles : connaissez-vous quelqu'un de Bielefeld, y êtes-vous déjà allé, connaissez-vous quelqu'un qui y soit allé. Elle devient l'un des plus anciens phénomènes viraux allemands, au point qu'Angela Merkel y fit allusion publiquement. En 2019, la municipalité a offert un million d'euros à qui prouverait sa non-existence, puis a déclaré qu'aucune preuve n'était recevable.",
+   "annee": "1994",
+   "lieu": "Bielefeld, Allemagne",
+   "statut": "vrai",
+   "statut_texte": "Canular né sur Usenet en 1994, toujours vivant trente ans plus tard.",
+   "article": {
+    "titre": "Conspiration de Bielefeld",
+    "url": "https://fr.wikipedia.org/wiki/Conspiration_de_Bielefeld"
+   }
+  },
+  {
+   "id": "vesna",
+   "categorie": "Personnages",
+   "titre": "La chute de dix mille mètres",
+   "accroche": "Une hôtesse de l'air a survécu à une chute libre sans parachute. Le record tient toujours.",
+   "recit": "Le 26 janvier 1972, un DC-9 de la compagnie yougoslave explose en vol au-dessus de la Tchécoslovaquie. Vesna Vulović, hôtesse de vingt-deux ans qui n'aurait pas dû être à bord, à la suite d'une confusion de noms, est retrouvée coincée dans un fragment de fuselage, à flanc de montagne enneigée. Elle est la seule survivante des vingt-huit personnes à bord. Elle reste vingt-sept jours dans le coma, sort paralysée des jambes, puis remarche. Le Livre Guinness des records homologue la chute à plus de dix mille mètres, chiffre qu'une enquête ultérieure a contesté en proposant une altitude bien inférieure, sans que le record ait été retiré.",
+   "annee": "1972",
+   "lieu": "Tchécoslovaquie",
+   "statut": "dispute",
+   "statut_texte": "La survie est certaine ; l'altitude exacte de la chute fait l'objet d'un désaccord documenté.",
+   "article": {
+    "titre": "Vesna Vulović",
+    "url": "https://fr.wikipedia.org/wiki/Vesna_Vulovi%C4%87"
+   }
+  },
+  {
+   "id": "selak",
+   "categorie": "Personnages",
+   "titre": "L'homme le plus chanceux du monde",
+   "accroche": "Sept accidents mortels évités, puis un gain au loto. Il a tout rendu.",
+   "recit": "Frane Selak, professeur de musique croate, raconte avoir survécu entre 1962 et 1996 à un déraillement de train dans une rivière glacée, à l'éjection d'un avion dont la porte s'est ouverte en vol, à un autobus tombé dans un cours d'eau, à deux incendies de voiture et à une collision avec un autocar. En 2003, à soixante-treize ans, il gagne environ un million de dollars au loto. Il achète une maison, puis vend presque tout et distribue l'argent à sa famille et à des proches, disant vouloir retrouver une vie simple. Les journalistes qui ont vérifié ses récits n'ont pu confirmer que certains des accidents, les autres reposant sur son seul témoignage.",
+   "annee": "2003",
+   "lieu": "Croatie",
+   "statut": "dispute",
+   "statut_texte": "Le gain et plusieurs accidents sont attestés ; la série complète repose largement sur son propre récit.",
+   "article": {
+    "titre": "Frane Selak",
+    "url": "https://fr.wikipedia.org/wiki/Frane_Selak"
+   }
+  },
+  {
+   "id": "great-stink",
+   "categorie": "Lieux",
+   "titre": "La grande puanteur",
+   "accroche": "L'odeur de la Tamise a fait fuir le Parlement et obtenu en dix-huit jours un égout pour Londres.",
+   "recit": "Durant l'été 1858, une canicule exceptionnelle fait monter la température de la Tamise, dans laquelle se déversent les eaux usées de deux millions et demi d'habitants. L'odeur devient insoutenable. On trempe les rideaux du Parlement, situé sur la berge, dans du chlorure de chaux ; les séances deviennent impossibles. Le projet d'égouts de l'ingénieur Joseph Bazalgette, bloqué depuis des années pour des raisons budgétaires, est voté en dix-huit jours. Il construira plus de deux mille kilomètres de canalisations, en doublant volontairement le diamètre prévu, décision qui a permis au réseau de servir encore aujourd'hui. Les épidémies de choléra cessent dans la foulée.",
+   "annee": "1858",
+   "lieu": "Londres",
+   "statut": "vrai",
+   "statut_texte": "Événement documenté par les débats parlementaires et les archives du Metropolitan Board of Works.",
+   "article": {
+    "titre": "Grande Puanteur",
+    "url": "https://fr.wikipedia.org/wiki/Grande_Puanteur"
+   }
+  },
+  {
+   "id": "kaspar",
+   "categorie": "Personnages",
+   "titre": "L'énigme Kaspar Hauser",
+   "accroche": "Un adolescent apparaît sur une place de Nuremberg, sachant à peine marcher et parler.",
+   "recit": "Le 26 mai 1828, un garçon d'environ seize ans est trouvé titubant à Nuremberg, une lettre à la main. Il ne sait dire que quelques mots, mange uniquement du pain et de l'eau, et marche avec difficulté. Il racontera plus tard avoir été enfermé seul toute sa vie dans une cave obscure. Il apprend vite, devient une curiosité européenne, et plusieurs savants l'étudient. Des rumeurs en font un prince de Bade écarté de la succession. En 1833, il meurt poignardé, affirmant avoir été attaqué par un inconnu ; l'hypothèse d'une blessure qu'il se serait infligée lui-même est également retenue. Des analyses génétiques ultérieures n'ont pas tranché son ascendance.",
+   "annee": "1828",
+   "lieu": "Nuremberg, Allemagne",
+   "statut": "dispute",
+   "statut_texte": "L'apparition et la mort sont documentées ; l'origine du garçon et les circonstances exactes restent inconnues.",
+   "article": {
+    "titre": "Kaspar Hauser",
+    "url": "https://fr.wikipedia.org/wiki/Kaspar_Hauser"
+   }
+  },
+  {
+   "id": "pierre-scone",
+   "categorie": "Histoire",
+   "titre": "Le vol de la pierre du destin",
+   "accroche": "Quatre étudiants écossais dérobent dans l'abbaye de Westminster la pierre des couronnements.",
+   "recit": "La nuit de Noël 1950, quatre étudiants de Glasgow s'introduisent dans l'abbaye de Westminster et emportent la pierre de Scone, bloc de grès de cent cinquante kilos sur lequel étaient couronnés les rois d'Écosse avant qu'Édouard Ier ne la rapporte en Angleterre en 1296. Elle se brise en deux pendant l'opération. Les voleurs la font réparer discrètement par un maçon nationaliste, puis la déposent quatre mois plus tard sur l'autel d'une abbaye écossaise, enveloppée d'un drapeau. Aucun ne fut poursuivi, le gouvernement craignant d'en faire des martyrs. La pierre a été officiellement rendue à l'Écosse en 1996.",
+   "annee": "1950",
+   "lieu": "Londres et Écosse",
+   "statut": "vrai",
+   "statut_texte": "Vol réel, reconnu par ses auteurs, qui ont publié leur récit des décennies plus tard.",
+   "article": {
+    "titre": "Pierre du destin",
+    "url": "https://fr.wikipedia.org/wiki/Pierre_du_destin"
+   }
+  },
+  {
+   "id": "guerre-football",
+   "categorie": "Guerres",
+   "titre": "La guerre du football",
+   "accroche": "Quatre jours de conflit entre le Salvador et le Honduras, après trois matchs de qualification.",
+   "recit": "En juin 1969, les deux pays s'affrontent pour une place à la Coupe du monde. Les rencontres, marquées par des violences contre les joueurs et les supporters, enflamment une opinion déjà tendue par la question foncière : des dizaines de milliers de paysans salvadoriens sans terre s'étaient installés au Honduras, qui engageait alors une réforme agraire les expulsant. Le 14 juillet, l'armée salvadorienne franchit la frontière. Le conflit dure cent heures et fait environ deux mille morts avant l'intervention de l'Organisation des États américains. Le football n'en fut que le déclencheur ; le journaliste Ryszard Kapuściński, présent, en a tiré un récit célèbre.",
+   "annee": "1969",
+   "lieu": "Amérique centrale",
+   "statut": "embelli",
+   "statut_texte": "Guerre réelle, mais ses causes sont économiques et foncières ; le football n'a servi que de détonateur.",
+   "article": {
+    "titre": "Guerre du Football",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_du_Football"
+   }
+  },
+  {
+   "id": "cardiff-giant",
+   "categorie": "Canulars",
+   "titre": "Le géant de Cardiff",
+   "accroche": "Un homme pétrifié de trois mètres, exhumé dans une ferme, puis copié par Barnum.",
+   "recit": "En octobre 1869, des ouvriers creusant un puits dans l'État de New York découvrent une figure humaine de pierre de trois mètres. Le propriétaire fait payer l'entrée, d'abord vingt-cinq puis cinquante cents, et les foules affluent. Le géant avait en réalité été taillé dans un bloc de gypse par un sculpteur de Chicago, enterré un an plus tôt par un cousin athée qui voulait ridiculiser un pasteur soutenant l'existence de géants bibliques. Phineas Barnum, n'ayant pu l'acheter, en fit fabriquer une copie qu'il exposa comme l'original, et le propriétaire du faux poursuivit Barnum pour avoir exposé un faux faux. Le juge le débouta.",
+   "annee": "1869",
+   "lieu": "État de New York",
+   "statut": "vrai",
+   "statut_texte": "Supercherie avouée par son commanditaire dès 1870 ; le géant est aujourd'hui exposé dans un musée.",
+   "article": {
+    "titre": "Géant de Cardiff",
+    "url": "https://fr.wikipedia.org/wiki/G%C3%A9ant_de_Cardiff"
+   }
+  },
+  {
+   "id": "humbert",
+   "categorie": "Personnages",
+   "titre": "Le coffre-fort vide",
+   "accroche": "Pendant vingt ans, une famille a vécu du crédit adossé à un héritage imaginaire.",
+   "recit": "Thérèse Humbert prétendait avoir hérité de cent millions de francs d'un riche Américain rencontré dans un train, somme enfermée dans un coffre scellé en attendant la fin d'un procès entre héritiers. Sur cette base, elle emprunte pendant deux décennies à des banquiers et des notables, finançant un hôtel particulier avenue de la Grande-Armée et une vie mondaine considérable. Son beau-père était ministre de la Justice. En mai 1902, les créanciers obtiennent l'ouverture du coffre devant huissier : il contenait une brique, un bouton de culotte et un journal italien. Le procès passionna la France ; elle fut condamnée à cinq ans de travaux forcés.",
+   "annee": "1902",
+   "lieu": "Paris",
+   "statut": "vrai",
+   "statut_texte": "Escroquerie jugée en 1903, l'une des plus importantes de la Troisième République.",
+   "article": {
+    "titre": "Thérèse Humbert",
+    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_Humbert"
+   }
+  },
+  {
+   "id": "victor-aveyron",
+   "categorie": "Personnages",
+   "titre": "L'enfant sauvage de l'Aveyron",
+   "accroche": "Capturé dans les bois en 1800, il a tout changé à la pédagogie de la surdité et du handicap.",
+   "recit": "Un garçon d'une douzaine d'années, nu et couvert de cicatrices, est capturé près de Lacaune après plusieurs apparitions dans des fermes. Il ne parle pas, ne réagit pas aux sons forts mais tourne la tête au bruit d'une noix qu'on casse. Confié au jeune médecin Jean Itard à l'Institut des sourds-muets de Paris, il devient l'objet d'un programme éducatif de cinq ans. Victor apprendra à reconnaître des lettres et à exprimer quelques besoins, jamais à parler. Itard conclut à un échec, mais ses méthodes, fondées sur la stimulation sensorielle progressive, fondent l'éducation spécialisée et inspireront directement Maria Montessori un siècle plus tard.",
+   "annee": "1800",
+   "lieu": "Aveyron, France",
+   "statut": "vrai",
+   "statut_texte": "Cas documenté par les rapports d'Itard, publiés en 1801 et 1806.",
+   "article": {
+    "titre": "Victor de l'Aveyron",
+    "url": "https://fr.wikipedia.org/wiki/Victor_de_l%27Aveyron"
+   }
+  },
+  {
+   "id": "pluie-poissons",
+   "categorie": "Lieux",
+   "titre": "La pluie de poissons",
+   "accroche": "Dans un village du Honduras, il pleut des poissons presque chaque année depuis un siècle.",
+   "recit": "Les habitants de Yoro rapportent que, lors de fortes tempêtes de printemps, des petits poissons argentés se retrouvent par centaines sur le sol, loin de tout cours d'eau. Le phénomène est fêté par une procession annuelle. L'explication scientifique courante invoque des trombes marines aspirant des bancs de poissons et les relâchant plus loin, mécanisme attesté ailleurs dans le monde. Une hypothèse concurrente, proposée après des observations locales, suggère que les poissons sont des espèces souterraines aveugles vivant dans des nappes, remontées par les crues. Aucune équipe scientifique n'a observé directement une chute à Yoro.",
+   "annee": "XXe siècle",
+   "lieu": "Yoro, Honduras",
+   "statut": "dispute",
+   "statut_texte": "Le phénomène des pluies d'animaux est attesté ailleurs ; le cas de Yoro n'a jamais été observé par des scientifiques.",
+   "article": {
+    "titre": "Pluie d'animaux",
+    "url": "https://fr.wikipedia.org/wiki/Pluie_d%27animaux"
+   }
+  },
+  {
+   "id": "ossian",
+   "categorie": "Canulars",
+   "titre": "Le barde qui n'a jamais chanté",
+   "accroche": "Un faux poète gaélique du IIIe siècle a inspiré Napoléon, Goethe et tout le romantisme européen.",
+   "recit": "En 1760, l'Écossais James Macpherson publie des fragments de poésie qu'il dit avoir recueillis dans les Highlands, œuvre d'un barde du IIIe siècle nommé Ossian. Le succès est européen et immédiat : Goethe en traduit des passages dans Werther, Napoléon en emporte un exemplaire en campagne, des peintres s'en emparent. Samuel Johnson exige dès le départ de voir les manuscrits originaux ; Macpherson ne les produira jamais. Les travaux ultérieurs ont montré qu'il avait bien collecté des matériaux gaéliques authentiques, mais qu'il les avait largement recomposés et complétés de son propre cru. Son influence sur le romantisme reste considérable.",
+   "annee": "1760",
+   "lieu": "Écosse",
+   "statut": "embelli",
+   "statut_texte": "Des sources gaéliques réelles existent, mais l'essentiel du texte est de la main de Macpherson.",
+   "article": {
+    "titre": "Ossian",
+    "url": "https://fr.wikipedia.org/wiki/Ossian"
+   }
+  },
+  {
+   "id": "tollund",
+   "categorie": "Histoire",
+   "titre": "L'homme des tourbières",
+   "accroche": "Un corps de deux mille quatre cents ans si bien conservé que la police fut appelée.",
+   "recit": "En 1950, deux tourbiers danois découvrent un cadavre d'homme dans une fosse, le visage paisible, les traits intacts, une corde autour du cou. Ils préviennent la police, pensant à un meurtre récent. Il s'agit d'un homme mort vers le IVe siècle avant notre ère, conservé par l'acidité, le froid et l'absence d'oxygène de la tourbe. On a pu analyser le contenu de son estomac : une bouillie d'orge et de graines consommée douze à vingt-quatre heures avant sa mort. L'hypothèse dominante est celle d'un sacrifice rituel. Sa tête, seule partie entièrement préservée après restauration, est exposée au musée de Silkeborg.",
+   "annee": "1950",
+   "lieu": "Jutland, Danemark",
+   "statut": "vrai",
+   "statut_texte": "Corps authentique, daté au radiocarbone et étudié depuis soixante-dix ans.",
+   "article": {
+    "titre": "Homme de Tollund",
+    "url": "https://fr.wikipedia.org/wiki/Homme_de_Tollund"
+   }
+  },
+  {
+   "id": "masque-fer",
+   "categorie": "Histoire",
+   "titre": "Le masque de fer",
+   "accroche": "Trente-quatre ans de prison, un masque sur le visage, et une identité toujours inconnue.",
+   "recit": "Un prisonnier d'État détenu successivement à Pignerol, aux îles de Lérins puis à la Bastille, mort en 1703, devait porter un masque en toutes circonstances et nul ne devait lui parler. Son geôlier le suivit de prison en prison pendant des décennies, signe de l'importance du secret. Voltaire, emprisonné à la Bastille quelques années plus tard, lança l'hypothèse du frère jumeau de Louis XIV, reprise par Dumas. Le masque était de velours noir et non de fer. Les recherches actuelles penchent pour Eustache Dauger, valet mêlé à une affaire d'État, ou pour un diplomate italien enlevé ; aucune n'emporte l'adhésion générale.",
+   "annee": "1703",
+   "lieu": "France",
+   "statut": "mythe",
+   "statut_texte": "Le prisonnier a existé ; le masque était de velours et l'histoire du frère jumeau vient de Voltaire.",
+   "article": {
+    "titre": "Homme au masque de fer",
+    "url": "https://fr.wikipedia.org/wiki/Homme_au_masque_de_fer"
+   }
+  },
+  {
+   "id": "munchhausen",
+   "categorie": "Personnages",
+   "titre": "Le vrai baron de Münchhausen",
+   "accroche": "Il a existé, détestait sa réputation de menteur, et a tenté de poursuivre son biographe.",
+   "recit": "Hieronymus Carl Friedrich von Münchhausen, officier allemand ayant servi dans l'armée russe contre les Ottomans, racontait à ses invités des récits de chasse et de guerre volontairement exagérés, pour le plaisir du jeu. Un écrivain fuyant ses créanciers en Angleterre, Rudolf Erich Raspe, les publia en 1785 sans son autorisation, en les amplifiant considérablement : le boulet de canon chevauché et le marais dont on se sort en se tirant par ses propres cheveux lui sont étrangers. Le baron, devenu la risée de la région, tenta sans succès d'obtenir le retrait du livre et mourut amer en 1797.",
+   "annee": "1785",
+   "lieu": "Bodenwerder, Allemagne",
+   "statut": "vrai",
+   "statut_texte": "Le baron a existé ; les aventures publiées sous son nom sont l'œuvre de Raspe et de ses traducteurs.",
+   "article": {
+    "titre": "Karl Friedrich Hieronymus von Münchhausen",
+    "url": "https://fr.wikipedia.org/wiki/Karl_Friedrich_Hieronymus_von_M%C3%BCnchhausen"
+   }
+  },
+  {
+   "id": "ghost-army",
+   "categorie": "Guerres",
+   "titre": "L'armée fantôme",
+   "accroche": "Onze cents hommes, des chars gonflables et des bandes sonores ont trompé la Wehrmacht.",
+   "recit": "Le 23e quartier général spécial américain, formé d'artistes, de publicitaires et d'ingénieurs du son, a mené plus de vingt opérations de tromperie en Europe entre 1944 et 1945. Ils gonflaient des chars et des canons en caoutchouc, diffusaient à plusieurs kilomètres des enregistrements de colonnes blindées réalisés aux Bell Labs, émettaient de faux trafics radio et jouaient en ville les officiers d'unités inexistantes. Ils ont ainsi simulé la présence de trente mille hommes à des endroits décisifs. Le styliste Bill Blass et le peintre Ellsworth Kelly en faisaient partie. L'unité est restée classifiée jusqu'en 1996.",
+   "annee": "1944",
+   "lieu": "France et Allemagne",
+   "statut": "vrai",
+   "statut_texte": "Unité réelle, déclassifiée en 1996 et décorée par le Congrès américain en 2022.",
+   "article": {
+    "titre": "Ghost Army",
+    "url": "https://fr.wikipedia.org/wiki/Ghost_Army"
+   }
+  },
+  {
+   "id": "garbo",
+   "categorie": "Guerres",
+   "titre": "L'agent double décoré par les deux camps",
+   "accroche": "Il a inventé vingt-sept espions imaginaires et reçu une médaille de Hitler et une du roi George.",
+   "recit": "Juan Pujol García, éleveur de poulets catalan sans formation, propose ses services aux Britanniques, qui le refusent. Il se fait alors recruter par l'Abwehr, s'installe à Lisbonne et invente de toutes pièces un réseau d'informateurs en Angleterre, qu'il alimente à partir d'un guide touristique, d'un indicateur des chemins de fer et de son imagination. Les Britanniques, interceptant ses messages, finissent par le recruter réellement. Il joue un rôle décisif dans l'opération Fortitude, convainquant Berlin que le débarquement de Normandie était une diversion. Il reçut la croix de fer et l'ordre de l'Empire britannique.",
+   "annee": "1944",
+   "lieu": "Lisbonne et Londres",
+   "statut": "vrai",
+   "statut_texte": "Parcours établi par les archives du MI5, déclassifiées dans les années 1980.",
+   "article": {
+    "titre": "Juan Pujol García",
+    "url": "https://fr.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa"
+   }
+  },
+  {
+   "id": "lemmings",
+   "categorie": "Animaux",
+   "titre": "Le suicide inventé des lemmings",
+   "accroche": "La légende vient d'un documentaire Disney où l'équipe poussait les animaux dans le vide.",
+   "recit": "L'idée que les lemmings se jettent en masse du haut des falaises vient principalement d'un film Disney de 1958 primé aux Oscars. Une enquête de la télévision canadienne a montré en 1983 que la scène avait été tournée en Alberta, à des centaines de kilomètres de la mer, avec des lemmings achetés à des enfants inuits, placés sur un plateau tournant enneigé pour simuler une migration, puis poussés dans une rivière. Les lemmings connaissent de vraies explosions démographiques cycliques suivies de dispersions massives, au cours desquelles certains se noient en traversant des cours d'eau, mais il n'existe aucun comportement suicidaire.",
+   "annee": "1958",
+   "lieu": "Alberta, Canada",
+   "statut": "mythe",
+   "statut_texte": "Mythe fabriqué par un documentaire ; les biologistes n'ont jamais observé de suicide collectif.",
+   "article": {
+    "titre": "Lemming",
+    "url": "https://fr.wikipedia.org/wiki/Lemming"
+   }
+  },
+  {
+   "id": "hachiko",
+   "categorie": "Animaux",
+   "titre": "Le chien qui attendit neuf ans",
+   "accroche": "Chaque soir, à la même heure, il revenait attendre un maître mort depuis longtemps.",
+   "recit": "Le professeur Ueno, de l'université de Tokyo, rentrait chaque soir par la gare de Shibuya, où son akita Hachikō l'attendait. En mai 1925, il meurt d'une hémorragie cérébrale à l'université et ne revient pas. Le chien, confié à plusieurs personnes, s'échappe et retourne à la gare chaque jour à l'heure du train, pendant neuf ans et neuf mois, jusqu'à sa propre mort en 1935. Les employés et les commerçants le nourrissaient. Un article de presse de 1932 le rend célèbre dans tout le pays et sa statue est érigée de son vivant. Fondue pendant la guerre, elle a été refaite en 1948 par le fils du premier sculpteur.",
+   "annee": "1925",
+   "lieu": "Tokyo, Japon",
+   "statut": "vrai",
+   "statut_texte": "Fait documenté par la presse japonaise dès 1932 et par les employés de la gare.",
+   "article": {
+    "titre": "Hachikō",
+    "url": "https://fr.wikipedia.org/wiki/Hachik%C5%8D"
+   }
+  },
+  {
+   "id": "unsinkable-sam",
+   "categorie": "Animaux",
+   "titre": "Le chat des trois naufrages",
+   "accroche": "Il a survécu au Bismarck, puis à deux navires britanniques qui l'avaient recueilli.",
+   "recit": "Selon le récit transmis, un chat noir et blanc embarqué sur le cuirassé allemand Bismarck est retrouvé flottant sur une planche après son naufrage en mai 1941, et recueilli par le destroyer britannique Cossack. Celui-ci est torpillé en octobre ; le chat survit encore. Il passe sur le porte-avions Ark Royal, coulé un mois plus tard. Repêché une troisième fois, il est envoyé à terre et finit sa vie dans un foyer de marins à Belfast. Les historiens relèvent qu'aucun document contemporain n'atteste l'histoire, apparue bien après la guerre, et qu'une photographie souvent citée ne prouve rien.",
+   "annee": "1941",
+   "lieu": "Atlantique Nord",
+   "statut": "legende",
+   "statut_texte": "Les trois naufrages sont réels, mais aucune source d'époque n'atteste l'existence du chat.",
+   "article": {
+    "titre": "Unsinkable Sam",
+    "url": "https://fr.wikipedia.org/wiki/Unsinkable_Sam"
+   }
+  },
+  {
+   "id": "winnie",
+   "categorie": "Animaux",
+   "titre": "L'ourse qui devint Winnie l'ourson",
+   "accroche": "Un vétérinaire canadien achète un ourson vingt dollars sur un quai de gare. Il finit à Londres.",
+   "recit": "En août 1914, le lieutenant Harry Colebourn, vétérinaire de l'armée canadienne en route vers l'Europe, achète à un chasseur un ourson noir orphelin sur le quai de la gare de White River, en Ontario. Il le baptise Winnipeg, du nom de sa ville, Winnie en abrégé, et en fait la mascotte de son régiment. Avant de partir au front en France, il le confie au zoo de Londres, où l'ourse restera vingt ans, remarquablement douce avec les enfants. Parmi eux, Christopher Robin Milne, qui rebaptise son ours en peluche en son honneur et inspire à son père la série de livres.",
+   "annee": "1914",
+   "lieu": "Ontario et Londres",
+   "statut": "vrai",
+   "statut_texte": "Histoire documentée par le journal de Colebourn et les registres du zoo de Londres.",
+   "article": {
+    "titre": "Winnipeg (ourse)",
+    "url": "https://fr.wikipedia.org/wiki/Winnipeg_(ourse)"
+   }
+  },
+  {
+   "id": "pelorus-jack",
+   "categorie": "Animaux",
+   "titre": "Le dauphin protégé par la loi",
+   "accroche": "Pendant vingt-quatre ans, il a escorté les navires dans un détroit dangereux de Nouvelle-Zélande.",
+   "recit": "À partir de 1888, un dauphin de Risso accompagne les bateaux franchissant le passage de French Pass, un détroit aux courants violents entre deux îles néo-zélandaises. Il nage devant l'étrave pendant une vingtaine de minutes, puis fait demi-tour. Les marins le tiennent pour un porte-bonheur. En 1904, après qu'un passager ivre lui a tiré dessus depuis le pont d'un navire, le gouvernement prend un décret interdisant de lui faire du mal, première protection légale accordée à un animal marin individuel. Il disparaît en 1912. Mark Twain, de passage, a raconté l'avoir vu.",
+   "annee": "1888",
+   "lieu": "French Pass, Nouvelle-Zélande",
+   "statut": "vrai",
+   "statut_texte": "Animal réel, protégé par un décret néo-zélandais de 1904 encore consultable.",
+   "article": {
+    "titre": "Pelorus Jack",
+    "url": "https://fr.wikipedia.org/wiki/Pelorus_Jack"
+   }
+  },
+  {
+   "id": "corbeaux-tour",
+   "categorie": "Animaux",
+   "titre": "Les corbeaux de la Tour de Londres",
+   "accroche": "Si les six corbeaux partent, le royaume tombe. La tradition date surtout du XIXe siècle.",
+   "recit": "Une prophétie veut que la couronne britannique et la Tour de Londres s'effondrent si les corbeaux quittent les lieux. Un gardien leur est spécialement affecté, les oiseaux sont nourris de viande crue et de biscuits trempés dans le sang, et on leur rogne légèrement les plumes d'une aile. Churchill aurait ordonné d'en reconstituer le groupe pendant la guerre. Les historiens ont cependant montré que la légende n'apparaît dans aucun texte avant le XIXe siècle, et que les corbeaux eux-mêmes ne sont probablement installés là que depuis les années 1880, peut-être introduits pour le pittoresque victorien.",
+   "annee": "XIXe siècle",
+   "lieu": "Londres",
+   "statut": "mythe",
+   "statut_texte": "Les corbeaux sont réels et entretenus, mais la prophétie est une invention victorienne.",
+   "article": {
+    "titre": "Corbeaux de la tour de Londres",
+    "url": "https://fr.wikipedia.org/wiki/Corbeaux_de_la_tour_de_Londres"
+   }
+  },
+  {
+   "id": "william-windsor",
+   "categorie": "Animaux",
+   "titre": "La chèvre rétrogradée pour insubordination",
+   "accroche": "Caporal de l'armée britannique, elle a perdu son grade pour avoir gâché un défilé.",
+   "recit": "Les Royal Welsh comptent dans leurs rangs une chèvre de cachemire issue d'un troupeau royal, qui n'est pas une mascotte mais un soldat inscrit au registre, nourri et logé aux frais de l'armée. En juin 2006, lors d'un défilé du soixantième anniversaire de la reine à Chypre, le caporal William Windsor refuse de marcher droit et tente de donner des coups de tête aux tambours. Il passe en conseil de discipline et est rétrogradé simple soldat. Après trois mois de bonne conduite en cuisine, il retrouve son grade. Il a pris sa retraite au zoo de Whipsnade en 2009.",
+   "annee": "2006",
+   "lieu": "Chypre",
+   "statut": "vrai",
+   "statut_texte": "Épisode confirmé par le ministère britannique de la Défense, documents à l'appui.",
+   "article": {
+    "titre": "William Windsor (chèvre)",
+    "url": "https://fr.wikipedia.org/wiki/William_Windsor_(ch%C3%A8vre)"
+   }
+  },
+  {
+   "id": "tacoma",
+   "categorie": "Lieux",
+   "titre": "Le pont qui s'est mis à danser",
+   "accroche": "Quatre mois après son ouverture, un pont suspendu américain s'est tordu jusqu'à la rupture.",
+   "recit": "Le 7 novembre 1940, par un vent de soixante-cinq kilomètres par heure, le tablier du pont de Tacoma Narrows se met à onduler puis à se vriller sur lui-même, selon un mouvement de torsion d'une amplitude spectaculaire, filmé par un commerçant local venu chercher sa caméra. Après une heure, il s'effondre. Aucun humain ne meurt ; un chien, resté dans une voiture abandonnée, est la seule victime. Le film est devenu un classique des cours d'ingénierie. Longtemps expliqué par la résonance, le phénomène est aujourd'hui attribué à un flottement aéroélastique, mécanisme différent et plus complexe.",
+   "annee": "1940",
+   "lieu": "État de Washington",
+   "statut": "vrai",
+   "statut_texte": "Effondrement filmé ; l'explication par simple résonance, longtemps enseignée, est erronée.",
+   "article": {
+    "titre": "Pont de Tacoma (1940)",
+    "url": "https://fr.wikipedia.org/wiki/Pont_de_Tacoma_(1940)"
+   }
+  },
+  {
+   "id": "ampoule-livermore",
+   "categorie": "Lieux",
+   "titre": "L'ampoule allumée depuis 1901",
+   "accroche": "Dans une caserne de pompiers californienne, une ampoule brûle sans interruption depuis plus d'un siècle.",
+   "recit": "Installée en 1901 dans une caserne de Livermore, cette ampoule à filament de carbone soufflée à la main n'a été éteinte que lors de quelques déménagements et coupures. Elle a dépassé le million d'heures. Son secret tient à un filament épais, à une puissance réduite à quatre watts et surtout à l'absence de cycles d'allumage, qui sont ce qui use une ampoule. Elle est surveillée en continu par une webcam depuis 2001, laquelle est tombée en panne plusieurs fois, lui survivant moins bien qu'elle. Elle est souvent citée dans les débats sur l'obsolescence programmée.",
+   "annee": "1901",
+   "lieu": "Livermore, Californie",
+   "statut": "vrai",
+   "statut_texte": "Ampoule authentique, homologuée par le Livre Guinness des records.",
+   "article": {
+    "titre": "Centennial Light",
+    "url": "https://fr.wikipedia.org/wiki/Centennial_Light"
+   }
+  },
+  {
+   "id": "winchester",
+   "categorie": "Lieux",
+   "titre": "La maison aux escaliers vers nulle part",
+   "accroche": "Trente-huit ans de travaux sans plan, cent soixante pièces, des portes ouvrant sur le vide.",
+   "recit": "Veuve de l'héritier des fusils Winchester, Sarah Winchester achète en 1884 une ferme californienne et y fait travailler des charpentiers pendant trente-huit ans, sans architecte ni plan d'ensemble. La maison atteint cent soixante pièces, avec des escaliers s'arrêtant au plafond, des portes s'ouvrant sur un étage inférieur, des fenêtres donnant sur des murs. La légende veut qu'un médium lui ait conseillé de bâtir sans fin pour échapper aux fantômes des victimes du fusil. Les historiens relèvent qu'elle s'intéressait surtout à l'architecture, qu'elle était veuve et riche, et que le séisme de 1906 explique plusieurs anomalies.",
+   "annee": "1884",
+   "lieu": "San José, Californie",
+   "statut": "embelli",
+   "statut_texte": "La maison et ses bizarreries sont réelles ; l'histoire des fantômes doit beaucoup à la promotion touristique.",
+   "article": {
+    "titre": "Winchester Mystery House",
+    "url": "https://fr.wikipedia.org/wiki/Winchester_Mystery_House"
+   }
+  },
+  {
+   "id": "hashima",
+   "categorie": "Lieux",
+   "titre": "L'île-vaisseau abandonnée",
+   "accroche": "Cinq mille habitants sur seize hectares de béton, puis le vide en quelques semaines.",
+   "recit": "Hashima, au large de Nagasaki, exploitée pour son charbon sous-marin à partir de 1887, devient dans les années 1950 l'endroit le plus densément peuplé de la planète : plus de cinq mille personnes sur une île de six cents mètres de long, entièrement bâtie d'immeubles de béton reliés par des passerelles, entourée d'une digue qui lui donne la silhouette d'un cuirassé. Des Coréens et des Chinois y furent soumis au travail forcé pendant la guerre. En 1974, la mine ferme et l'île est évacuée en quelques semaines. Interdite pendant trente-cinq ans, elle est partiellement rouverte aux visites depuis 2009.",
+   "annee": "1974",
+   "lieu": "Nagasaki, Japon",
+   "statut": "vrai",
+   "statut_texte": "Site réel, inscrit au patrimoine mondial en 2015, inscription contestée par la Corée du Sud.",
+   "article": {
+    "titre": "Hashima",
+    "url": "https://fr.wikipedia.org/wiki/Hashima"
+   }
+  },
+  {
+   "id": "kijong",
+   "categorie": "Lieux",
+   "titre": "Le village de propagande",
+   "accroche": "Des immeubles sans vitres, des lumières sur minuterie et personne à l'intérieur.",
+   "recit": "Construit dans les années 1950 du côté nord de la zone démilitarisée coréenne, Kijŏng-dong est présenté par Pyongyang comme une coopérative agricole prospère de deux cents familles. Les observations faites à la jumelle depuis le Sud montrent des bâtiments aux façades peintes mais sans vitres ni cloisons intérieures, éclairés à heures fixes par une minuterie, et une poignée d'employés qui balaient les rues. Le village possède l'un des plus hauts mâts de drapeau du monde, résultat d'une surenchère avec le Sud, et diffusait des messages par haut-parleurs jusqu'en 2018.",
+   "annee": "1953",
+   "lieu": "Zone démilitarisée coréenne",
+   "statut": "vrai",
+   "statut_texte": "Village réel, dont le caractère largement inhabité est établi par observation et témoignages de transfuges.",
+   "article": {
+    "titre": "Kijŏng-dong",
+    "url": "https://fr.wikipedia.org/wiki/Kij%C5%8Fng-dong"
+   }
+  },
+  {
+   "id": "blondin",
+   "categorie": "Sport",
+   "titre": "Le funambule du Niagara",
+   "accroche": "Il a traversé les chutes sur un câble, les yeux bandés, puis en portant un homme sur le dos.",
+   "recit": "Le 30 juin 1859, le Français Charles Blondin traverse la gorge du Niagara sur un câble de trois cent quarante mètres tendu à cinquante mètres au-dessus de l'eau. Il recommencera des dizaines de fois en variant les difficultés : les yeux bandés, dans un sac, sur des échasses, en poussant une brouette, en s'arrêtant au milieu pour cuire une omelette sur un réchaud. En août 1859, il traverse avec son imprésario sur les épaules, celui-ci devant descendre plusieurs fois le temps que Blondin se repose. Il mourut dans son lit à Londres, à soixante-douze ans.",
+   "annee": "1859",
+   "lieu": "Chutes du Niagara",
+   "statut": "vrai",
+   "statut_texte": "Traversées attestées par la presse et par des photographies d'époque.",
+   "article": {
+    "titre": "Charles Blondin",
+    "url": "https://fr.wikipedia.org/wiki/Charles_Blondin"
+   }
+  },
+  {
+   "id": "annie-taylor",
+   "categorie": "Sport",
+   "titre": "La maîtresse d'école dans un tonneau",
+   "accroche": "À soixante-trois ans, elle est la première à survivre aux chutes du Niagara dans un fût.",
+   "recit": "Veuve sans ressources, Annie Edson Taylor imagine en 1901 un exploit pour assurer ses vieux jours. Elle fait construire un tonneau de chêne renforcé, le teste avec un chat domestique qui en sort vivant, puis s'y installe avec un matelas, le fait sceller et comprimer à l'air. Elle franchit les chutes du Horseshoe le 24 octobre, jour de son soixante-troisième anniversaire, et en ressort consciente, avec une coupure à la tête. Son premier commentaire fut de déconseiller formellement à quiconque de recommencer. Son imprésario s'enfuit avec le tonneau ; elle mourut pauvre vingt ans plus tard.",
+   "annee": "1901",
+   "lieu": "Chutes du Niagara",
+   "statut": "vrai",
+   "statut_texte": "Exploit attesté par la presse et par les autorités du parc du Niagara.",
+   "article": {
+    "titre": "Annie Edson Taylor",
+    "url": "https://fr.wikipedia.org/wiki/Annie_Edson_Taylor"
+   }
+  },
+  {
+   "id": "jo-1900",
+   "categorie": "Sport",
+   "titre": "Les Jeux olympiques les plus étranges",
+   "accroche": "En 1900, à Paris, on décernait des médailles en pêche à la ligne et en tir au pigeon vivant.",
+   "recit": "Les Jeux de 1900, noyés dans l'Exposition universelle, durent cinq mois et comptent des épreuves disparues depuis : nage avec obstacles dans la Seine, nage sous l'eau, pelote basque, croquet, tir au canon et ballon de montgolfière. L'épreuve de tir au pigeon, la seule de l'histoire olympique à avoir tué des animaux, fit environ trois cents victimes. Beaucoup d'athlètes ignoraient participer aux Jeux, les épreuves étant annoncées comme des concours de l'Exposition. Certains ne l'ont appris que des décennies plus tard, quand le Comité olympique a reconstitué les palmarès.",
+   "annee": "1900",
+   "lieu": "Paris",
+   "statut": "vrai",
+   "statut_texte": "Épreuves réelles, figurant dans les rapports officiels de l'Exposition universelle.",
+   "article": {
+    "titre": "Jeux olympiques d'été de 1900",
+    "url": "https://fr.wikipedia.org/wiki/Jeux_olympiques_d%27%C3%A9t%C3%A9_de_1900"
+   }
+  },
+  {
+   "id": "eric-anguille",
+   "categorie": "Sport",
+   "titre": "Eric l'anguille",
+   "accroche": "Il avait appris à nager quatre mois plus tôt. Il a gagné sa série olympique sans adversaire.",
+   "recit": "Éric Moussambani, vingt-deux ans, représente la Guinée équatoriale aux Jeux de Sydney en 2000 grâce à une invitation réservée aux pays sans infrastructures. Il s'entraînait depuis huit mois dans une piscine d'hôtel de vingt mètres, accessible trois matins par semaine. Ses deux adversaires de série sont disqualifiés pour faux départ ; il nage donc seul le cent mètres nage libre, en une minute cinquante-deux, plus du double du temps du vainqueur, sous les encouragements du stade entier. Il n'est pas qualifié, mais l'image fait le tour du monde. Il est devenu entraîneur national de son pays.",
+   "annee": "2000",
+   "lieu": "Sydney, Australie",
+   "statut": "vrai",
+   "statut_texte": "Course réelle, diffusée en direct, dont le temps figure aux archives olympiques.",
+   "article": {
+    "titre": "Éric Moussambani",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89ric_Moussambani"
+   }
+  },
+  {
+   "id": "timeless-test",
+   "categorie": "Sport",
+   "titre": "Le match qui ne pouvait pas finir",
+   "accroche": "Douze jours de cricket, puis match nul parce que le bateau du retour partait.",
+   "recit": "En mars 1939, à Durban, l'Angleterre et l'Afrique du Sud disputent un test match sans limite de durée, formule alors prévue pour garantir un vainqueur. Le jeu s'étire sur douze jours, dont deux de repos et une journée perdue pour la pluie. Au dixième jour, l'Angleterre est en passe de réussir la plus grande chasse de l'histoire. Au douzième, l'équipe doit s'arrêter pour attraper son train vers Le Cap, où l'attend le dernier bateau pour l'Angleterre. Le match est déclaré nul. C'était le dernier test match sans limite de durée jamais disputé.",
+   "annee": "1939",
+   "lieu": "Durban, Afrique du Sud",
+   "statut": "vrai",
+   "statut_texte": "Rencontre officielle, consignée dans les annales du cricket international.",
+   "article": {
+    "titre": "Timeless Test",
+    "url": "https://fr.wikipedia.org/wiki/Timeless_Test"
+   }
+  },
+  {
+   "id": "futility",
+   "categorie": "Canulars",
+   "titre": "Le roman qui a prédit le Titanic",
+   "accroche": "Quatorze ans avant le naufrage, un romancier décrit un paquebot nommé Titan coulé par un iceberg.",
+   "recit": "En 1898, l'écrivain américain Morgan Robertson publie une nouvelle où un paquebot réputé insubmersible, le Titan, le plus grand du monde, heurte un iceberg en avril dans l'Atlantique Nord et coule faute de canots suffisants. Les coïncidences de nom, de taille, de saison et de cause sont frappantes. Elles s'expliquent largement : les dimensions, les vitesses et le nombre insuffisant de canots correspondaient à l'état réel de la construction navale de l'époque, et les collisions avec les glaces étaient le risque connu de la ligne. Robertson rejeta toute idée de prémonition en invoquant sa connaissance du métier de marin.",
+   "annee": "1898",
+   "lieu": "États-Unis",
+   "statut": "embelli",
+   "statut_texte": "Le roman existe et les ressemblances sont réelles, mais elles s'expliquent par l'état de la navigation de l'époque.",
+   "article": {
+    "titre": "Futility, or the Wreck of the Titan",
+    "url": "https://fr.wikipedia.org/wiki/Futility"
+   }
+  },
+  {
+   "id": "soeurs-fox",
+   "categorie": "Canulars",
+   "titre": "Les craquements qui fondèrent une religion",
+   "accroche": "Deux adolescentes faisaient craquer leurs orteils. Le spiritisme en est né.",
+   "recit": "En 1848, dans une ferme de l'État de New York, deux sœurs de onze et quatorze ans affirment communiquer avec l'esprit d'un colporteur assassiné au moyen de coups frappés. Le phénomène fait sensation, elles donnent des séances payantes et le spiritisme se répand en quelques années en Amérique puis en Europe, comptant à son apogée des millions d'adeptes. Quarante ans plus tard, en 1888, Margaret Fox avoue publiquement la supercherie devant une salle comble, démontrant sur scène comment elle produisait les craquements avec les articulations de ses orteils. Elle se rétractera l'année suivante.",
+   "annee": "1848",
+   "lieu": "Hydesville, État de New York",
+   "statut": "vrai",
+   "statut_texte": "Aveu public de 1888 documenté par la presse ; la rétractation ultérieure n'a convaincu personne.",
+   "article": {
+    "titre": "Sœurs Fox",
+    "url": "https://fr.wikipedia.org/wiki/S%C5%93urs_Fox"
+   }
+  },
+  {
+   "id": "houdini-mediums",
+   "categorie": "Personnages",
+   "titre": "Houdini contre les médiums",
+   "accroche": "Le plus grand illusionniste du monde a passé ses dernières années à démasquer les spirites.",
+   "recit": "Après la mort de sa mère en 1913, Harry Houdini consulte des médiums et comprend immédiatement les techniques employées, qui sont celles de son propre métier. Il se lance alors dans une campagne méthodique : il assiste aux séances déguisé, accompagné d'un journaliste et d'un policier, et démonte les trucages en public. Il témoigne devant le Congrès américain pour une loi contre les voyants payants. Son amitié avec Arthur Conan Doyle, spirite convaincu, se brise lorsque l'épouse de l'écrivain prétend transmettre un message de la mère de Houdini, rédigé en anglais, langue qu'elle ne parlait pas.",
+   "annee": "1920",
+   "lieu": "États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Campagne documentée par ses propres écrits et par les comptes rendus du Congrès américain.",
+   "article": {
+    "titre": "Harry Houdini",
+    "url": "https://fr.wikipedia.org/wiki/Harry_Houdini"
+   }
+  },
+  {
+   "id": "vert-scheele",
+   "categorie": "Histoire",
+   "titre": "Le vert qui tuait",
+   "accroche": "Papiers peints, robes et bonbons : le pigment le plus à la mode du XIXe siècle était à l'arsenic.",
+   "recit": "Mis au point en 1775, le vert de Scheele, un arsénite de cuivre, offre un vert éclatant qui ne passe pas, et il est bon marché. On en couvre des millions de rouleaux de papier peint, des robes de bal, des fleurs artificielles, des couvertures de livres et même certaines confiseries. Les ouvrières qui manipulaient le pigment tombaient malades, les chambres tapissées rendaient leurs occupants languissants, notamment par temps humide, des moisissures transformant l'arsenic en vapeur. Une hypothèse veut que le papier peint de Sainte-Hélène ait contribué à la mort de Napoléon, sans que cela soit démontré.",
+   "annee": "1775",
+   "lieu": "Europe",
+   "statut": "vrai",
+   "statut_texte": "Toxicité avérée et documentée dès le XIXe siècle ; le cas de Napoléon reste une hypothèse non établie.",
+   "article": {
+    "titre": "Vert de Scheele",
+    "url": "https://fr.wikipedia.org/wiki/Vert_de_Scheele"
+   }
+  },
+  {
+   "id": "chapelier-fou",
+   "categorie": "Histoire",
+   "titre": "Pourquoi le chapelier était fou",
+   "accroche": "L'expression vient du mercure utilisé pour feutrer les poils de lapin.",
+   "recit": "Pour transformer les poils de lapin ou de lièvre en feutre, les chapeliers employaient à partir du XVIIe siècle un procédé au nitrate de mercure. Les vapeurs, inhalées des années durant dans des ateliers mal ventilés, provoquaient tremblements, troubles de l'élocution, irritabilité extrême et confusion : l'hydrargyrisme, que l'on appelait aussi la maladie du chapelier. L'expression anglaise désignant une folie proverbiale date des années 1820, bien avant le personnage de Lewis Carroll, dont rien n'indique qu'il ait été inspiré par cette maladie. L'usage du mercure n'a été interdit en France qu'en 1898, et aux États-Unis en 1941.",
+   "annee": "XIXe siècle",
+   "lieu": "Europe et États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Intoxication professionnelle bien documentée ; le lien avec le personnage de Carroll est en revanche incertain.",
+   "article": {
+    "titre": "Hydrargyrisme",
+    "url": "https://fr.wikipedia.org/wiki/Hydrargyrisme"
+   }
+  },
+  {
+   "id": "proces-singe",
+   "categorie": "Histoire",
+   "titre": "Le procès du singe",
+   "accroche": "Un professeur du Tennessee jugé pour avoir enseigné l'évolution, dans un procès monté de toutes pièces.",
+   "recit": "En 1925, le Tennessee interdit l'enseignement de l'évolution dans les écoles publiques. Des notables de la petite ville de Dayton, cherchant à attirer l'attention sur leur commune en déclin, convainquent un jeune remplaçant, John Scopes, de se déclarer coupable pour provoquer un procès. L'opération réussit au-delà de leurs espérances : cent journalistes, la première retransmission radio en direct d'un procès américain, et l'affrontement de deux avocats célèbres. Scopes est condamné à cent dollars d'amende, peine annulée en appel pour vice de forme. La loi ne sera abrogée qu'en 1967.",
+   "annee": "1925",
+   "lieu": "Dayton, Tennessee",
+   "statut": "vrai",
+   "statut_texte": "Procès réel, mais délibérément provoqué par les notables locaux pour faire parler de la ville.",
+   "article": {
+    "titre": "Procès Scopes",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_Scopes"
+   }
+  },
+  {
+   "id": "tunnel-1880",
+   "categorie": "Lieux",
+   "titre": "Le tunnel sous la Manche de 1880",
+   "accroche": "Deux kilomètres creusés sous la mer, puis cent ans d'abandon pour cause de peur d'invasion.",
+   "recit": "En 1875, une convention franco-britannique autorise le percement d'un tunnel ferroviaire. Les travaux commencent des deux côtés avec un tunnelier à air comprimé remarquablement efficace, et près de deux kilomètres sont creusés côté anglais, autant côté français. En 1882, la presse et l'état-major britanniques s'alarment : un tunnel permettrait une invasion française par surprise. Une pétition rassemble des milliers de signatures, dont celles d'archevêques et d'écrivains. Les travaux sont arrêtés. Les galeries, encore visibles, ont servi d'abri pendant la Seconde Guerre mondiale. Le tunnel actuel n'ouvrira qu'en 1994.",
+   "annee": "1880",
+   "lieu": "Pas-de-Calais",
+   "statut": "vrai",
+   "statut_texte": "Chantier réel ; les galeries victoriennes existent toujours et ont été retrouvées lors des travaux modernes.",
+   "article": {
+    "titre": "Tunnel sous la Manche",
+    "url": "https://fr.wikipedia.org/wiki/Tunnel_sous_la_Manche"
+   }
+  },
+  {
+   "id": "dazzle",
+   "categorie": "Guerres",
+   "titre": "Les navires peints comme des tableaux cubistes",
+   "accroche": "Pour tromper les sous-marins, on a repeint des milliers de bateaux en zébrures criardes.",
+   "recit": "En 1917, face aux pertes causées par les sous-marins allemands, l'artiste britannique Norman Wilkinson propose non pas de cacher les navires, impossible en mer, mais de brouiller l'estimation de leur cap et de leur vitesse. Des milliers de bâtiments sont peints de bandes géométriques contrastées, chaque motif étant unique pour éviter toute reconnaissance. Les maquettes sont testées au périscope dans un studio tenu par des étudiantes de la Royal Academy. L'efficacité réelle n'a jamais été statistiquement démontrée, mais le camouflage remontait le moral des équipages, argument retenu par l'Amirauté.",
+   "annee": "1917",
+   "lieu": "Royaume-Uni",
+   "statut": "vrai",
+   "statut_texte": "Programme réel appliqué à des milliers de navires ; son efficacité militaire n'a jamais été prouvée.",
+   "article": {
+    "titre": "Camouflage dazzle",
+    "url": "https://fr.wikipedia.org/wiki/Camouflage_dazzle"
+   }
+  },
+  {
+   "id": "arbres-observation",
+   "categorie": "Guerres",
+   "titre": "Les faux arbres d'observation",
+   "accroche": "On remplaçait un arbre déchiqueté par une copie en acier, pendant la nuit, au même endroit.",
+   "recit": "Dès 1915, les sections de camouflage françaises puis britanniques repèrent un arbre mort isolé dans le no man's land, le photographient sous tous les angles, puis fabriquent en atelier une réplique creuse en acier recouverte d'écorce véritable. Une nuit, sous couvert d'un bombardement destiné à masquer le bruit, des sapeurs abattent l'arbre original et installent la copie exactement à sa place, reliée aux tranchées par un boyau. Un observateur s'y tient debout des heures, l'œil à une fente. Plusieurs de ces arbres, dont certains sont conservés dans des musées, ont fonctionné des semaines sans être repérés.",
+   "annee": "1915",
+   "lieu": "Front de l'Ouest",
+   "statut": "vrai",
+   "statut_texte": "Technique attestée, avec des exemplaires conservés notamment en Australie et en Belgique.",
+   "article": {
+    "titre": "Camouflage militaire",
+    "url": "https://fr.wikipedia.org/wiki/Camouflage_militaire"
+   }
+  },
+  {
+   "id": "bataille-los-angeles",
+   "categorie": "Guerres",
+   "titre": "La bataille de Los Angeles",
+   "accroche": "Mille quatre cents obus tirés une nuit entière contre un objet jamais identifié.",
+   "recit": "Dans la nuit du 24 au 25 février 1942, moins de trois mois après Pearl Harbor et au lendemain du bombardement d'une raffinerie californienne par un sous-marin japonais, l'alerte est donnée à Los Angeles. Les projecteurs s'allument, la DCA ouvre le feu et tire environ mille quatre cents obus pendant plusieurs heures. Aucun avion n'est abattu, aucun appareil ennemi n'est retrouvé. Cinq personnes meurent, d'accidents de voiture dans le black-out et de crises cardiaques. Le ministère de la Marine parle dès le lendemain de fausse alerte liée à la nervosité, l'armée de terre affirme le contraire. L'épisode nourrit depuis les récits d'ovnis.",
+   "annee": "1942",
+   "lieu": "Los Angeles, États-Unis",
+   "statut": "dispute",
+   "statut_texte": "Le tir de barrage est avéré ; la nature de l'objet, s'il y en avait un, n'a jamais été établie.",
+   "article": {
+    "titre": "Bataille de Los Angeles",
+    "url": "https://fr.wikipedia.org/wiki/Bataille_de_Los_Angeles"
+   }
+  },
+  {
+   "id": "kentucky-meat",
+   "categorie": "Lieux",
+   "titre": "La pluie de viande du Kentucky",
+   "accroche": "Des morceaux de chair sont tombés du ciel sur un jardin, par temps clair.",
+   "recit": "Le 3 mars 1876, une fermière du comté de Bath, dans le Kentucky, fabrique du savon dans sa cour quand des flocons de viande de la taille de flocons de neige tombent du ciel sans nuage. Des échantillons sont envoyés à plusieurs laboratoires. Les analyses identifient du tissu pulmonaire et musculaire de cheval ou de nourrisson humain, résultats contradictoires selon les examinateurs. L'explication retenue est celle d'un vol de vautours qui, selon une habitude attestée de ces oiseaux, auraient régurgité collectivement en vol pour s'alléger. Deux habitants auraient goûté les morceaux et les auraient trouvés proches du mouton.",
+   "annee": "1876",
+   "lieu": "Kentucky, États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Événement rapporté par plusieurs journaux et confirmé par des analyses d'échantillons conservés.",
+   "article": {
+    "titre": "Pluie de viande du Kentucky",
+    "url": "https://fr.wikipedia.org/wiki/Pluie_de_viande_du_Kentucky"
+   }
+  },
+  {
+   "id": "dahu",
+   "categorie": "Canulars",
+   "titre": "La chasse au dahu",
+   "accroche": "Un animal aux pattes plus courtes d'un côté, inventé pour faire marcher les nouveaux venus.",
+   "recit": "Le dahu est un animal imaginaire des montagnes françaises et suisses, décrit comme ayant les deux pattes d'un flanc plus courtes que celles de l'autre, ce qui l'obligerait à tourner toujours dans le même sens autour des pentes. La tradition consiste à emmener une personne crédule de nuit sur un sentier, à lui faire tenir un sac ouvert tandis que les autres prétendent rabattre la bête, puis à rentrer se coucher. Attestée depuis le XIXe siècle, la plaisanterie a des équivalents dans de nombreux pays, du snipe hunt américain à la chasse au wampus. Un musée alpin lui consacre une vitrine.",
+   "annee": "XIXe siècle",
+   "lieu": "Alpes",
+   "statut": "legende",
+   "statut_texte": "Animal imaginaire ; seule la tradition de la chasse est bien réelle.",
+   "article": {
+    "titre": "Dahu",
+    "url": "https://fr.wikipedia.org/wiki/Dahu"
+   }
+  },
+  {
+   "id": "eurovision-69",
+   "categorie": "Histoire",
+   "titre": "Les quatre gagnants d'Eurovision",
+   "accroche": "En 1969, quatre pays à égalité, aucune règle de départage, quatre trophées à fabriquer en urgence.",
+   "recit": "Le concours de 1969, organisé à Madrid sous Franco, s'achève avec quatre pays à dix-huit points : l'Espagne, le Royaume-Uni, les Pays-Bas et la France. Le règlement n'avait rien prévu. Les quatre sont déclarés vainqueurs ; il n'existait qu'une médaille, et les trois autres furent remises plus tard. L'Autriche, la Finlande, la Norvège, le Portugal et la Suède boycottèrent l'édition suivante, autant pour ce fiasco que pour le contexte politique espagnol. Une règle de départage fut introduite dès 1970, modifiée depuis à plusieurs reprises.",
+   "annee": "1969",
+   "lieu": "Madrid, Espagne",
+   "statut": "vrai",
+   "statut_texte": "Résultat officiel du concours, à l'origine de la règle de départage actuelle.",
+   "article": {
+    "titre": "Concours Eurovision de la chanson 1969",
+    "url": "https://fr.wikipedia.org/wiki/Concours_Eurovision_de_la_chanson_1969"
+   }
+  },
+  {
+   "id": "poisson-avril",
+   "categorie": "Histoire",
+   "titre": "D'où vient le poisson d'avril",
+   "accroche": "Personne ne sait vraiment, et les explications les plus répandues sont sans doute fausses.",
+   "recit": "L'explication la plus citée veut que l'édit de Roussillon de 1564, fixant le début de l'année au 1er janvier, ait laissé les retardataires fêter la nouvelle année au 1er avril, moqués par de faux cadeaux. Les historiens la rejettent : la date du nouvel an variait selon les régions, le changement fut progressif, et la tradition des farces est attestée ailleurs en Europe avant l'édit. L'origine du poisson lui-même reste obscure : on a invoqué le carême, le signe des Poissons, ou l'ouverture de la pêche. La coutume existe en Allemagne, en Écosse et en Inde, sous des formes voisines et à des dates proches.",
+   "annee": "1564",
+   "lieu": "Europe",
+   "statut": "mythe",
+   "statut_texte": "La coutume est réelle, mais l'origine par l'édit de Roussillon est une explication tardive et infondée.",
+   "article": {
+    "titre": "Poisson d'avril",
+    "url": "https://fr.wikipedia.org/wiki/Poisson_d%27avril"
+   }
+  },
+  {
+   "id": "kraken",
+   "categorie": "Animaux",
+   "titre": "Le kraken existait vraiment",
+   "accroche": "Les marins décrivaient un monstre à bras. Il a fallu attendre 2004 pour le photographier vivant.",
+   "recit": "Les récits scandinaves du kraken, créature capable de saisir un navire, ont longtemps été classés parmi les fables de marins. Les échouages de calmars géants au XIXe siècle apportent les premières carcasses, et l'espèce Architeuthis dux est décrite en 1857. Mais personne n'en observe un vivant avant 2004, quand deux chercheurs japonais photographient un spécimen à neuf cents mètres de profondeur, au large des îles Ogasawara. Le premier film d'un individu vivant date de 2012. L'animal peut atteindre treize mètres et possède les plus grands yeux du règne animal, de la taille d'une assiette.",
+   "annee": "2004",
+   "lieu": "Océan Pacifique",
+   "statut": "embelli",
+   "statut_texte": "Le calmar géant existe et a été filmé ; il n'a jamais coulé de navire.",
+   "article": {
+    "titre": "Architeuthis",
+    "url": "https://fr.wikipedia.org/wiki/Architeuthis"
+   }
+  },
+  {
+   "id": "cimetiere-elephants",
+   "categorie": "Animaux",
+   "titre": "Le cimetière des éléphants",
+   "accroche": "Aucun lieu où les éléphants iraient mourir n'a jamais été trouvé.",
+   "recit": "La croyance en un endroit secret où les vieux éléphants se rendraient pour mourir, laissant des monceaux d'ivoire, a motivé d'innombrables expéditions coloniales et nourri la littérature d'aventure. Les biologistes n'en ont jamais trouvé la moindre trace. L'origine probable du mythe tient à des accumulations naturelles d'ossements autour des points d'eau, où les animaux affaiblis se rassemblent en période de sécheresse, et au fait que les éléphants manifestent un intérêt marqué pour les os de leurs congénères, qu'ils touchent et déplacent avec la trompe, comportement réel mais très différent d'un rite funéraire.",
+   "annee": "XIXe siècle",
+   "lieu": "Afrique",
+   "statut": "mythe",
+   "statut_texte": "Mythe sans fondement ; l'intérêt des éléphants pour les ossements est en revanche un comportement observé.",
+   "article": {
+    "titre": "Éléphant",
+    "url": "https://fr.wikipedia.org/wiki/%C3%89l%C3%A9phant"
+   }
+  },
+  {
+   "id": "chats-ermitage",
+   "categorie": "Animaux",
+   "titre": "Les chats salariés du musée",
+   "accroche": "Depuis 1745, une cinquantaine de chats sont employés à l'Ermitage pour protéger les collections.",
+   "recit": "L'impératrice Élisabeth Ire fait venir en 1745 des chats de Kazan, réputés pour leur efficacité contre les rats qui rongeaient les boiseries du palais d'Hiver. Catherine II les maintient en leur accordant le statut de gardiens. La tradition n'a été interrompue que pendant le siège de Leningrad, où les animaux disparurent. Deux wagons de chats furent envoyés en 1945 pour rétablir la situation. Aujourd'hui, une cinquantaine vivent dans les sous-sols du musée, avec vétérinaire, budget et trois employés à temps plein. Ils ne sont pas admis dans les salles d'exposition.",
+   "annee": "1745",
+   "lieu": "Saint-Pétersbourg, Russie",
+   "statut": "vrai",
+   "statut_texte": "Tradition réelle, documentée et toujours en vigueur au musée de l'Ermitage.",
+   "article": {
+    "titre": "Musée de l'Ermitage",
+    "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Ermitage"
+   }
+  },
+  {
+   "id": "moai-marchent",
+   "categorie": "Lieux",
+   "titre": "Les statues qui marchaient",
+   "accroche": "Selon la tradition orale de Rapa Nui, les moaï se sont rendus seuls à leur emplacement.",
+   "recit": "Les habitants de l'île de Pâques ont toujours affirmé que les statues avaient marché depuis la carrière jusqu'à leurs plateformes. Les archéologues y voyaient une image poétique et supposaient un transport allongé sur des rondins, ce qui impliquait une déforestation massive. En 2012, une équipe a testé l'hypothèse littérale : avec trois équipes de cordes tirant alternativement, une réplique de cinq tonnes avance debout par un dandinement rythmé, à raison d'une centaine de mètres par heure. La forme ventrue et le centre de gravité bas des moaï non érigés correspondent exactement à ce mode de déplacement.",
+   "annee": "2012",
+   "lieu": "Île de Pâques",
+   "statut": "vrai",
+   "statut_texte": "Hypothèse confirmée expérimentalement en 2012, en accord avec la tradition orale locale.",
+   "article": {
+    "titre": "Moaï",
+    "url": "https://fr.wikipedia.org/wiki/Moa%C3%AF"
+   }
+  },
+  {
+   "id": "taos",
+   "categorie": "Lieux",
+   "titre": "Le bourdonnement de Taos",
+   "accroche": "Deux pour cent des habitants entendent un grondement grave que les appareils ne captent pas.",
+   "recit": "Depuis les années 1990, des habitants de la petite ville de Taos, au Nouveau-Mexique, rapportent un bourdonnement continu, comparé à un moteur diesel au loin, surtout perceptible à l'intérieur et la nuit. Une étude menée par plusieurs universités en 1993 a équipé la zone de capteurs sans identifier de source acoustique correspondant aux descriptions. Environ deux pour cent de la population se dit affectée. Des phénomènes comparables sont signalés à Bristol, à Windsor en Ontario et ailleurs. Les hypothèses vont des émissions otoacoustiques internes aux infrasons industriels, sans conclusion générale.",
+   "annee": "1993",
+   "lieu": "Taos, Nouveau-Mexique",
+   "statut": "dispute",
+   "statut_texte": "Les témoignages sont nombreux et constants ; aucune source physique n'a été identifiée.",
+   "article": {
+    "titre": "Bourdonnement",
+    "url": "https://fr.wikipedia.org/wiki/Bourdonnement_(ph%C3%A9nom%C3%A8ne)"
+   }
+  },
+  {
+   "id": "ver-solitaire",
+   "categorie": "Canulars",
+   "titre": "Le régime au ver solitaire",
+   "accroche": "On a longtemps cru que des pilules de ténia étaient vendues pour maigrir. Les preuves manquent.",
+   "recit": "Des publicités du début du XXe siècle vantant des pastilles amaigrissantes au ténia circulent abondamment, notamment en ligne. Les historiens de la médecine n'ont cependant retrouvé aucun produit authentique de ce type, ni aucun cas documenté d'ingestion volontaire à des fins esthétiques à cette époque. Les affiches les plus reproduites semblent être des créations modernes ou des publicités pour des vermifuges, détournées de leur sens. La pratique existe en revanche de façon marginale aujourd'hui, avec des produits vendus illégalement en ligne, et les autorités sanitaires mettent en garde contre ses conséquences graves.",
+   "annee": "XXe siècle",
+   "lieu": "États-Unis et Europe",
+   "statut": "mythe",
+   "statut_texte": "Les publicités anciennes citées ne sont pas authentifiées ; la pratique moderne illégale, elle, est réelle.",
+   "article": {
+    "titre": "Taenia",
+    "url": "https://fr.wikipedia.org/wiki/Taenia"
+   }
+  },
+  {
+   "id": "tour-pise",
+   "categorie": "Lieux",
+   "titre": "La tour qui penche depuis le début",
+   "accroche": "Elle a commencé à s'incliner avant même d'atteindre le troisième étage.",
+   "recit": "Commencée en 1173, la tour de Pise s'incline dès le chantier, le sol argileux et instable cédant sous un côté. Les travaux sont interrompus près d'un siècle par les guerres, ce qui sauve l'édifice : le terrain a le temps de se tasser. Les architectes suivants tentent de corriger en construisant les étages supérieurs légèrement courbes, si bien que la tour est en réalité bananée. L'inclinaison atteint cinq degrés et demi en 1990, date de sa fermeture au public. Onze ans de travaux, consistant à retirer du sol sous le côté haut, l'ont ramenée à moins de quatre degrés, la stabilisant pour deux siècles.",
+   "annee": "1173",
+   "lieu": "Pise, Italie",
+   "statut": "vrai",
+   "statut_texte": "Inclinaison documentée dès le chantier médiéval ; stabilisation achevée en 2001.",
+   "article": {
+    "titre": "Tour de Pise",
+    "url": "https://fr.wikipedia.org/wiki/Tour_de_Pise"
+   }
+  },
+  {
+   "id": "dentier-washington",
+   "categorie": "Personnages",
+   "titre": "Les dents de George Washington",
+   "accroche": "Elles n'étaient pas en bois, et leur origine réelle est bien plus dérangeante.",
+   "recit": "Le premier président américain a perdu presque toutes ses dents avant cinquante-sept ans et portait plusieurs appareils successifs. Aucun n'était en bois, contrairement à la croyance répandue, née de la coloration et des fissures du matériau vieilli. Ils étaient faits d'ivoire d'hippopotame, de métal, de dents de vache et de dents humaines. Son livre de comptes indique qu'il a acheté en 1784 neuf dents à des personnes qu'il tenait en esclavage, pour une somme dérisoire. Le musée de Mount Vernon expose aujourd'hui un dentier et documente cette origine, longtemps passée sous silence.",
+   "annee": "1784",
+   "lieu": "Virginie, États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Composition établie par analyse des prothèses conservées ; l'achat de dents figure dans ses propres registres.",
+   "article": {
+    "titre": "George Washington",
+    "url": "https://fr.wikipedia.org/wiki/George_Washington"
+   }
+  },
+  {
+   "id": "malaria-nobel",
+   "categorie": "Histoire",
+   "titre": "Le Nobel le plus discuté",
+   "accroche": "En 1927, un prix de médecine a récompensé le fait d'inoculer le paludisme aux malades.",
+   "recit": "Le psychiatre autrichien Julius Wagner-Jauregg observe que des patients atteints de paralysie générale, stade terminal de la syphilis alors incurable et mortel, s'améliorent après une forte fièvre. Il entreprend dès 1917 de leur inoculer volontairement le paludisme, dont la fièvre élevée détruit le tréponème, puis traite le paludisme à la quinine. Le taux de rémission atteint trente pour cent, là où la maladie tuait à coup sûr, mais le traitement lui-même tuait environ un patient sur sept. Il reçoit le Nobel en 1927. La méthode disparaît avec la pénicilline dans les années 1940.",
+   "annee": "1927",
+   "lieu": "Vienne, Autriche",
+   "statut": "vrai",
+   "statut_texte": "Traitement réel, récompensé par le Nobel, abandonné dès que la pénicilline fut disponible.",
+   "article": {
+    "titre": "Julius Wagner-Jauregg",
+    "url": "https://fr.wikipedia.org/wiki/Julius_Wagner-Jauregg"
+   }
+  },
+  {
+   "id": "radio-orson",
+   "categorie": "Canulars",
+   "titre": "La panique qui n'a pas eu lieu",
+   "accroche": "L'émission d'Orson Welles aurait affolé l'Amérique. Les chiffres racontent autre chose.",
+   "recit": "Le 30 octobre 1938, la dramatique radiophonique adaptant La Guerre des mondes est présentée comme ayant jeté des millions d'Américains dans la rue. Les travaux d'historiens des médias ont montré que l'audience réelle était faible, l'émission concurrente écrasant les scores, et que les hôpitaux et la police n'ont enregistré aucune hausse notable d'appels. La panique a surtout été fabriquée par la presse écrite du lendemain, en difficulté face à la radio publicitaire et heureuse de démontrer son irresponsabilité. L'épisode est devenu, par un retournement ironique, un cas d'école sur la fabrication des rumeurs médiatiques.",
+   "annee": "1938",
+   "lieu": "États-Unis",
+   "statut": "mythe",
+   "statut_texte": "L'émission a existé ; l'ampleur de la panique est une construction de la presse écrite concurrente.",
+   "article": {
+    "titre": "La Guerre des mondes (radio)",
+    "url": "https://fr.wikipedia.org/wiki/La_Guerre_des_mondes_(radio)"
+   }
+  },
+  {
+   "id": "sinterklaas",
+   "categorie": "Histoire",
+   "titre": "Le Père Noël n'est pas né chez Coca-Cola",
+   "accroche": "Son costume rouge existait depuis des décennies quand la marque s'en est emparée.",
+   "recit": "On répète souvent que Coca-Cola a inventé le Père Noël rouge et blanc dans ses publicités de 1931. Les illustrations antérieures contredisent cette affirmation : le dessinateur Thomas Nast le représente en rouge dès les années 1870 dans Harper's Weekly, et d'autres marques de boissons l'utilisaient déjà en rouge dans les années 1920. Coca-Cola a en revanche considérablement fixé et diffusé son apparence actuelle, par la constance d'une campagne menée trente ans avec le même illustrateur, Haddon Sundblom, qui prenait d'abord un ami retraité pour modèle, puis son propre reflet.",
+   "annee": "1931",
+   "lieu": "États-Unis",
+   "statut": "mythe",
+   "statut_texte": "La marque a popularisé une image existante, elle ne l'a pas créée.",
+   "article": {
+    "titre": "Père Noël",
+    "url": "https://fr.wikipedia.org/wiki/P%C3%A8re_No%C3%ABl"
+   }
+  },
+  {
+   "id": "guerre-oreille",
+   "categorie": "Guerres",
+   "titre": "La guerre de l'oreille de Jenkins",
+   "accroche": "Un capitaine brandit son oreille coupée au Parlement, et deux empires entrent en guerre.",
+   "recit": "En 1731, le capitaine britannique Robert Jenkins voit son navire arraisonné par des garde-côtes espagnols au large de Cuba, soupçonné de contrebande. Son oreille est tranchée. Sept ans plus tard, dans un climat de tension commerciale, il est convoqué devant la Chambre des communes où il aurait présenté l'oreille conservée dans un bocal. Le récit enflamme l'opinion et le gouvernement, réticent, finit par déclarer la guerre à l'Espagne en 1739. Le conflit durera neuf ans et se fondra dans la guerre de Succession d'Autriche. L'épisode du bocal au Parlement n'est attesté par aucun compte rendu officiel.",
+   "annee": "1739",
+   "lieu": "Caraïbes et Europe",
+   "statut": "embelli",
+   "statut_texte": "La guerre est réelle et l'oreille coupée attestée ; la scène du bocal au Parlement n'est pas documentée.",
+   "article": {
+    "titre": "Guerre de l'oreille de Jenkins",
+    "url": "https://fr.wikipedia.org/wiki/Guerre_de_l%27oreille_de_Jenkins"
+   }
+  },
+  {
+   "id": "boston-tea",
+   "categorie": "Histoire",
+   "titre": "Le thé de Boston coûtait moins cher",
+   "accroche": "La révolte n'a pas éclaté contre une hausse du prix du thé, mais contre une baisse.",
+   "recit": "On résume souvent la Boston Tea Party par un refus de la hausse des taxes. En réalité, le Tea Act de 1773 abaissait le prix du thé pour les colons, en autorisant la Compagnie des Indes orientales, au bord de la faillite, à vendre directement sans passer par les intermédiaires londoniens. C'est précisément ce qui provoqua la colère : le thé légal devenait moins cher que le thé de contrebande néerlandais dont vivaient les marchands coloniaux, et la mesure installait un monopole tout en maintenant une taxe votée sans représentation américaine. Le principe comptait plus que le tarif.",
+   "annee": "1773",
+   "lieu": "Boston, États-Unis",
+   "statut": "embelli",
+   "statut_texte": "Faits établis par les historiens ; le récit scolaire d'une simple hausse des taxes est inexact.",
+   "article": {
+    "titre": "Boston Tea Party",
+    "url": "https://fr.wikipedia.org/wiki/Boston_Tea_Party"
+   }
+  },
+  {
+   "id": "parachute-reichelt",
+   "categorie": "Personnages",
+   "titre": "Le tailleur volant",
+   "accroche": "Il avait promis de tester son parachute avec un mannequin. Il a sauté lui-même.",
+   "recit": "Franz Reichelt, tailleur autrichien installé à Paris, met au point un costume-parachute pour les aviateurs. Ses essais avec des mannequins depuis une cour d'immeuble échouent systématiquement, mais il attribue les échecs à la faible hauteur. En février 1912, il obtient l'autorisation de la préfecture d'expérimenter depuis le premier étage de la tour Eiffel, en précisant qu'il utiliserait un mannequin. Arrivé sur place devant la presse et les caméras, il annonce qu'il sautera en personne, malgré les objections de ses amis et des gendarmes. Le film de sa préparation, de son hésitation d'une quarantaine de secondes et du saut existe toujours.",
+   "annee": "1912",
+   "lieu": "Paris",
+   "statut": "vrai",
+   "statut_texte": "Épisode filmé par les actualités Pathé et couvert par la presse du lendemain.",
+   "article": {
+    "titre": "Franz Reichelt",
+    "url": "https://fr.wikipedia.org/wiki/Franz_Reichelt"
+   }
+  },
+  {
+   "id": "vol-tour-eiffel",
+   "categorie": "Sport",
+   "titre": "L'avion passé sous la tour Eiffel",
+   "accroche": "En 1944, un pilote américain fait voler son chasseur entre les piliers, pour le pari.",
+   "recit": "Le 15 août 1944, quelques jours avant la libération de Paris, le lieutenant William Overstreet poursuit un chasseur allemand qui, pour le semer, passe sous l'arche de la tour Eiffel. Overstreet le suit, essuie le feu de la DCA et abat son adversaire. L'épisode, longtemps raconté par les témoins parisiens et par le pilote lui-même, n'a jamais été confirmé par un document d'archives militaires. Une autre traversée, celle du pilote français Léon Collot en 1926, est en revanche documentée, tout comme celle du Normand Pierre Lefebvre dans les années 1980, sanctionnée par un retrait de licence.",
+   "annee": "1944",
+   "lieu": "Paris",
+   "statut": "dispute",
+   "statut_texte": "Le récit d'Overstreet repose sur des témoignages ; d'autres passages sous la tour sont mieux documentés.",
+   "article": {
+    "titre": "Tour Eiffel",
+    "url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+   }
+  },
+  {
+   "id": "lady-godiva",
+   "categorie": "Histoire",
+   "titre": "La chevauchée de Lady Godiva",
+   "accroche": "Elle a existé et possédait Coventry. Sa chevauchée nue, elle, apparaît deux siècles plus tard.",
+   "recit": "Godgifu, aristocrate anglo-saxonne du XIe siècle, est attestée par des chartes : elle possédait des terres considérables et fonda plusieurs monastères, dont celui de Coventry. Le récit de la chevauchée nue à travers la ville, pour obtenir de son mari une réduction des impôts, n'apparaît qu'au XIIIe siècle, deux cents ans après sa mort, sous la plume de chroniqueurs de Saint-Albans. Le personnage du voyeur Tom, qui en aurait perdu la vue, est une addition du XVIIe siècle. La légende a produit une tradition locale, des processions, une marque de chocolat et une chanson.",
+   "annee": "XIe siècle",
+   "lieu": "Coventry, Angleterre",
+   "statut": "legende",
+   "statut_texte": "La personne est historique ; la chevauchée est une légende apparue deux siècles après sa mort.",
+   "article": {
+    "titre": "Lady Godiva",
+    "url": "https://fr.wikipedia.org/wiki/Lady_Godiva"
+   }
+  },
+  {
+   "id": "ketchup-medicament",
+   "categorie": "Histoire",
+   "titre": "Le ketchup vendu en pilules",
+   "accroche": "Dans les années 1830, la tomate était un médicament breveté contre la diarrhée.",
+   "recit": "Un médecin de l'Ohio, John Cook Bennett, publie en 1834 des articles affirmant que la tomate guérit la diarrhée, l'indigestion et la jaunisse. Un entrepreneur en tire des pilules d'extrait de tomate, vendues comme remède breveté avec un succès considérable, bientôt concurrencées par des imitations. Une guerre publicitaire éclate entre fabricants, chacun accusant l'autre de vendre des pilules sans tomate, ce qui était souvent vrai. La bulle éclate à la fin des années 1830, discréditant le produit. Elle a toutefois contribué à faire accepter la tomate aux États-Unis, où on la soupçonnait encore d'être toxique.",
+   "annee": "1834",
+   "lieu": "États-Unis",
+   "statut": "vrai",
+   "statut_texte": "Épisode documenté par la presse médicale et publicitaire américaine des années 1830.",
+   "article": {
+    "titre": "Ketchup",
+    "url": "https://fr.wikipedia.org/wiki/Ketchup"
+   }
+  },
+  {
+   "id": "nez-sphinx",
+   "categorie": "Histoire",
+   "titre": "Le nez du Sphinx",
+   "accroche": "Ce ne sont pas les canons de Bonaparte qui l'ont emporté : il manquait déjà des siècles avant.",
+   "recit": "La légende attribue la mutilation du Sphinx de Gizeh aux artilleurs de l'expédition d'Égypte de 1798, qui s'en seraient servi comme cible. Des dessins du voyageur danois Frederic Louis Norden, réalisés en 1737 et publiés en 1755, soit plus de quarante ans avant l'arrivée de Bonaparte, montrent déjà le monument sans nez. Un chroniqueur arabe du XVe siècle rapporte par ailleurs qu'un religieux aurait mutilé la statue vers 1378 parce que des paysans lui faisaient des offrandes. L'examen de la cassure, par ailleurs, suggère un travail au burin plutôt qu'un impact d'obus.",
+   "annee": "1798",
+   "lieu": "Gizeh, Égypte",
+   "statut": "mythe",
+   "statut_texte": "Réfuté par des gravures antérieures à l'expédition d'Égypte et par l'examen de la pierre.",
+   "article": {
+    "titre": "Sphinx de Gizeh",
+    "url": "https://fr.wikipedia.org/wiki/Sphinx_de_Gizeh"
+   }
   }
  ]
 }

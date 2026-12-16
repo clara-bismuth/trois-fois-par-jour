@@ -6,6 +6,7 @@ const fs = require('fs')
 const path = require('path')
 const racine = __dirname
 const testerLiens = process.argv.includes('--liens')
+const testerWiki = process.argv.includes('--wikipedia')
 
 let erreurs = 0, alertes = 0
 const ko = m => { erreurs++; console.log('  ERREUR   ' + m) }
@@ -26,9 +27,10 @@ const urls = new Set()
 function relever(e, ou) {
   for (const champ of ['ecouter', 'voir', 'lire']) {
     for (const c of e[champ] || []) {
-      if (!c.url || !/^https:\/\//.test(c.url)) ko(`${ou} : lien ${champ} absent ou non sécurisé`)
-      else if (/google\.com\/search|bing\.com|duckduckgo|\/search\?/.test(c.url)) ko(`${ou} : lien de recherche interdit — ${c.url}`)
-      else urls.add(c.url)
+      // Une référence sans adresse est volontaire : la fiche l'affiche sans lien.
+      if (c.url && !/^https:\/\//.test(c.url)) ko(`${ou} : lien ${champ} non sécurisé — ${c.url}`)
+      else if (c.url && /google\.com\/search|bing\.com|duckduckgo|\/search\?/.test(c.url)) ko(`${ou} : lien de recherche interdit — ${c.url}`)
+      else if (c.url) urls.add(c.url)
       if (!c.titre) ko(`${ou} : entrée ${champ} sans titre`)
     }
   }
@@ -119,7 +121,57 @@ async function verifierLiens() {
   console.log(`\n  liens morts : ${morts}`)
 }
 
+// Contrôle chaque entrée contre l'article réel de Wikipédia.
+// À lancer depuis une machine qui a accès à fr.wikipedia.org.
+async function intro(titre) {
+  const u = 'https://fr.wikipedia.org/w/api.php?action=query&format=json&redirects=1'
+    + '&prop=extracts&exintro=1&explaintext=1&titles=' + encodeURIComponent(titre)
+  const r = await fetch(u, { headers: { 'User-Agent': 'trois-fois-par-jour/1.0 (verification)' } })
+  if (!r.ok) throw new Error('HTTP ' + r.status)
+  const j = await r.json()
+  const page = Object.values(j.query.pages)[0]
+  if (!page || page.missing !== undefined) return null
+  return { titre: page.title, texte: page.extract || '' }
+}
+
+function anneeDe(a) {
+  const m = String(a).match(/\d{1,4}/)
+  return m ? m[0] : null
+}
+
+async function verifierWikipedia() {
+  const lots = [
+    ['dates.json', e => e.wikipedia || e.evenement, e => `${e.annee} — ${e.evenement}`, true],
+    ['artistes.json', e => e.wikipedia || e.nom, e => e.nom, false],
+  ]
+  for (const [f, titreDe, label, verifierAnnee] of lots) {
+    const d = lire(f)
+    if (!d) continue
+    console.log(`\nWikipédia : ${f} (${d.length} entrées)`)
+    let absents = 0, annees = 0
+    for (let i = 0; i < d.length; i += 4) {
+      await Promise.all(d.slice(i, i + 4).map(async e => {
+        try {
+          const a = await intro(titreDe(e))
+          if (!a) { absents++; return ko(`article introuvable : « ${titreDe(e)} » pour ${label(e)}`) }
+          if (verifierAnnee) {
+            const an = anneeDe(e.annee)
+            if (an && !a.texte.includes(an)) {
+              annees++
+              hm(`année ${e.annee} absente de l'intro de « ${a.titre} » pour ${label(e)}`)
+            }
+          }
+        } catch (err) { hm(`vérification impossible pour ${label(e)} : ${err.message}`) }
+      }))
+      process.stdout.write(`\r  vérifiées ${Math.min(i + 4, d.length)}/${d.length}`)
+      await new Promise(r => setTimeout(r, 120))
+    }
+    console.log(`\n  articles introuvables : ${absents} · années à revoir : ${annees}`)
+  }
+}
+
 ;(async () => {
+  if (testerWiki) await verifierWikipedia()
   if (testerLiens) await verifierLiens()
   console.log(`\n${erreurs} erreur(s), ${alertes} point(s) à voir\n`)
   process.exit(erreurs ? 1 : 0)
