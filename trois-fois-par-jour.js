@@ -1484,6 +1484,17 @@ const SCRIPT_PAGE = String.raw`
     return String(texte).split(/\n+/).filter(function (p) { return p.trim(); })
       .map(function (p) { return '<p>' + esc(p.trim()) + '</p>'; }).join('');
   }
+  // L'article est visible d'emblée ; les sources sont repliées dessous.
+  function blocArticle(t, k) {
+    return '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">L\u2019article</p>' +
+      zoneWiki(t, k, 'article', 'article') + '</div>';
+  }
+  function blocSources(t, k, partieLiens) {
+    return '<div class="bloc">' + volet('Sources et liens',
+      zoneWiki(t, k, 'lire') + zoneWiki(t, k, partieLiens, 'liens') +
+      '<p class="etiquette" style="margin:14px 0 6px">Pour aller plus loin</p>' +
+      zoneWiki(t, k, 'voisins', 'voisins')) + '</div>';
+  }
   function zoneWiki(t, k, partie, classe) { return '<div class="' + (classe || '') + '" data-wiki="' + t + '|' + k + '" data-part="' + partie + '"></div>'; }
   function corpsMot(e, k) {
     var lemme = e.lemme || String(e.mot).toLowerCase();
@@ -1507,10 +1518,8 @@ const SCRIPT_PAGE = String.raw`
       blocEcoute(e) +
       blocVoir(e) +
       blocLivres(e) +
-      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">Sources</p>' + zoneWiki('date', k, 'lire') +
-        zoneWiki('date', k, 'liens', 'liens') +
-        volet('L\u2019article de Wikipédia', zoneWiki('date', k, 'article', 'article')) +
-        volet('Pour aller plus loin', zoneWiki('date', k, 'voisins', 'voisins')) + '</div>';
+      blocArticle('date', k) +
+      blocSources('date', k, 'liens');
   }
   function corpsArtiste(e, k) {
     var meta = [e.discipline, e.pays, e.epoque].filter(Boolean).join(' · ');
@@ -1523,12 +1532,11 @@ const SCRIPT_PAGE = String.raw`
       blocEcoute(e) +
       blocVoir(e) +
       blocLivres(e) +
-      '<div class="bloc"><p class="etiquette" style="margin-bottom:4px">Sources</p>' + zoneWiki('artiste', k, 'lire') +
-        zoneWiki('artiste', k, 'musees', 'liens') +
+      '<div class="bloc">' +
         volet('Œuvres clés', liste(e.oeuvres_cles || (e.oeuvre ? [e.oeuvre] : []))) +
-        (mv.nom ? volet('Le courant : ' + mv.nom, '<p>' + esc(mv.texte) + '</p>') : '') +
-        volet('L\u2019article de Wikipédia', zoneWiki('artiste', k, 'article', 'article')) +
-        volet('Pour aller plus loin', zoneWiki('artiste', k, 'voisins', 'voisins')) + '</div>';
+        (mv.nom ? volet('Le courant : ' + mv.nom, '<p>' + esc(mv.texte) + '</p>') : '') + '</div>' +
+      blocArticle('artiste', k) +
+      blocSources('artiste', k, 'musees');
   }
   function heroFiche(t, sur, titreHTML, fav, avecGarder) {
     return '<header class="hero h-' + t + '"><div class="hero-coin" style="background:' + CORNE[t] + '" aria-hidden="true"></div>' +
